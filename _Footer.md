@@ -1,0 +1,1 @@
+_Viðmótsþróun - Tölvubraut - Tækniskólinn_
