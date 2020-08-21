@@ -4,12 +4,12 @@ SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“
    * SVG notar CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
    * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir og texta
 
-
 **SVG Útgáfur:**
 
 - SVG 1.1 became a W3C Recommendation on 14 January 2003
 - SVG 2.0 Candidate Recommendation stage 2016 (draft 20, 2018)
 - Two mobile profiles were introduced with SVG 1.1: SVG Tiny (SVGT) and SVG Basic (SVGB).
+
 
 ### Dæmi um SVG 
  - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
