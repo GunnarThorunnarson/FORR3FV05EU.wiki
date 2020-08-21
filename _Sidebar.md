@@ -1,6 +1,10 @@
 ### Efnisyfirlit
-
 * [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
+
+
+### Verkefni 
+* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
+
 <!--
 * [kvikun]()
 * [3D tölvugrafík]()
@@ -9,6 +13,3 @@
 * [RaspberryPI]()
 * [Gagnvirkt viðmót (IX)]()
 -->
-
-### Verkefni 
-* [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
