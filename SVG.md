@@ -1,6 +1,6 @@
 _Í vinnslu_
 
-## SVG
+## Bjargir
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/book/)
 - [Bezier curve](https://javascript.info/bezier-curve)
