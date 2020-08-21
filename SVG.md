@@ -11,3 +11,7 @@ _Í vinnslu_
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [CodePen](https://codepen.io/)
 - [INKSCAPE til að teikna SVG](https://inkscape.org/)
+
+<!--
+## Dæmi um SVG verkefni
+-->
