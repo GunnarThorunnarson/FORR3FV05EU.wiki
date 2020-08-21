@@ -5,8 +5,8 @@ SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“
    * SVG notar CSS fyrir stílsnið og EcmaScript fyrir sripting.
 
 #### Dæmi 
-- [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
-- [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
+ - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
+ - [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
 
 ### Bjargir 
 
