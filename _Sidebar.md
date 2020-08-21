@@ -1,4 +1,5 @@
 ### Efnisyfirlit
+* [Kennsluáætlun Haust 2020]()
 * [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
 
 
