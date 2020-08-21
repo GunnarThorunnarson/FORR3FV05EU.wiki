@@ -1,8 +1,9 @@
 SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) sem notast við XML-staðalinn. SVG er opinn staðall þróaður af W3C frá árinu 1999. Þar sem SVG-skjöl eru XML-skjöl er hægt að breyta þeim með hvaða XML-ritli sem er eða venjulegum textaritli en algengast er að notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape. Hægt er að skrifta SVG-myndir með ECMAScript til að gera þær gagnvirkar og hreyfa þær til. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
 
-   * 2D grafík hlutur getur samanstaðið af (hægt að tengja saman); vectorteikningar, bitmap myndir og texta.
+   * SVG getur samanstaðið af; vigulínum, bitmap myndum og texta.
    * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
-   * SVG notar CSS fyrir stílsnið og EcmaScript fyrir sripting.
+   * SVG notar CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
+   * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir.
 
 **SVG Útgáfur:**
 
@@ -14,7 +15,7 @@ SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“
  - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
  - [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
 
-### Bjargir 
+### Bjargir og tutorials
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/book/)
@@ -22,12 +23,9 @@ SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
 - [Ítarefni (myndbönd): Everything You Need To Know About SVG](https://css-tricks.com/lodge/svg/)
 
-### Kóðaritlar
+### Kóðaritlar og hugbúnaður
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [CodePen](https://codepen.io/)
-
-### Hugbúnaður til að teikna SVG 
-
 - [INKSCAPE til að teikna SVG](https://inkscape.org/)
 - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
