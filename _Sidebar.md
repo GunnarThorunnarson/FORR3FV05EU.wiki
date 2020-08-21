@@ -2,13 +2,12 @@
 
 * [SVG]()
 <!--
-* [Kvikun]()
-* [2D tölvugrafík]()
+* [kvikun]()
 * [3D tölvugrafík]()
 * [WebGL]()
-* [AR/VR]()
-* [RaspberryPi]()
-* [IX]()
+* [Viðbótar- og sýndarveruleiki]()
+* [RaspberryPI]()
+* [Gagnvirkt viðmót (IX)]()
 -->
 
 ### Verkefni 
