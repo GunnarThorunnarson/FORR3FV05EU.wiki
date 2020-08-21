@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 
-* [SVG]()
+* [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
 <!--
 * [kvikun]()
 * [3D tölvugrafík]()
