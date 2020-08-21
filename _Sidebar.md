@@ -1,5 +1,5 @@
 ### Efnisyfirlit
-* [Kennsluáætlun]()
+<!-- * [Kennsluáætlun]() -->
 * [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
 
 
