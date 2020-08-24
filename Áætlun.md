@@ -4,31 +4,31 @@
 
 ## Vikuskipulag 
 
-### Vika 1 (25. - 28. ágúst)
+### Vika 35 (25. - 28. ágúst)
   - Kennt í Microsoft Teams (fjarkennsla) 
-### Vika 2 
+### Vika 36 
   - Á eftir að koma í ljós.
-### Vika 3 
+### Vika 37 
   - Á eftir að koma í ljós.
-### Vika 4 
+### Vika 38 
   - Á eftir að koma í ljós.
-### Vika 5 
+### Vika 39 
   - Á eftir að koma í ljós.
-### Vika 6 
+### Vika 40 
   - Á eftir að koma í ljós.
-### Vika 7 
+### Vika 41 
   - Á eftir að koma í ljós.
-### Vika 8 
+### Vika 42 
   - Á eftir að koma í ljós.
-### Vika 9 
+### Vika 43
   - Á eftir að koma í ljós.
-### Vika 10 
+### Vika 44 
   - Á eftir að koma í ljós.
-### Vika 11 
+### Vika 45 
   - Á eftir að koma í ljós.
-### Vika 12 
+### Vika 46 
   - Á eftir að koma í ljós.
-### Vika 13 
+### Vika 47 
   - Á eftir að koma í ljós.
-### Vika 14 (Síðasta vikan) 
+### Vika 48 
   - Á eftir að koma í ljós.
