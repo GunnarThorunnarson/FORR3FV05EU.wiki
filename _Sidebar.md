@@ -1,6 +1,6 @@
 ### Efnisyfirlit
 
-* [Kennsluáætlun]() 
+* [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/%C3%81%C3%A6tlun) 
 * [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
 
 ### Verkefni 
