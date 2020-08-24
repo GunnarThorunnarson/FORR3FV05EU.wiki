@@ -5,8 +5,8 @@
 
 ## Vikuskipulag 
 
-* Vika 1
+### Vika 1
   - Kennt í Microsoft Teams (fjarkennsla) 
 
-* Vika 2 
-  - Óákveðið að sinni!
+### Vika 2 
+  - Á eftir að koma í ljós.
