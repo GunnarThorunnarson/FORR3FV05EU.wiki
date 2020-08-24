@@ -1,6 +1,6 @@
-
+<!--
 * [Kennsluáætlun (pdf)]() 
-
+-->
 
 ## Vikuskipulag 
 
