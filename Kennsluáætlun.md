@@ -2,7 +2,7 @@
 * [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/FORR3FV05EU_H20.pdf) 
 
 
-## Vikuskipulag 
+# Vikuskipulag 
 
 ### Vika 35 - (25. - 28. ágúst)
 
