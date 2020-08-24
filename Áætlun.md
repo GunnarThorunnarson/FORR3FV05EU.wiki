@@ -21,6 +21,8 @@
 
   - Kláraðu Verkefni 1.2 (SVG Logo með kvikun (anime.js))
 
+---
+
 ### Vika 38 
 ### Vika 39 
 ### Vika 40 
