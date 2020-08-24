@@ -9,17 +9,16 @@
   - **Kennt í Microsoft Teams (fjarkennsla)** 
   - Lærðu á [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) 
     - Skoðaðu sérstaklega [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
-  - Gerðu Verkefni 1.1 (SVG Logo)
+  - Byrjaðu á [Verkefni 1.1 (SVG Logo](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 
 ### Vika 36 
-  - Á eftir að koma í ljós.
+
   - Kláraðu Verkefni 1.1 (SVG Logo)
-  - Lærðu á Kvikun
-  
+  - Kvikun (væntanlegt)
 
 ### Vika 37 
-  - Á eftir að koma í ljós.
-  - Kláraðu Verkefni 1.2
+
+  - Kláraðu Verkefni 1.2 (SVG Logo með kvikun)
 
 ### Vika 38 
   - Á eftir að koma í ljós.
