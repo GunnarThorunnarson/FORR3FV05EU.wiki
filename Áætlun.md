@@ -4,19 +4,19 @@
 
 ## Vikuskipulag 
 
-### Vika 35 (25. - 28. ágúst)
+### Vika 35 - (25. - 28. ágúst)
 
   - **Kennt í Microsoft Teams (fjarkennsla)** 
   - Lærðu á [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) 
     - Skoðaðu sérstaklega [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
   - Byrjaðu á [Verkefni 1.1 (SVG Logo)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 
-### Vika 36 
+### Vika 36 - (31.08. - 06.09)
 
   - Kláraðu Verkefni 1.1 (SVG Logo)
   - Kvikun (væntanlegt)
 
-### Vika 37 
+### Vika 37 - (07.09. - 13.09)
 
   - Kláraðu Verkefni 1.2 (SVG Logo með kvikun)
 
