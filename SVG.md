@@ -24,9 +24,13 @@ SVG Útgáfur:
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
 - [Ítarefni (myndbönd): Everything You Need To Know About SVG](https://css-tricks.com/lodge/svg/)
 
-### Kóðaritlar og hugbúnaður
+### Kóðaritlar 
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [CodePen](https://codepen.io/)
+
+
+### Hugbúnaður (notum samt ekki í Verkefni 1)
+
 - [INKSCAPE til að teikna SVG](https://inkscape.org/)
 - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
