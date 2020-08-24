@@ -1,4 +1,3 @@
-## Kennsluáætlun
 
 * [Kennsluáætlun (pdf)]() 
 
