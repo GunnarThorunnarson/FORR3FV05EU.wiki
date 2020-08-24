@@ -15,10 +15,11 @@
 
   - Kláraðu Verkefni 1.1 (SVG Logo)
   - Kvikun (væntanlegt)
+  - Lærum á Anime.js https://animejs.com/
 
 ### Vika 37 - (07.09. - 13.09)
 
-  - Kláraðu Verkefni 1.2 (SVG Logo með kvikun)
+  - Kláraðu Verkefni 1.2 (SVG Logo með kvikun (anime.js))
 
 ### Vika 38 
 ### Vika 39 
