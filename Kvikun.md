@@ -1,0 +1,1 @@
+*[Nemendalausnir - Haust 2019](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Synidaemi/Verkefni1Haust2019.md)
