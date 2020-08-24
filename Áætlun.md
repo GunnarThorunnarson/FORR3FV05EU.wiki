@@ -9,7 +9,7 @@
   - **Kennt í Microsoft Teams (fjarkennsla)** 
   - Lærðu á [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) 
     - Skoðaðu sérstaklega [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
-  - Byrjaðu á [Verkefni 1.1 (SVG Logo](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
+  - Byrjaðu á [Verkefni 1.1 (SVG Logo)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 
 ### Vika 36 
 
