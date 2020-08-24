@@ -2,7 +2,7 @@
 
 * [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
 
-### Kennsluáætlun og heimavinna
+### Skipulag
 
 <!-- 
 * [Kennsluáætlun]() 
