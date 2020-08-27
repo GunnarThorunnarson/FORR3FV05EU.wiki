@@ -8,7 +8,15 @@ Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan
 1. [Web Animations API (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)
 1. [JavaScript söfn t.d. Anime.js](https://animejs.com/)
 
-Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. SMIL sem er mælt með W3C var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. CSS animation er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er ábótavant. Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánari samanburð hér [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
+Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. 
+
+SMIL var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. 
+
+CSS animation er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
+
+Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er ábótavant. 
+
+Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánari samanburð hér [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
 
 ### Grunnatriði í kvikun
