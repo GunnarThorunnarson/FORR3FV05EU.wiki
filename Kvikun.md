@@ -14,18 +14,18 @@ Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býð
 Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánari samanburð hér [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
 
-### Grunnatriði í kvikun
+#### Grunnatriði í kvikun
 - [Hreyfimyndagerð og 12 reglur hennar](http://www.hvitahusid.is/is/blogg/hreyfimyndagerd-og-12-reglur-hennar)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
   - transition (easing), transform (rotate, scale, translate), animation
 
 <!--
-### Ýmsir tutorials 
+#### Ýmsir tutorials 
 - [Getting started with SVG animation using CSS](https://blog.tbhcreative.com/2018/01/get-started-css-svg-animation.html)
 - [SVG Animations with SASS (logo)](https://thoughtbot.com/blog/svg-animations)
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 -->
 
-### Dæmi um verkefni
+#### Dæmi um verkefni
 - [Nemendalausnir Haust 2019 með anime.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Synidaemi/Verkefni1Haust2019.md)
