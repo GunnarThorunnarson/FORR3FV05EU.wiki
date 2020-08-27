@@ -14,9 +14,7 @@ Til eru mismunandi aðferðir til að vinna að kvikun:
 ## Grunnatriði í kvikun
 - [Hreyfimyndagerð og 12 reglur hennar](http://www.hvitahusid.is/is/blogg/hreyfimyndagerd-og-12-reglur-hennar)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
-  - trasition (easing)
-  - transform (rotate, scale, translate)
-  - animation
+  - trasition (easing), transform (rotate, scale, translate), animation
 
 
 ## Dæmi um verkefni
