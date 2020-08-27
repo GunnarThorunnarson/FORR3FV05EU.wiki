@@ -13,6 +13,7 @@ Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býð
 
 Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánari samanburð hér [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
+---
 
 #### Grunnatriði í kvikun
 - [Hreyfimyndagerð og 12 reglur hennar](http://www.hvitahusid.is/is/blogg/hreyfimyndagerd-og-12-reglur-hennar)
