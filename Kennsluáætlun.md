@@ -14,12 +14,12 @@
 ### Vika 36 - (31.08. - 06.09)
 
   - Kláraðu Verkefni 1.1 (SVG Logo)
-  - Kvikun (væntanlegt)
-  - Lærðu að nota Anime.js https://animejs.com/
+  - Skoðaðu [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
+  - Lærðu grunnatriðin og hugtök í hreyfimyndagerð. 
 
 ### Vika 37 - (07.09. - 13.09)
 
-  - Kláraðu [Verkefni 1.2 (SVG Logo með anime.js)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
+  - Kláraðu [Verkefni 1.2 (SVG Logo með kvikun)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 
 ---
 
