@@ -20,9 +20,11 @@ Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býð
   - transition (easing), transform (rotate, scale, translate), animation
 
 <!--
-#### Ýmsir tutorials 
+#### CSS animation: tutorials og vefgreinar
 - [Getting started with SVG animation using CSS](https://blog.tbhcreative.com/2018/01/get-started-css-svg-animation.html)
 - [SVG Animations with SASS (logo)](https://thoughtbot.com/blog/svg-animations)
+
+#### Anime.js: tutorials og vefgreinar
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 -->
