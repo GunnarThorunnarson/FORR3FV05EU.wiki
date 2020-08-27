@@ -30,5 +30,7 @@ Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býð
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 -->
 
+---
+
 #### Dæmi um verkefni
 - [Nemendalausnir Haust 2019 með anime.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Synidaemi/Verkefni1Haust2019.md)
