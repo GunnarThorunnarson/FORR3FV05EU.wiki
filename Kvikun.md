@@ -8,7 +8,7 @@ Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan
 1. [Web Animations API (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)
 1. [Anime.js safnið](https://animejs.com/)
 
-Aðferðirnar hafa sína kosti og galla og það fer eftir viðfangsefni hverju sinni hvað hentar best, sjá nánar [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
+Aðferðirnar hafa sína kosti og galla og það fer eftir viðfangsefni hverju sinni hvað hentar best [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
 ### Grunnatriði í kvikun
 - [Hreyfimyndagerð og 12 reglur hennar](http://www.hvitahusid.is/is/blogg/hreyfimyndagerd-og-12-reglur-hennar)
