@@ -5,7 +5,7 @@ Til eru mismunandi aðferðir til að vinna að kvikun:
 1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
 1. [Web Animations API (JavaScript)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)
-1. [Anime.js safnið](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)
+1. [Anime.js safnið](https://animejs.com/)
 
 **Samanburður**
 - [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
