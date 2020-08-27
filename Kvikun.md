@@ -1,7 +1,6 @@
-### Inngangur 
 Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt. Skoðaðu eftirfarandi vefgrein [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
 
-### Mismunandi leiðir:
+#### Mismunandi leiðir:
 
 1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c)
 1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
