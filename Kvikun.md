@@ -1,5 +1,5 @@
 ## Inngangur 
-Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt. Skoðaðu vefgreinina [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
+Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt. Skoðaðu eftirfarandi vefgrein [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/)
 
 ## Mismunandi aðferðir til að vinna að kvikun:
 
