@@ -33,8 +33,9 @@ SVG Útgáfur:
 - [CodePen](https://codepen.io/)
 
 
-### Hugbúnaður (má nota til að teikna path og curves)
+### Hugbúnaður 
 
 - [INKSCAPE til að teikna SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape)
 - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
-
+- [tól á netinu til að hreinsa SVG](https://jakearchibald.github.io/svgomg/)
+- [SVG optimiser](http://petercollingridge.appspot.com/svg-optimiser)
