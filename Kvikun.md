@@ -12,7 +12,9 @@ Aðferðirnar hafa sína kosti og galla en það fer eftir viðfangsefni hverju 
 
 Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er ábótavant. 
 
-Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. Sjá nánari samanburð hér [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
+Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. 
+
+Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
 ---
 
