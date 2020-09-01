@@ -20,7 +20,7 @@ SVG Útgáfur:
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/book/)
-- [Bezier curve](https://javascript.info/bezier-curve)
+- [Bezier curve](https://javascript.info/bezier-curve) og [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
 
 <!--
