@@ -35,6 +35,6 @@ SVG Útgáfur:
 
 ### Hugbúnaður (má nota til að teikna path og curves)
 
-- [INKSCAPE til að teikna SVG]()
+- [INKSCAPE til að teikna SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape)
 - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
 
