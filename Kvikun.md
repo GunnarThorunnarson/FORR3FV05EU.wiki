@@ -18,12 +18,12 @@ Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býð
 #### Grunnatriði í kvikun
 - [Hreyfimyndagerð og 12 reglur hennar](http://www.hvitahusid.is/is/blogg/hreyfimyndagerd-og-12-reglur-hennar)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
-  - transition (easing), transform (rotate, scale, translate), animation
+  - transition (easing), transform (rotate, scale, translate)
+- [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 
 <!--
-#### CSS animation: tutorials og vefgreinar
-- [Getting started with SVG animation using CSS](https://blog.tbhcreative.com/2018/01/get-started-css-svg-animation.html)
-- [SVG Animations with SASS (logo)](https://thoughtbot.com/blog/svg-animations)
+#### CSS animation: tutorials 
+- [SVG Animations with with Sass and Bourbon (logo)](https://thoughtbot.com/blog/svg-animations)
 
 #### Anime.js: tutorials og vefgreinar
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
