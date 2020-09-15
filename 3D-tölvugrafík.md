@@ -28,7 +28,7 @@
 ### WebGL
 - [Chrome Experiments (WebGL)](https://experiments.withgoogle.com/collection/chrome)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
-- [Getting started with WebGL (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Getting_started_with_WebGL)
+- [WebGL tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
 
 <!--
 - [3D Graphics with OpenGL - Basic Theory](https://www.ntu.edu.sg/home/ehchua/programming/opengl/CG_BasicsTheory.html)
