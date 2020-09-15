@@ -45,6 +45,8 @@
 ### 3D Model creation
 - [Blender](https://www.blender.org/)
 
+---
+
 ### 3D stærðfræði
 - [Matrix math for the web](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web)
 - [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
