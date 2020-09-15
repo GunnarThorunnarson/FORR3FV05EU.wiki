@@ -1,14 +1,14 @@
 #### Ray Tracing og Rasterization
 
+- [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Vefgrein/myndband: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 - [Myndband: Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
 - [Myndband: Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
 - [Vefgreinar: How 3D Game Rendering Works, A Deeper Dive: Rasterization and Ray Tracing](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/)
 
-#### Rasterization
-- [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
+<!--
 - [Myndbönd (Udacity áfangi): Interactive 3D graphics](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
-
+- [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
 
 #### Ray Tracing Essentials (myndbönd)
   - [Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
@@ -19,11 +19,9 @@
   - [Part 6: The Rendering Equation](https://www.youtube.com/watch?v=AODo_RjJoUA)
   - [Part 7: Denoising for Ray Tracing](https://youtu.be/6O2B9BZiZjQ)
 
----
-
-<!--
-- [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
 -->
+
+---
 
 ### WebGL
 - [Chrome Experiments (WebGL)](https://experiments.withgoogle.com/collection/chrome)
@@ -44,12 +42,13 @@
 
 ---
 
-### 3D Model creation
+### 3D Models
 - [Blender](https://www.blender.org/)
 
 ---
-
+<!--
 ### 3D stærðfræði
 - [Matrix math for the web](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web)
 - [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 - [GeoGebra](https://www.geogebra.org/)
+-->
