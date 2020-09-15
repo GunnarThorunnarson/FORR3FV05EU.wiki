@@ -29,11 +29,11 @@
 
 ### Vika 39 - (21.09. - 27.09)
 
- - Verkefni 2 
+ - Verkefni 2 í Three.js
 
 ### Vika 40 - (28.09. - 4.10)
 
- - Verkefni 2 
+ - Verkefni 2 í Three.js
 
 ---
 
