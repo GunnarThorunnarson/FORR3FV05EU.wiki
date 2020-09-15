@@ -7,7 +7,7 @@
 
 #### Rasterization
 - [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [Myndbönd: Interactive 3D graphics (Udacity)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
+- [Myndbönd (Udacity áfangi): Interactive 3D graphics](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
 
 
 #### Ray Tracing Essentials (myndbönd)
