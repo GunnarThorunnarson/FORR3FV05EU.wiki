@@ -1,4 +1,4 @@
-#### Ray Tracing og Rasterization
+### Ray Tracing og Rasterization
 
 - [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Vefgrein/myndband: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
