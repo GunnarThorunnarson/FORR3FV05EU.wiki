@@ -1,4 +1,4 @@
-### Ray Tracing og Rasterization
+#### Ray Tracing og Rasterization
 
 - [Vefgrein/myndband: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 - [Myndband: Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
