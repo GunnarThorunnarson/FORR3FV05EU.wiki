@@ -21,6 +21,8 @@
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
 - [Tutorial: Halló heimur](https://discoverthreejs.com/)
 
+---
+
 ### 3D Model creation
 - [Blender](https://www.blender.org/)
 
