@@ -1,4 +1,4 @@
-### 3D tölvugrafík
+### 3D
 - [Explaining basic 3D theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Interactive 3D graphics - Udacity](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
 - [Real-time ray tracing](https://medium.com/gametextures/2020-the-year-of-real-time-ray-tracing-f8b29e89523b)
