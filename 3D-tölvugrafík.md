@@ -2,7 +2,7 @@
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 - [How 3D Game Rendering Works, A Deeper Dive: Rasterization and Ray Tracing](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/)
 - [Explaining basic 3D theory (rasterization)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [Interactive 3D graphics - Udacity](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
+- [Myndbönd: Interactive 3D graphics](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
 
 <!--
 - [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
