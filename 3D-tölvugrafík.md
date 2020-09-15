@@ -1,7 +1,8 @@
 ### 3D
 - [Explaining basic 3D theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
+- [Ray Tracing vs Rasterization?](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 - [Interactive 3D graphics - Udacity](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
-- [Real-time ray tracing](https://medium.com/gametextures/2020-the-year-of-real-time-ray-tracing-f8b29e89523b)
+
 <!--
 - [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
 -->
