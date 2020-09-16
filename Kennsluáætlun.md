@@ -24,15 +24,13 @@
 ---
 
 ### Vika 38 - (14.09. - 20.09)
- - Skoðaðu grunnatriðin í 3D tölvugrafík og WebGL, sjá [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
- - Lærðu grunnatriðin í [Three.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk#threejs)
+ - Grunnhugtök í 3D tölvugrafík og WebGL, sjá [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
+ - Grunnatriðin í [Three.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk#threejs)
 
 ### Vika 39 - (21.09. - 27.09)
-
- - Verkefni 2 í Three.js
-
+ - Grunnatriðin í [Three.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk#threejs)
+ 
 ### Vika 40 - (28.09. - 4.10)
-
  - Verkefni 2 í Three.js
 
 ---
