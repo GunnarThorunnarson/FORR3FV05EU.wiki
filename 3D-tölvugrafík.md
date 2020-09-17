@@ -36,7 +36,7 @@
 
 ### Three.js
 - [Threejs](https://threejs.org/)
-- [Discover ThreeJS: Tutorial](https://discoverthreejs.com/book/contents/)
+- [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
 
 <!--
