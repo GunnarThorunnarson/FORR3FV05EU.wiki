@@ -38,7 +38,7 @@
 - [Threejs](https://threejs.org/)
 - [Discover ThreeJS: Tutorial](https://discoverthreejs.com/book/contents/)
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
-- Skrár [ThreeJS repository á Github](https://github.com/mrdoob/three.js) eða [zip skrá](https://github.com/mrdoob/three.js/archive/master.zip)
+- Three.JS skrárnar [repo](https://github.com/mrdoob/three.js) eða [zip skrá](https://github.com/mrdoob/three.js/archive/master.zip)
 
 <!--
 - [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
