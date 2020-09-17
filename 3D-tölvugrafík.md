@@ -38,6 +38,7 @@
 - [Threejs](https://threejs.org/)
 - [Discover ThreeJS: Tutorial](https://discoverthreejs.com/book/contents/)
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
+- [ThreeJS release zip skrá](https://github.com/mrdoob/three.js/archive/master.zip)
 
 <!--
 - [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
