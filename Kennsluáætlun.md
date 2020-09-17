@@ -25,10 +25,10 @@
 
 ### Vika 38 - (14.09. - 20.09)
  - Grunnatriðin í 3D tölvugrafík og WebGL, sjá [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
- - Fylgdu tutorial (kafli 1) í Discover ThreeJS og lærðu grunnatriðin í [Three.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk#threejs)
+ - Skoðaðu kafla 0 og lærðu grunnatriðin í Three.JS með að fylgja tutorial í kafla 1 í [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
 
 ### Vika 39 - (21.09. - 27.09)
- - Fylgdu kafla 1 í Discover ThreeJS 
+ - Fylgdu tutorial í kafla 1 í [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
  - Verkefni 2 í Three.js
 
 ### Vika 40 - (28.09. - 4.10)
