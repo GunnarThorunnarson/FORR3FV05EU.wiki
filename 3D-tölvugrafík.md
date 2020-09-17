@@ -36,11 +36,12 @@
 
 ### Three.js
 - [Threejs](https://threejs.org/)
-- [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
-- [Discover ThreeJS](https://discoverthreejs.com/)
+- [Discover ThreeJS: Tutorial](https://discoverthreejs.com/book/contents/)
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
 
-
+<!--
+- [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
+-->
 
 ---
 
