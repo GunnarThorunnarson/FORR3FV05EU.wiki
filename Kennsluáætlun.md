@@ -3,7 +3,7 @@
 
 
 # Vikuskipulag 
-
+---
 ### Vika 35 - (25. - 28. ágúst)
 
   - **Kennt í Microsoft Teams (fjarkennsla)** 
