@@ -3,7 +3,7 @@
 
 
 # Vikuskipulag 
----
+
 ### Vika 35 - (25. - 28. ágúst)
 
   - **Kennt í Microsoft Teams (fjarkennsla)** 
@@ -20,8 +20,6 @@
 ### Vika 37 - (07.09. - 13.09)
 
   - Kláraðu [Verkefni 1.2 (SVG Logo með kvikun)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
-
----
 
 ### Vika 38 - (14.09. - 20.09)
  - Grunnatriðin í 3D tölvugrafík og WebGL, sjá [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
