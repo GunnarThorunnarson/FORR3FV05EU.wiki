@@ -28,11 +28,12 @@
  - Skoðaðu kafla 0 og lærðu grunnatriðin í Three.JS með að fylgja tutorial í kafla 1 í [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
 
 ### Vika 39 - (21.09. - 27.09)
- - Fylgdu tutorial í kafla 1 í [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
- - Verkefni 2 í Three.js
+ - **Þriðjudagur** Vinnutími í Teams. Fylgdu tutorial í kafla 1 í [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
+ - **Fimmtudagur** Fundur í Teams. 
 
 ### Vika 40 - (28.09. - 4.10)
- - Verkefni 2 í Three.js
+ - **Þriðjudagur** Verkefni 2 í Three.js
+ - **Fimmtudagur** Verkefni 2 í Three.js
 
 ---
 
