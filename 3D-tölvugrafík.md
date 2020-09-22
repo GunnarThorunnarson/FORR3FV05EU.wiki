@@ -38,6 +38,7 @@
 - [Threejs](https://threejs.org/)
 - [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
+- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 
 <!--
 - [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
