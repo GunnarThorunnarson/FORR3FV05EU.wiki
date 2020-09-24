@@ -41,22 +41,6 @@
 - [ThreeJS fundamentals](https://threejsfundamentals.org/)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 
-<!--
-#### Tutorials: Byrjendur
-1. [Three.js Fundamentals - starting lesson](https://threejsfundamentals.org/threejs/lessons/threejs-fundamentals.html)
-1. [Beginning with 3D](https://codepen.io/rachsmith/post/beginning-with-3d-webgl-pt-1-the-scene)
-1. [Jólatré með rotation, animation](https://www.august.com.au/blog/animating-scenes-with-webgl-three-js/)
-  
-
- - [Glossy sphere](https://medium.com/@soffritti.pierfrancesco/glossy-spheres-in-three-js-bfd2785d4857)
-
-#### Tutorials: Miðlungs
-- [Snjókúla]()
-- [3D Terrain]()
-- [Environment maps (Cube mapping)](https://aerotwist.com/tutorials/create-your-own-environment-maps/)
-
--->
-
 ---
 
 ### 3D Models
