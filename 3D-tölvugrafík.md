@@ -7,7 +7,7 @@
 - [Vefgreinar: How 3D Game Rendering Works, A Deeper Dive: Rasterization and Ray Tracing](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/)
 
 <!--
-- [Myndbönd (Udacity áfangi): Interactive 3D graphics](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
+- [Udacity: Interactive 3D graphics (fundamentals of 3D Graphics, and uses three.js as its coding tool.)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
 - [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
 
 #### Ray Tracing Essentials (myndbönd)
@@ -29,6 +29,7 @@
 - [WebGL tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
 
 <!--
+- Introduction to WebGL](https://dev.opera.com/articles/introduction-to-webgl-part-1/)
 - [3D Graphics with OpenGL - Basic Theory](https://www.ntu.edu.sg/home/ehchua/programming/opengl/CG_BasicsTheory.html)
 -->
 
@@ -41,7 +42,19 @@
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 
 <!--
-- [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
+#### Tutorials: Byrjendur
+1. [Three.js Fundamentals - starting lesson](https://threejsfundamentals.org/threejs/lessons/threejs-fundamentals.html)
+1. [Beginning with 3D](https://codepen.io/rachsmith/post/beginning-with-3d-webgl-pt-1-the-scene)
+1. [Jólatré með rotation, animation](https://www.august.com.au/blog/animating-scenes-with-webgl-three-js/)
+  
+
+ - [Glossy sphere](https://medium.com/@soffritti.pierfrancesco/glossy-spheres-in-three-js-bfd2785d4857)
+
+#### Tutorials: Miðlungs
+- [Snjókúla]()
+- [3D Terrain]()
+- [Environment maps (Cube mapping)](https://aerotwist.com/tutorials/create-your-own-environment-maps/)
+
 -->
 
 ---
