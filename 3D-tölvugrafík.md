@@ -10,21 +10,11 @@
 ---
 
 ### Ray Tracing 
-- [Myndband: Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
+- [Myndband: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
 - [Myndband: Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
-- [Vefgreinar: How 3D Game Rendering Works, A Deeper Dive: Rasterization and Ray Tracing](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/)
-- [Vefgrein/myndband: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
-
+- [3D Game Rendering 101 (vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
 <!--
-#### Ray Tracing Essentials (myndbönd)
-  - [Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
-  - [Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
-  - [Part 3: Ray Tracing Hardware](https://youtu.be/EoQfX1q-VNE)
-  - [Part 4: The Ray Tracing Pipeline](https://youtu.be/LoKUmbvbcRY)
-  - [Part 5: Ray Tracing Effects](https://youtu.be/Rk5nD8tt_W4)
-  - [Part 6: The Rendering Equation](https://www.youtube.com/watch?v=AODo_RjJoUA)
-  - [Part 7: Denoising for Ray Tracing](https://youtu.be/6O2B9BZiZjQ)
-
+- [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 -->
 
 ---
