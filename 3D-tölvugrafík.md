@@ -14,7 +14,7 @@
 ### WebGL
 - [Chrome Experiments (WebGL)](https://experiments.withgoogle.com/collection/chrome)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
-- [WebGL tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+- [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
 
 ---
 
