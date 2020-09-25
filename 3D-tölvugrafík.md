@@ -6,8 +6,8 @@
 
 ### Ray Tracing 
 - [Myndband: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
-- [3D Game Rendering 101 (vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
-- [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
+- [Vefgrein: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
+- [Ítarefni: 3D Game Rendering 101 (vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
 
 ---
 
