@@ -5,10 +5,10 @@
 - [Myndband: Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
 - [Myndband: Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
 - [Vefgreinar: How 3D Game Rendering Works, A Deeper Dive: Rasterization and Ray Tracing](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/)
+- [Udacity: Fundamentals of 3D Graphics (using three.js)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
 
 <!--
-- [Udacity: Interactive 3D graphics (fundamentals of 3D Graphics, and uses three.js as its coding tool.)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
-- [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
+- [Bók: Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
 
 #### Ray Tracing Essentials (myndbönd)
   - [Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
