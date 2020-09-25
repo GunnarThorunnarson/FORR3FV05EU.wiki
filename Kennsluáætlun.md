@@ -30,8 +30,8 @@
  - **Fimmtudagur** Fundur í Teams. 
 
 ### Vika 40 - (28.09. - 4.10)
- - **Þriðjudagur** Verkefni 2 í Three.js
- - **Fimmtudagur** Verkefni 2 í Three.js
+ - **Þriðjudagur** Vinnutími í Teams. Verkefni 2 
+ - **Fimmtudagur** Vinnutími í Teams. Verkefni 2
 
 ---
 
