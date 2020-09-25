@@ -6,11 +6,8 @@
 
 ### Ray Tracing 
 - [Myndband: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
-- [Myndband: Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
 - [3D Game Rendering 101 (vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
-<!--
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
--->
 
 ---
 
@@ -18,11 +15,6 @@
 - [Chrome Experiments (WebGL)](https://experiments.withgoogle.com/collection/chrome)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
 - [WebGL tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
-
-<!--
-- Introduction to WebGL](https://dev.opera.com/articles/introduction-to-webgl-part-1/)
-- [3D Graphics with OpenGL - Basic Theory](https://www.ntu.edu.sg/home/ehchua/programming/opengl/CG_BasicsTheory.html)
--->
 
 ---
 
@@ -36,11 +28,4 @@
 
 ### 3D Models
 - [Blender](https://www.blender.org/)
-
 ---
-<!--
-### 3D stærðfræði
-- [Matrix math for the web](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web)
-- [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
-- [GeoGebra](https://www.geogebra.org/)
--->
