@@ -1,15 +1,21 @@
-### Ray Tracing og Rasterization
+<!--
+### 3D hugtök
+- [Bók: Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
+-->
 
+### Rasterization
 - [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [Vefgrein/myndband: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
+- [Udacity: Fundamentals of 3D Graphics (using three.js)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
+
+---
+
+### Ray Tracing 
 - [Myndband: Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
 - [Myndband: Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
 - [Vefgreinar: How 3D Game Rendering Works, A Deeper Dive: Rasterization and Ray Tracing](https://www.techspot.com/article/1888-how-to-3d-rendering-rasterization-ray-tracing/)
-- [Udacity: Fundamentals of 3D Graphics (using three.js)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
+- [Vefgrein/myndband: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 
 <!--
-- [Bók: Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
-
 #### Ray Tracing Essentials (myndbönd)
   - [Part 1: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
   - [Part 2: Rasterization versus Ray Tracing](https://youtu.be/ynCxnR1i0QY)
