@@ -1,8 +1,3 @@
-<!--
-### 3D hugtök
-- [Bók: Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
--->
-
 ### Rasterization
 - [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Ítarefni: Fundamentals of 3D Graphics (using three.js)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
