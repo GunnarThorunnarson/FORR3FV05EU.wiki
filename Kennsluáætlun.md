@@ -40,6 +40,8 @@
  - **Þriðjudagur** Teams: Vinnutími, verkefni 2
  - **Fimmtudagur** Teams:
 
+---
+
 ### Vika 42 
 ### Vika 43
 ### Vika 44 
