@@ -30,12 +30,16 @@
  - **Fimmtudagur** Fundur í Teams. 
 
 ### Vika 40 - (28.09. - 4.10)
- - **Þriðjudagur** Vinnutími í Teams. Verkefni 2 
- - **Fimmtudagur** Vinnutími í Teams. Verkefni 2
+ - **Þriðjudagur** Námsmatsdagur
+ - **Fimmtudagur** Teams: Stuttur fundur og vinnutími. Verkefni 2
 
 ---
 
-### Vika 41 
+### Vika 41 - (05.10. - 11.10)
+
+ - **Þriðjudagur** Teams: Vinnutími, verkefni 2
+ - **Fimmtudagur** Teams:
+
 ### Vika 42 
 ### Vika 43
 ### Vika 44 
