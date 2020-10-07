@@ -27,8 +27,7 @@ Sýnidæmi;[30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/), [
 
 #### Söfn
 - [AR.js - AR on the Web library](https://ar-js-org.github.io/AR.js-Docs/) 
-  - [Three.js AR examples](https://jeromeetienne.github.io/AR.js-docs/misc/EXAMPLES.html)
-  - [Three.js and AR.js Examples](https://stemkoski.github.io/AR-Examples/) 
+  - Three.js og AR.js sýnidæim; [sýndæmi I](https://jeromeetienne.github.io/AR.js-docs/misc/EXAMPLES.html) og [sýnidæmi II](https://stemkoski.github.io/AR-Examples/) 
 - [A-Frame - A web framework for building 3D/AR/VR experiences](https://aframe.io/)
 
 ---
