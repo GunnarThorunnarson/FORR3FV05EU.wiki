@@ -22,14 +22,13 @@ Web Virtual Reality (WebVR) and the related Web Augmented Reality or (WebAR) are
 
 The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. See also [WebXR Device API Specification](https://github.com/immersive-web/webxr)
 
+Sýnidæmi;[30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/), [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
 
-**Tutorials og sýnidæmi;** [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/), [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
 
-
-#### Söfn: AR.js og Aframe 
+#### Söfn
 - [AR.js - AR on the Web library](https://ar-js-org.github.io/AR.js-Docs/) 
-- [Three.js AR examples](https://jeromeetienne.github.io/AR.js-docs/misc/EXAMPLES.html)
-- [Three.js and AR.js Examples](https://stemkoski.github.io/AR-Examples/) 
+  - [Three.js AR examples](https://jeromeetienne.github.io/AR.js-docs/misc/EXAMPLES.html)
+  - [Three.js and AR.js Examples](https://stemkoski.github.io/AR-Examples/) 
 - [A-Frame - A web framework for building 3D/AR/VR experiences](https://aframe.io/)
 
 ---
