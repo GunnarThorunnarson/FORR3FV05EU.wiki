@@ -14,9 +14,6 @@ Skoðum nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future
 
 ## WebXR
 
-- [kynning](https://josdirksen.github.io/devoxx-2018-threejs/slides/#/9/1)
-- [Vefgrein: AR og JavaScript](https://www.freecodecamp.org/news/an-intro-to-augmented-reality-for-the-javascript-developer-with-an-example-71875ab184ee/)
-
 Web Virtual Reality (WebVR) and the related Web Augmented Reality or (WebAR) are both new technologies (WebXR API).
 [WebXR]() is a group of open standards that allows AR and VR in browsers.
 
