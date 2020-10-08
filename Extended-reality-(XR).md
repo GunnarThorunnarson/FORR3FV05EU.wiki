@@ -22,7 +22,9 @@ The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_De
 Sýnidæmi; [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/), [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
 
 
-Söfn: [AR.js](https://ar-js-org.github.io/AR.js-Docs/) og [A-Frame](https://aframe.io/).
+#### Söfn
+- [AR.js](https://ar-js-org.github.io/AR.js-Docs/) 
+- [A-Frame](https://aframe.io/).
 
 <!--
 
