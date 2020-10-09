@@ -1,7 +1,5 @@
 
-* [Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/FORR3FV05EU_H20.pdf) 
-
----
+[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/FORR3FV05EU_H20.pdf) 
 
 
 ### Vikuskipulag 
