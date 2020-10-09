@@ -38,11 +38,17 @@
 ### Vika 41 - (05.10. - 11.10)
 
  - **Þriðjudagur** Teams: Vinnutími, verkefni 2
- - **Fimmtudagur** Teams:
+ - **Fimmtudagur** Teams: Vinnutími, verkefni 2
 
 ---
 
-### Vika 42 
+### Vika 42 - (12.10. - 18.10)
+
+ - **Þriðjudagur** Teams: AR/VR/MR Fyrirlestur
+ - **Fimmtudagur** Teams: Verkefni 3
+
+---
+
 ### Vika 43
 ### Vika 44 
 ### Vika 45 
