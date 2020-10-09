@@ -50,10 +50,3 @@
 ---
 
 ### Vika 43
-### Vika 44 
-### Vika 45 
-### Vika 46 
-### Vika 47 
-### Vika 48 
-### Vika 49 
-### Vika 50 
