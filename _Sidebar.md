@@ -10,3 +10,4 @@
 
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni2.md)
+* [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni3.md)
