@@ -15,11 +15,12 @@ Skoðum nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future
 ## WebXR
 
 Web Virtual Reality (WebVR) and the related Web Augmented Reality or (WebAR) are both new technologies (WebXR API).
-[WebXR]() is a group of open standards that allows AR and VR in browsers.
+WebXR is a group of open standards that allows AR and VR in browsers.
 
-The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. See also [WebXR Device API Specification](https://github.com/immersive-web/webxr)
+The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. See also [WebXR Device API Specification](https://github.com/immersive-web/webxr) <br>
 
-Sýnidæmi; [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/), [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
+- [Kynning](https://josdirksen.github.io/devoxx-2018-threejs/slides/#/9/1))
+- Sýnidæmi; [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/), [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
 
 
 #### Söfn
