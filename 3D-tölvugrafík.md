@@ -29,10 +29,3 @@
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 
 ---
-
-### 3D Models
-
-- [Blender](https://www.blender.org/)
-
----
-
