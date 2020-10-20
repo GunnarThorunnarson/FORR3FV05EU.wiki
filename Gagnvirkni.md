@@ -12,8 +12,9 @@ Interaction design, often abbreviated as IxD, is "the practice of designing inte
 
 - [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín - Interactive exhibitions](https://gagarin.is/)
+- [Soli](https://atap.google.com/soli/)
+- [Wearables](https://www.instructables.com/class/Wearable-Electronics-Class/)
 
----
 
 #### Graphical user interface (GUI)
 A form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator such as primary notation, instead of text-based user interfaces, typed command labels or text navigation. [Wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface)
@@ -30,11 +31,6 @@ A form of user interface that allows users to interact with electronic devices t
 
 ---
 
-#### Ýmis tól og tækni 
-
-- [Soli](https://atap.google.com/soli/)
-- [Wearables](https://www.instructables.com/class/Wearable-Electronics-Class/)
-
 <!--
 - [Process með Arduino, MPU6050](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
@@ -43,7 +39,7 @@ A form of user interface that allows users to interact with electronic devices t
 - [JavaScript Arduino Electronics](https://medium.com/@MateMarschalko/introduction-to-javascript-electronics-part-3-working-with-sensors-200872e42ef5)
 -->
 
----
+
 
 
 
