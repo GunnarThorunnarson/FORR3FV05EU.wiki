@@ -27,5 +27,6 @@ Dæmi um [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made
 
 - [Web of things hjá W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
 - [Sen­sors on Your Android Phone](https://www.guidingtech.com/59348/test-sensors-android-working-correctly/)
+- [Simulate Device Orientation With Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/device-mode/orientation)
 
 ---
