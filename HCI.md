@@ -12,6 +12,11 @@ Dæmi um [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made
 
 ---
 
+#### Graphical user interface (GUI)
+A form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator such as primary notation, instead of text-based user interfaces, typed command labels or text navigation. [Wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface)
+
+---
+
 #### Ýmis tól og tækni 
 
 - [Soli](https://atap.google.com/soli/)
@@ -20,13 +25,18 @@ Dæmi um [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
 - [Face recognition with OpenCV](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
 - [Depth sensors](https://jahya.net/blog/how-depth-sensor-works-in-5-minutes/)
+- [JavaScript Arduino Electronics]()
 
 ---
 
-#### Snjallsími og skynjarar
+#### Skynjarar í snjallsíma
 
+- [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
+- [Sensors For The Web!](https://developers.google.com/web/updates/2017/09/sensors-for-the-web)
+- [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
 - [Web of things hjá W3C](https://www.w3.org/TR/?tag=webapi#w3c_all)
-- [Sen­sors on Your Android Phone](https://www.guidingtech.com/59348/test-sensors-android-working-correctly/)
 - [Simulate Device Orientation With Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/device-mode/orientation)
 
 ---
+
+
