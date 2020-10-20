@@ -8,7 +8,8 @@ As a field of research, human–computer interaction is situated at the intersec
 #### Interactions (IX)
 Interaction design, often abbreviated as IxD, is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it.  [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
 
-Dæmi um [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made)
+- [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made)
+- [Gagarín - Interactive exhibitions](https://gagarin.is/)
 
 ---
 
