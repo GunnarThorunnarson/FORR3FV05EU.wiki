@@ -3,6 +3,8 @@ Studies the design and use of computer technology, focused on the interfaces bet
 
 As a field of research, human–computer interaction is situated at the intersection of computer science, behavioural sciences, design, media studies, and several other fields of study. 
 
+- [14 HCI dæmi](https://www.getsmarter.com/blog/market-trends/14-human-computer-interaction-examples/)
+
 ---
 
 #### Interactions (IX)
