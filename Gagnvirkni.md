@@ -20,18 +20,6 @@ A form of user interface that allows users to interact with electronic devices t
 
 ---
 
-#### Ýmis tól og tækni 
-
-- [Soli](https://atap.google.com/soli/)
-- [Wearables](https://www.instructables.com/class/Wearable-Electronics-Class/)
-- [Process með Arduino, MPU6050](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
-- [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
-- [Face recognition with OpenCV](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
-- [Depth sensors](https://jahya.net/blog/how-depth-sensor-works-in-5-minutes/)
-- [JavaScript Arduino Electronics]()
-
----
-
 #### Skynjarar í snjallsíma
 
 - [Sensor APIs](https://developer.mozilla.org/en-US/docs/Web/API/Sensor_APIs)
@@ -41,5 +29,22 @@ A form of user interface that allows users to interact with electronic devices t
 - [Simulate Device Orientation With Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/device-mode/orientation)
 
 ---
+
+#### Ýmis tól og tækni 
+
+- [Soli](https://atap.google.com/soli/)
+- [Wearables](https://www.instructables.com/class/Wearable-Electronics-Class/)
+
+<!--
+- [Process með Arduino, MPU6050](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
+- [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
+- [Face recognition with OpenCV](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
+- [Depth sensors](https://jahya.net/blog/how-depth-sensor-works-in-5-minutes/)
+- [JavaScript Arduino Electronics](https://medium.com/@MateMarschalko/introduction-to-javascript-electronics-part-3-working-with-sensors-200872e42ef5)
+-->
+
+---
+
+
 
 
