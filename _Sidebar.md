@@ -5,6 +5,7 @@
 * [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
 * [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
 * [Extended Reality (XR)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
+* [Gagnvirkni](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
 
 ### Verkefni 
 
