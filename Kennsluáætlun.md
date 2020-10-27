@@ -66,4 +66,26 @@
 
 ---
 
-#### Vika 43
+#### Vika 43 - (19.10. - 25.10)
+
+
+ - **Þriðjudagur** Teams: IX Fyrirlestur 
+ - **Fimmtudagur** Teams: Vetrarfrí
+
+---
+
+#### Vika 44 - (26.10. - 01.11)
+
+
+ - **Þriðjudagur** Teams: Verkefni 4
+ - **Fimmtudagur** Teams: Vinnutími
+
+---
+
+#### Vika 45 - (02.11. - 08.11)
+
+
+ - **Þriðjudagur** Teams: Vinnutími
+ - **Fimmtudagur** Teams: Vinnutími
+
+---
