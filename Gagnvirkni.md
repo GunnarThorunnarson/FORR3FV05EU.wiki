@@ -15,6 +15,7 @@ Interaction design, often abbreviated as IxD, is "the practice of designing inte
 - [Soli](https://atap.google.com/soli/)
 - [Wearables](https://www.instructables.com/class/Wearable-Electronics-Class/)
 
+---
 
 #### Graphical user interface (GUI)
 A form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator such as primary notation, instead of text-based user interfaces, typed command labels or text navigation. [Wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface)
