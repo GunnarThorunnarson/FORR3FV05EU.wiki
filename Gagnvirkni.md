@@ -37,7 +37,7 @@ Interaction design, often abbreviated as IxD, is "the practice of designing inte
 <!--
 - [Process með Arduino, MPU6050](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
-- [Face recognition with OpenCV](https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/)
+- [Simple Hand Gesture Recognition using OpenCV and JavaScript.](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
 - [Depth sensors](https://jahya.net/blog/how-depth-sensor-works-in-5-minutes/)
 - [JavaScript Arduino Electronics](https://medium.com/@MateMarschalko/introduction-to-javascript-electronics-part-3-working-with-sensors-200872e42ef5)
 -->
