@@ -18,7 +18,7 @@ Interaction design, often abbreviated as IxD, is "the practice of designing inte
 
 - [IX verkefni](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín - Interactive exhibitions](https://gagarin.is/)
-- [Soli](https://atap.google.com/soli/)
+- [Soli](https://atap.google.com/soli/) og [Gesture Detection með IR](https://create.arduino.cc/projecthub/electropeak/easy-motion-and-gesture-detection-by-pir-sensor-arduino-101fcc?ref=similar&ref_id=161047&offset=0)
 - [Wearables](https://www.instructables.com/class/Wearable-Electronics-Class/)
 
 ---
