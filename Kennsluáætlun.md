@@ -89,3 +89,13 @@
  - **Fimmtudagur** Teams: Vinnutími
 
 ---
+
+#### Vikur 46, 47, 48 og 49
+
+ - Verkefni 5
+
+---
+
+#### Vika 50
+
+ - Kynning.
