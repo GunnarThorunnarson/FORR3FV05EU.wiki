@@ -1,29 +1,25 @@
 
-[Kennsluáætlun (pdf)]() 
+[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/FORR3FV05EU_V21_S2.pdf) 
 
 
 ### Vikuskipulag 
 
 ---
-<!--
-#### Vika 35 - (25.08 - 28.08)
 
-  - **Kennt í Microsoft Teams (fjarkennsla)** 
+#### Vika 10 - (08.03 - 14.03)
+
+ 
   - Lærðu á [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) 
     - Skoðaðu sérstaklega [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
-  - Byrjaðu á [Verkefni 1.1 (SVG Logo)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 
 ---
+<!--
+#### Vika 11 - (15.03. - 21.03)
 
-
-#### Vika 36 - (31.08. - 06.09)
-
-  - Kláraðu Verkefni 1.1 (SVG Logo)
   - Skoðaðu [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
   - Lærðu grunnatriðin og hugtök í hreyfimyndagerð. 
 
 ---
-
 
 #### Vika 37 - (07.09. - 13.09)
 
