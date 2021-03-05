@@ -1,22 +1,28 @@
-SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) sem notast við XML-staðalinn. SVG er opinn staðall þróaður af W3C frá árinu 1999. Þar sem SVG-skjöl eru XML-skjöl er hægt að breyta þeim með hvaða XML-ritli sem er eða venjulegum textaritli en algengast er að notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape. Hægt er að skrifta SVG-myndir með ECMAScript til að gera þær gagnvirkar og hreyfa þær til. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+SVG (stendur fyrir Scalable Vector Graphics eða „stækkanlegar vigurmyndir“) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) sem notast við XML-staðalinn. SVG er opinn staðall þróaður af W3C frá árinu 1999. 
+
+Þar sem SVG-skjöl eru XML-skjöl er hægt að breyta þeim með hvaða XML-ritli sem er eða venjulegum textaritli en algengast er að notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape. 
+
+Hægt er að skrifta SVG-myndir með ECMAScript til að gera þær gagnvirkar og hreyfa þær til. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
 
    * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
    * SVG notar CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
    * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir og texta
 
-
-SVG Útgáfur:
+### SVG Útgáfur
 
 - SVG 1.1 became a W3C Recommendation on 14 January 2003
 - SVG 2.0 Candidate Recommendation stage 2016 (draft 20, 2018)
 - Two mobile profiles were introduced with SVG 1.1: SVG Tiny (SVGT) and SVG Basic (SVGB).
 
+---
 
 ### Dæmi um SVG 
  - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
  - [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
 
-### Bjargir og tutorials
+---
+
+### Tutorials
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/book/)
@@ -27,11 +33,14 @@ SVG Útgáfur:
 - [Ítarefni (myndbönd): Everything You Need To Know About SVG](https://css-tricks.com/lodge/svg/)
 -->
 
+---
+
 ### Kóðaritlar 
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [CodePen](https://codepen.io/)
 
+---
 
 ### Hugbúnaður 
 
