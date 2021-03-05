@@ -24,16 +24,16 @@ Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Anim
   - transition (easing), transform (rotate, scale, translate)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 
-<!--
-#### CSS animation: tutorials 
-- [SVG Animations with with Sass and Bourbon (logo)](https://thoughtbot.com/blog/svg-animations)
+---
 
 #### Anime.js: tutorials og vefgreinar
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
--->
 
----
+<!--
+#### CSS animation: tutorials 
+- [SVG Animations with with Sass and Bourbon (logo)](https://thoughtbot.com/blog/svg-animations)
 
 #### Dæmi um verkefni
 - [Nemendalausnir Haust 2019 með anime.js](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Synidaemi/Verkefni1Haust2019.md)
+-->
