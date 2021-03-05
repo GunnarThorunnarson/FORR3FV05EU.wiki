@@ -1,11 +1,11 @@
 
-[Kennsluáætlun (pdf)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/FORR3FV05EU_H20.pdf) 
+[Kennsluáætlun (pdf)]() 
 
 
 ### Vikuskipulag 
 
 ---
-
+<!--
 #### Vika 35 - (25.08 - 28.08)
 
   - **Kennt í Microsoft Teams (fjarkennsla)** 
@@ -99,3 +99,5 @@
 #### Vika 50
 
  - Kynning.
+
+-->
