@@ -1,12 +1,21 @@
 [Inkscape](https://inkscape.org/)
 
-#### Inkscape tutorials
-* [Inkscape grunnatriði (á íslensku)](https://www.youtube.com/playlist?list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ)
-* [Inkscape learn](https://inkscape.org/learn/)
-* [Inkscape Explained](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
-* [Tólin útskýrð](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
-* [Inkscape viðbætur](https://inkscape.org/gallery/=extension/)
+#### Grunnatriðin og umhverfið í Inkscape
+* [Inkscape kennsluefni (íslenska)](http://wiki.fablab.is/wiki/Inkscape_kennsluefni)
+* [Official Inkscape tutorials (enska)](https://inkscape.org/learn/tutorials/)
+* [Inkscape Explained, 8 myndbönd (enska)](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
+* [Inkscape Video Tutorials, 8 myndbönd (enska)](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
 
-#### Æfingaverkefni í Inkscape 
-* [Pen tool: kennslumyndband](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Kennsluefni/drawpen.webm)
-* [Pen tool: æfingaverkefni](https://github.com/GunnarThorunnarson/VESM1VS05AU/blob/master/Kennsluefni/03_01_DrawingPen.svg)
+---
+
+#### Æfingaverkefni og tutorials
+1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/VESM1VS/V21-1/blob/master/Kennsluefni/03_01_DrawingPen.svg) og
+[kennslumyndband (enska)](https://github.com/VESM1VS/V21-1/blob/master/Kennsluefni/drawpen.webm) 
+1. [Path functions, myndband (enska)](https://youtu.be/R8lE2wyfSYY?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC)
+1. [Að vinna med myndir (íslenska)](http://wiki.fablab.is/wiki/Inkscape_byrjendur_vinna_med_myndir)
+1. [Að flytja inn mynd og breyta í vektor, myndband (íslenska)](https://www.youtube.com/watch?v=37040oburxc&list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ&index=3)
+1. [Logos & icons myndbönd (enska)](https://inkscape.org/gallery/=tutorial/inkscape-beginner-tutorials/) 
+
+---
+
+![Inkskape umhverfið](https://github.com/VESM1VS/V21-1/blob/main/Myndir/900px-Inkscape-program-overview.jpg)
