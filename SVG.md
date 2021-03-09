@@ -16,7 +16,7 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 ---
 
-### Dæmi um SVG 
+#### Dæmi um SVG 
 
  ```HTML
  <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
@@ -29,7 +29,7 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 ---
 
-### Tutorials
+#### Tutorials
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/book/)
@@ -42,14 +42,14 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 ---
 
-### Kóðaritlar 
+#### Kóðaritlar 
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [CodePen](https://codepen.io/)
 
 ---
 
-### Hugbúnaður 
+#### Hugbúnaður 
 
 - [INKSCAPE til að teikna SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape)
 - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
