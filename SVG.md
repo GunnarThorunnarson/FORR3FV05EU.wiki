@@ -6,6 +6,8 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
    * SVG notar CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
    * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir og texta
 
+---
+
 #### SVG Útgáfur
 
 - SVG 1.1 became a W3C Recommendation on 14 January 2003
