@@ -17,6 +17,13 @@ Hægt er að skrifta SVG-myndir með ECMAScript til að gera þær gagnvirkar og
 ---
 
 ### Dæmi um SVG 
+
+ ```HTML
+ <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="5" cy="5" r="4" />
+</svg>
+ ```
+
  - [SVG can do THAT?!](http://slides.com/sdrasner/svg-can-do-that)
  - [The Wonderful World of SVG (myndband)](https://www.youtube.com/watch?v=tsGa-gcckwY)
 
