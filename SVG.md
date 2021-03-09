@@ -30,7 +30,7 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 ---
 
-#### Tutorials
+#### SVG Tutorials
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/book/)
@@ -43,16 +43,21 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 ---
 
-#### Kóðaritlar 
+#### Kóðaritlar til að vinna með SVG
 
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [CodePen](https://codepen.io/)
 
 ---
 
-#### Hugbúnaður 
+#### Forrit til að teikna SVG
 
 - [INKSCAPE til að teikna SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape)
 - [Adobe Illustrator til að teikna SVG (kostar)](https://www.adobe.com/products/illustrator.html)
+
+---
+
+#### Tól til að hreinsa SVG teikningu.
+
 - [tól á netinu til að hreinsa SVG](https://jakearchibald.github.io/svgomg/)
 - [SVG optimiser](http://petercollingridge.appspot.com/svg-optimiser)
