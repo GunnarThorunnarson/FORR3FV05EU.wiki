@@ -8,16 +8,16 @@
 
 #### Vika 10 - (08.03 - 14.03)
 
- 
-  - Lærðu á [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) 
-    - Skoðaðu sérstaklega [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
+
+  1. Lærðu á [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) með kóðaritli og Inkscape.
+  1. [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 
 ---
+
 <!--
 #### Vika 11 - (15.03. - 21.03)
 
-  - Skoðaðu [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
-  - Lærðu grunnatriðin og hugtök í hreyfimyndagerð. 
+  - [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
 
 ---
 
