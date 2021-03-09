@@ -1,9 +1,8 @@
+**SVG** (Scalable Vector Graphics) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) sem notast við XML-staðalinn. SVG er opinn staðall þróaður af W3C frá árinu 1999. 
 * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
 * SVG notar CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
 * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir og texta
 
-
-**SVG** (Scalable Vector Graphics) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) sem notast við XML-staðalinn. SVG er opinn staðall þróaður af W3C frá árinu 1999. <br>
 Þar sem SVG-skjöl eru XML-skjöl er hægt að breyta þeim með hvaða XML-ritli sem er eða venjulegum textaritli en algengast er að notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape. <br>
 Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og hreyfa þær til. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
 
