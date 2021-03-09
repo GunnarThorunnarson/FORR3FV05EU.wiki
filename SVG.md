@@ -11,9 +11,9 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 #### SVG Útgáfur
 
-- SVG 1.1 became a W3C Recommendation on 14 January 2003
-- SVG 2.0 Candidate Recommendation stage 2016 (draft 20, 2018)
-- Two mobile profiles were introduced with SVG 1.1: SVG Tiny (SVGT) and SVG Basic (SVGB).
+- SVG 1.1 became a W3C Recommendation on 14 January 2003.
+- Two mobile profiles: SVG Tiny (SVGT) and SVG Basic (SVGB).
+- SVG 2.0 Candidate Recommendation stage 2016 (draft 20, 2018).
 
 ---
 
@@ -57,7 +57,7 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 ---
 
-#### Tól til að hreinsa SVG teikningu.
+#### Tól til að hreinsa SVG teikningu
 
 - [tól á netinu til að hreinsa SVG](https://jakearchibald.github.io/svgomg/)
 - [SVG optimiser](http://petercollingridge.appspot.com/svg-optimiser)
