@@ -7,7 +7,7 @@
 * [Inkscape kennsluefni (íslenska)](http://wiki.fablab.is/wiki/Inkscape_kennsluefni)
 * [Official Inkscape tutorials (enska)](https://inkscape.org/learn/tutorials/)
 * [Inkscape Explained, 8 myndbönd (enska)](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&)
-* [Inkscape Video Tutorials, 8 myndbönd (enska)](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
+* [Ítarefni: Inkscape Video Tutorials, 8 myndbönd (enska)](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTSi9bKrvGR2_DBg0Tv8Dxo)
 
 ---
 
