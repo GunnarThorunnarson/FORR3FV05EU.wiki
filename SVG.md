@@ -3,8 +3,7 @@
 * SVG getur notað CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
 * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir og texta
 
-Þar sem SVG-skjöl eru XML-skjöl er hægt að breyta þeim með hvaða XML-ritli sem er eða venjulegum textaritli en algengast er að notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape. <br>
-Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og hreyfa þær til. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
+Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit sem styðja SVG-sniðið á borð við Adobe Illustrator og Inkscape [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics)
 
 
 ---
