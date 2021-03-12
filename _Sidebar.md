@@ -1,11 +1,11 @@
 ### Efnisyfirlit
 
-* [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kennslu%C3%A1%C3%A6tlun) 
-* [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
-* [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
-* [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
-* [Extended Reality (XR)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
-* [Gagnvirkni](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
+1. [Kennsluáætlun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kennslu%C3%A1%C3%A6tlun) 
+1. [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
+1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
+1. [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
+1. [Extended Reality (XR)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
+1. [Gagnvirkni](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
 
 ### Verkefni 
 
