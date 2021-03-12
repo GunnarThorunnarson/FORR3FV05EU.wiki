@@ -60,5 +60,5 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 
 #### Tól til að hreinsa SVG teikningu
 
-- [tól á netinu til að hreinsa SVG](https://jakearchibald.github.io/svgomg/)
+- [svgomg](https://jakearchibald.github.io/svgomg/)
 - [SVG optimiser](http://petercollingridge.appspot.com/svg-optimiser)
