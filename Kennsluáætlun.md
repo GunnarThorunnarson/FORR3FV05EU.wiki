@@ -14,13 +14,13 @@
 
 ---
 
-<!--
 #### Vika 11 - (15.03. - 21.03)
 
   - [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
-
+  - Verkefni 2
 ---
 
+<!--
 #### Vika 37 - (07.09. - 13.09)
 
   - Kláraðu [Verkefni 1.2 (SVG Logo með kvikun)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
