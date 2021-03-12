@@ -46,6 +46,7 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 
 - [Visual Studio Code](https://code.visualstudio.com/)  
    - _gagnlegt að hafa SVG, SVG Viewer extensions, SVG dev ..._
+   - [Working with SVG in VS Code](https://www.freecodecamp.org/news/things-you-need-to-know-about-working-with-svg-in-vs-code-63be593444dd/)
 - [CodePen](https://codepen.io/)
 
 ---
