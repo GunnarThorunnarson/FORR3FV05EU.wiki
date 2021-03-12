@@ -45,7 +45,8 @@ Hægt er að skrifa SVG-myndir með ECMAScript til að gera þær gagnvirkar og 
 
 #### Kóðaritlar til að vinna með SVG
 
-- [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)  
+   - _gagnlegt að hafa SVG, SVG Viewer extensions ofl._
 - [CodePen](https://codepen.io/)
 
 ---
