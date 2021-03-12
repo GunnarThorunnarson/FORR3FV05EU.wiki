@@ -19,7 +19,7 @@
 
 ---
 
-#### Að vinna með myndir
+#### Að vinna með myndir (raster graphic)
 1. [Að vinna med myndir (íslenska)](http://wiki.fablab.is/wiki/Inkscape_byrjendur_vinna_med_myndir)
 1. [Að flytja inn mynd og breyta í vektor, myndband (íslenska)](https://www.youtube.com/watch?v=37040oburxc&list=PLm7mAipxdK9_usfFFY3WY84ZJknJEeiUZ&index=3)
 
