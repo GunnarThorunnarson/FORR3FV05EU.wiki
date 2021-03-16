@@ -19,9 +19,12 @@ Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Anim
 ---
 
 #### Grunnatriði í kvikun
-- [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
-- [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
-- [Understanding Motion](https://material.io/design/motion/understanding-motion.html#principles)
+1. [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
+1. [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
+1. Motion
+   1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)
+   1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)
+   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing)
 
 ---
 
