@@ -19,7 +19,7 @@ Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Anim
 ---
 
 #### Grunnatriði í kvikun
-- [Hreyfimyndagerð og 12 reglur hennar](http://www.hvitahusid.is/is/blogg/hreyfimyndagerd-og-12-reglur-hennar)
+- [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
   - transition (easing), transform (rotate, scale, translate)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
