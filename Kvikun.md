@@ -20,13 +20,19 @@ Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Anim
 
 #### Grunnatriði í kvikun
 - [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
+- [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
+- [Understanding Motion](https://material.io/design/motion/understanding-motion.html#principles)
+
+---
+
+#### CSS kvikun
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
   - transition (easing), transform (rotate, scale, translate)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 
 ---
 
-#### Anime.js: tutorials og vefgreinar
+#### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
 
