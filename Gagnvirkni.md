@@ -23,6 +23,8 @@ Interaction design, often abbreviated as IxD, is "the practice of designing inte
 
 ---
 
+<!--
+- [Interaction: Material Design](https://material.io/design/interaction/gestures.html#principles)
 
 #### Skynjarar í snjallsíma
 
@@ -33,6 +35,7 @@ Interaction design, often abbreviated as IxD, is "the practice of designing inte
 - [Simulate Device Orientation With Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/device-mode/orientation)
 
 ---
+-->
 
 <!--
 - [Process með Arduino, MPU6050](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
