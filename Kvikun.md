@@ -34,6 +34,7 @@ Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Anim
 - [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/)
 - [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/)
 - [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f)
+   - [Kóðasýnidæmi](https://codepen.io/chriscoyier/pen/NRwANp)
 
 ---
 
