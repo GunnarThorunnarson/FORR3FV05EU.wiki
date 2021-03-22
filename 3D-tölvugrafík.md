@@ -19,9 +19,9 @@
 
 ### Three.js
 
-1. [Threejs](https://threejs.org/)
-1. [ThreeJS fundamentals](https://threejsfundamentals.org/)
-1. [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
+- [Threejs](https://threejs.org/)
+- [ThreeJS fundamentals](https://threejsfundamentals.org/)
+- [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
 
 ---
 
