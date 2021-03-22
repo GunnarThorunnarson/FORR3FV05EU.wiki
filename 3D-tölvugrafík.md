@@ -1,15 +1,12 @@
-### Rasterization
+### 3D tölvugrafík
+- [Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
+- [Basics of Ray Tracing (myndband 9:00)](https://youtu.be/gBPNO6ruevk)
+- [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 
-- [Vefgrein: Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [Ítarefni: Fundamentals of 3D Graphics (using three.js)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
-
----
-
-### Ray Tracing 
-
-- [Myndband: Basics of Ray Tracing](https://youtu.be/gBPNO6ruevk)
-- [Vefgrein: Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
+<!--
+- [Ítarefni (gamalt): Fundamentals of 3D Graphics (using three.js)](https://classroom.udacity.com/courses/cs291/lessons/68866048/concepts/1065730330923)
 - [Ítarefni: 3D Game Rendering 101 (vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
+-->
 
 ---
 
@@ -23,14 +20,17 @@
 
 ### Three.js
 
-- [Threejs](https://threejs.org/)
-- [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
-- [ThreeJS fundamentals](https://threejsfundamentals.org/)
-- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
+1. [Threejs](https://threejs.org/)
+1. [ThreeJS fundamentals](https://threejsfundamentals.org/)
+1. [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
 
 ---
 
+- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
+
 <!--
+
+- Að búa til 3D vefsíður: [react-three-fiber](https://github.com/pmndrs/react-three-fiber)
 
 ### 3D Models
 - [Blender](https://www.blender.org/)
