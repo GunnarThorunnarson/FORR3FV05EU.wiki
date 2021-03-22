@@ -1,4 +1,3 @@
-### 3D tölvugrafík
 - [Explaining basic 3D theory (Rendering pipeline.)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Basics of Ray Tracing (myndband 9:00)](https://youtu.be/gBPNO6ruevk)
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
