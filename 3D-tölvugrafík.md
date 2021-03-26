@@ -4,6 +4,10 @@
 - [Explaining basic 3D theory (Rendering pipeline)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [3D Game Rendering 101 (5 vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
 
+<!--
+- [Physically Based Rendering](https://discoverthreejs.com/book/first-steps/physically-based-rendering/)
+-->
+
 ---
 
 ### WebGL
