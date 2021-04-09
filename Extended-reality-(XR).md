@@ -10,6 +10,8 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 Skoðum nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020)
 
+<!-- Að búa til AR tutorial https://www.youtube.com/watch?v=ia0dGouLAzE&t=43s-->
+
 ---
 
 ## WebXR 
