@@ -31,14 +31,14 @@
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
 
 ---
-
-### Three.JS (myndbönd)
+<!--
+### Three.JS Tutorials (myndbönd)
 - DesignCourse 
-  1. [Getting Started with THREE.JS in 2021!](https://www.youtube.com/watch?v=pUgWfqWZWmM)
-  1. [(old setup)Three.js Crash Course for Absolute Beginners - 3D in the Browser](https://www.youtube.com/watch?v=6oFvqLfRnsU)
-  1. [ThreeJS Displacement & AlphaMaps - Create a 3D Terrain!](https://youtu.be/2AQLMZwQpDo?list=PL0lNJEnwfVVO4sNO2WDq_h73w-eHQStCB)
-- [Red Stapler: 15 myndbönd](https://www.youtube.com/playlist?list=PLbu98QxRH81KkLTN00OXhD8Y-pRVgTCnM)
-
+  1. [2021: Getting Started with THREE.JS in 2021!](https://www.youtube.com/watch?v=pUgWfqWZWmM)
+  1. [2019: Crash Course for Absolute Beginners (TweenMax (GreenSock) fyrir animation)](https://www.youtube.com/watch?v=6oFvqLfRnsU)
+  1. [2021: ThreeJS Displacement & AlphaMaps - Create a 3D Terrain!](https://youtu.be/2AQLMZwQpDo?list=PL0lNJEnwfVVO4sNO2WDq_h73w-eHQStCB)
+- [2018: Tutorials for Beginners (myndbönd)](https://www.youtube.com/playlist?list=PLbu98QxRH81KkLTN00OXhD8Y-pRVgTCnM)
+-->
 
 
 <!--
