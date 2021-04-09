@@ -21,10 +21,21 @@
 ### Three.js
 
 - [Threejs](https://threejs.org/)
-- [ThreeJS fundamentals](https://threejsfundamentals.org/)
 - [Discover ThreeJS](https://discoverthreejs.com/book/contents/)
+- [ThreeJS fundamentals](https://threejsfundamentals.org/)
+
 
 ---
+
+#### Three.JS (myndbönd)
+- DesignCourse 
+  1. [Getting Started with THREE.JS in 2021!](https://www.youtube.com/watch?v=pUgWfqWZWmM)
+  1. [(old setup)Three.js Crash Course for Absolute Beginners - 3D in the Browser](https://www.youtube.com/watch?v=6oFvqLfRnsU)
+  1. [ThreeJS Displacement & AlphaMaps - Create a 3D Terrain!](https://youtu.be/2AQLMZwQpDo?list=PL0lNJEnwfVVO4sNO2WDq_h73w-eHQStCB)
+- [Red Stapler: 15 myndbönd](https://www.youtube.com/playlist?list=PLbu98QxRH81KkLTN00OXhD8Y-pRVgTCnM)
+
+---
+
 ### Tól
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
