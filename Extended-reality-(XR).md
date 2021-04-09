@@ -22,19 +22,16 @@ The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_De
 - [Kynning](https://josdirksen.github.io/devoxx-2018-threejs/slides/#/9/1)
 - [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals)
 
-### VR
-- [Three.js með WebXR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
+### WebVR með Three.js
+- [Fundamentals: Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
 - [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
 
-### AR
+### AR með Three.js
 - [AR.js (þarf ekki ARCore)](https://ar-js-org.github.io/AR.js-Docs/) 
 - [A-Frame (WebXR-based apps)](https://aframe.io/)
 
 <!--
-
 - [sýnidæmi](https://stemkoski.github.io/AR-Examples/) 
-- [sýnidæmi II](https://jeromeetienne.github.io/AR.js-docs/misc/EXAMPLES.html)
-
 -->
 
 ---
