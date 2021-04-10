@@ -15,10 +15,14 @@ Nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-
 
 ## WebXR
 
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. WebXR provide real world information; Surfaces, objects etc. Use hit test to determine collisions. [WebXR samples](https://immersive-web.github.io/webxr-samples/)
+[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. WebXR provide real world information; Surfaces, objects etc. Use hit test to determine collisions.  
+
+- [WebXR samples](https://immersive-web.github.io/webxr-samples/)
+- [WebXR emulator extension](https://blog.mozvr.com/webxr-emulator-extension/)
+
 
 <!--
-The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br>
+The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br> 
 
 For more information see [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
 
@@ -30,11 +34,11 @@ For more information see [WebXR Device API Specification](https://github.com/imm
 ---
 
 ## AR/VR með Three.js
-- [WebXR - VR Three.js](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
-- [WebXR - VR Fundamentals](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
-- [WebXR - AR](https://immersiveweb.dev/#three.js)
-- [A-Frame](https://aframe.io/), WebXR-based apps, a web framework for VR 
-- [AR.js (library)](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
+- [Three.js: How to create VR content](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
+- [Fundamentals: Three.JS VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
+- [WebXR: AR with Three.js](https://immersiveweb.dev/#three.js)
+- [A-Frame, WebXR-based apps framework for VR](https://aframe.io/)
+- [AR.js, library (Image Tracking, Location based AR and Marker tracking)](https://ar-js-org.github.io/AR.js-Docs/)
 
 <!--
 - [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
