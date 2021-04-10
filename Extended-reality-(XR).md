@@ -30,8 +30,9 @@ For more information see [WebXR Device API Specification](https://github.com/imm
 ---
 
 ## AR/VR með Three.js
-- [VR Three.js](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
-- [VR Fundamentals](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
+- [WebXR - VR Three.js](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
+- [WebXR - VR Fundamentals](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
+- [WebXR - AR](https://immersiveweb.dev/#three.js)
 - [A-Frame](https://aframe.io/), WebXR-based apps, a web framework for VR 
 - [AR.js (library)](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
 
