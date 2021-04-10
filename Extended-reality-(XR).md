@@ -8,7 +8,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [Unity AR Foundation](https://unity.com/unity/features/arfoundation) og [Unity XR](https://learn.unity.com/course/introduction-to-xr-vr-ar-and-mr-foundations) 
 - VR/AR tól; [Hololens 2](https://www.microsoft.com/en-us/hololens), [Magic leap](https://www.magicleap.com/en-us), [Lightform](https://lightform.com/) 
 
-Skoðum nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020)
+Nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020)
 
 <!-- Að búa til AR tutorial https://www.youtube.com/watch?v=ia0dGouLAzE&t=43s-->
 
@@ -24,7 +24,7 @@ See also [WebXR Device API Specification](https://github.com/immersive-web/webxr
 
 ### AR/VR með Three.js
 - [Fundamentals: Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
-- [A-Frame](https://aframe.io/), WebXR-based apps
+- [A-Frame](https://aframe.io/), WebXR-based apps, a web framework for VR 
 - [AR.js](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
 
 <!--
