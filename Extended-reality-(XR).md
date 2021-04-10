@@ -16,9 +16,7 @@ Nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-
 
 ## WebXR
 
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers.
-
-WEB-XR provide real world information; Surfaces, objects etc. Use hit test to determine collisions. [WebXR samples](https://immersive-web.github.io/webxr-samples/)
+[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. WebXR provide real world information; Surfaces, objects etc. Use hit test to determine collisions. [WebXR samples](https://immersive-web.github.io/webxr-samples/)
 
 <!--
 The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br>
