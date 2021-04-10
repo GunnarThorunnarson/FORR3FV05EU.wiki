@@ -23,9 +23,9 @@ The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_De
 See also [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
 
 ### AR/VR með Three.js
-- [Fundamentals: Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
-- [A-Frame](https://aframe.io/), WebXR-based apps, a web framework for VR 
-- [AR.js](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
+- [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html), Fundamentals
+- [A-Frame (framework)](https://aframe.io/), WebXR-based apps, a web framework for VR 
+- [AR.js (library)](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
 
 <!--
 - [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
