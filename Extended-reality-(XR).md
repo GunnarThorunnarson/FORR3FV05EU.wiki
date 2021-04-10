@@ -16,13 +16,19 @@ Nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-
 
 ## WebXR
 
-[WebXR](https://developers.google.com/ar/develop/webxr) is a group of open standards that allows AR and VR in browsers.
-
-
-The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br>
-For more information see [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
+[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers.
 
 WEB-XR provide real world information; Surfaces, objects etc. Use hit test to determine collisions. [WebXR samples](https://immersive-web.github.io/webxr-samples/)
+
+<!--
+The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br>
+
+For more information see [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
+
+
+[WebXR](https://developers.google.com/ar/develop/webxr) uses ARCore to power AR experiences on the Google Chrome browser on Android devices.
+-->
+
 
 ---
 
