@@ -17,7 +17,8 @@
 #### Vika 11 - (15.03. - 21.03)
 
   - [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
-  - Verkefni 2
+  - [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni2.md)
+
 ---
 
 
@@ -34,24 +35,31 @@
   - [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni3.md)
 
 ---
+
+#### Vika 15 - (12.04. - 18.04)
+
+  - Klára [verkefni 3](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni3.md)
+  - [XR og WebXR](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
+
+---
+
 <!--
 
----
+#### Vika 16 - (19.04. - 25.04)
 
-#### Vika 42 - (12.10. - 18.10)
-
- - **Þriðjudagur** Teams: AR/VR/MR Fyrirlestur
- - **Fimmtudagur** Teams: Verkefni 3
+  - [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni4.md)
 
 ---
 
-#### Vika 43 - (19.10. - 25.10)
+#### Vika 17 - (26.04. - 02.05)
+  
+ - [Gagnvirkni IX](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
+ - [Verkefni 5]()
 
+#### Vika 18 - (03.05. - 09.05)
 
- - IX Fyrirlestur 
-
+ -  [Verkefni 5]()
 
 ---
-
 
 -->
