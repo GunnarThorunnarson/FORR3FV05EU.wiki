@@ -22,15 +22,13 @@ Web Virtual Reality (WebVR) and the related Web Augmented Reality or (WebAR) are
 The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br>
 See also [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
 
-### WebVR með Three.js
+### AR/VR með Three.js
 - [Fundamentals: Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
-- [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
-
-### AR með Three.js
-- [AR.js (þarf ekki ARCore)](https://ar-js-org.github.io/AR.js-Docs/) 
-- [A-Frame (WebXR-based apps)](https://aframe.io/)
+- [A-Frame](https://aframe.io/), WebXR-based apps
+- [AR.js](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
 
 <!--
+- [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
 - [sýnidæmi](https://stemkoski.github.io/AR-Examples/) 
 -->
 
