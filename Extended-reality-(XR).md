@@ -14,7 +14,7 @@ Nokkur [AR sýnidæmi](https://mobidev.biz/blog/augmented-reality-future-trends-
 
 ---
 
-## [WebXR](https://developers.google.com/ar/develop/webxr/arcore-comparison)
+## [WebXR](https://developers.google.com/ar/develop/webxr)
 
 Web Virtual Reality (WebVR) and the related Web Augmented Reality or (WebAR) are both new technologies (WebXR API).
 [WebXR](https://josdirksen.github.io/devoxx-2018-threejs/slides/#/9/1) is a group of open standards that allows AR and VR in browsers.
