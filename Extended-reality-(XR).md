@@ -24,7 +24,9 @@ For more information see [WebXR Device API Specification](https://github.com/imm
 
 WEB-XR provide real world information; Surfaces, objects etc. Use hit test to determine collisions. [WebXR samples](https://immersive-web.github.io/webxr-samples/)
 
-### AR/VR með Three.js
+---
+
+## AR/VR með Three.js
 - [Three.js VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html), Fundamentals
 - [A-Frame](https://aframe.io/), WebXR-based apps, a web framework for VR 
 - [AR.js (library)](https://ar-js-org.github.io/AR.js-Docs/), Image Tracking, Location based AR and Marker tracking.
