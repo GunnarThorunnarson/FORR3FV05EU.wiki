@@ -19,6 +19,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 [WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. WebXR provide real world information; Surfaces, objects etc. Use hit test to determine collisions.  
 
 - [WebXR samples](https://immersive-web.github.io/webxr-samples/)
+- [WebXR (Google)](https://developers.google.com/ar/develop/webxr)
 - [WebXR emulator extension](https://blog.mozvr.com/webxr-emulator-extension/)
 
 
