@@ -5,7 +5,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [Grunnhugtök í XR með ArCore](https://developers.google.com/ar/discover/concepts#user_interaction)
 
 
-#### Algengar leiðir að vinna með XR
+### Algengar leiðir að vinna með XR
 
 - [Google AR & VR](https://arvr.google.com/) og [ARCore](https://developers.google.com/ar)
 - [ARKit (Apple)](https://developer.apple.com/augmented-reality/) 
