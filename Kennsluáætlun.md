@@ -39,17 +39,17 @@
 #### Vika 15 - (12.04. - 18.04)
 
   - Klára [verkefni 3](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni3.md)
-  - [XR og WebXR](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
 
 ---
 
-<!--
 
 #### Vika 16 - (19.04. - 25.04)
 
+  - [XR og WebXR](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
   - [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni4.md)
 
 ---
+<!--
 
 #### Vika 17 - (26.04. - 02.05)
   
