@@ -5,7 +5,10 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [AR trends](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020)
 - XR Hardware; [Hololens 2](https://www.microsoft.com/en-us/hololens), [Magic leap](https://www.magicleap.com/en-us), [Lightform](https://lightform.com/) 
 
-<!-- [Sýndarveruleiki – byltingin handan við hornið](https://www.efla.is/blogg/framtidin/syndarveruleiki-byltingin-handan-vid-hornid) -->
+<!-- 
+- [Sýndarveruleiki – byltingin handan við hornið](https://www.efla.is/blogg/framtidin/syndarveruleiki-byltingin-handan-vid-hornid) 
+- https://www.origo.is/blogg/139158
+-->
 
 ### Ways to work with XR
 
