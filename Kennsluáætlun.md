@@ -45,7 +45,7 @@
 
 #### Vika 16 - (19.04. - 25.04)
 
-  - [XR og WebXR](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Extended-reality-(XR))
+  - [XR og WebXR](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Framlengdur-veruleiki-(XR))
   - [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni4.md)
 
 ---
