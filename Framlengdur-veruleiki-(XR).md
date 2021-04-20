@@ -41,6 +41,7 @@ For more information see [WebXR Device API Specification](https://github.com/imm
 - [Three.js: How to create VR content](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
 - [Fundamentals: Three.JS VR](https://threejsfundamentals.org/threejs/lessons/threejs-webvr.html)
 - [WebXR: AR with Three.js](https://immersiveweb.dev/#three.js)
+- [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR)
 
 ### AR/VR libraries with Three.js
 - [A-Frame, framework for VR based on three.js](https://aframe.io/)
