@@ -26,6 +26,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 - [WebXR samples](https://immersive-web.github.io/webxr-samples/)
 - [WebXR (Google)](https://developers.google.com/ar/develop/webxr)
+- [WebXR Device API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API)
 - [WebXR emulator extension fyrir VR](https://blog.mozvr.com/webxr-emulator-extension/)
 - [WebXR Viewer (vafri) fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
 
