@@ -63,8 +63,3 @@
 
 ---
 
-#### Vika 19 - (09.05. - 12.05)
-
- - [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni5.md)
-
----
