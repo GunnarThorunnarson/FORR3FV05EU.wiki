@@ -49,17 +49,22 @@
   - [Verkefni 4](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni4.md)
 
 ---
-<!--
 
 #### Vika 17 - (26.04. - 02.05)
   
- - [Gagnvirkni IX](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
- - [Verkefni 5]()
-
-#### Vika 18 - (03.05. - 09.05)
-
- -  [Verkefni 5]()
+ - [Gagnvirkni](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
+ - [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni5.md)
 
 ---
 
--->
+#### Vika 18 - (03.05. - 09.05)
+
+ - [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni5.md)
+
+---
+
+#### Vika 19 - (09.05. - 12.05)
+
+ - [Verkefni 5](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni5.md)
+
+---
