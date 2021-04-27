@@ -13,7 +13,7 @@ As a field of research, human–computer interaction is situated at the intersec
 ---
 
 ### Interaction design (IxD)
-IxD, is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it.  [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
+IxD is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it.  [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
 
 - [Interaction design (gestures, selection, states)](https://material.io/design/interaction/gestures.html#principles)
 - [Communication design (Data formats, charts, maps)](https://material.io/design/communication/confirmation-acknowledgement.html#usage)
