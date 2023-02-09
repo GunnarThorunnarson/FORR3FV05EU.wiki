@@ -21,15 +21,13 @@ IxD is "the practice of designing interactive digital products, environments, sy
 - [Communication design (data visualization, dashboards, launch screen](https://material.io/design/communication/confirmation-acknowledgement.html#usage)
 - [Machine learning design (live camera, object detection, barcode scanning)]()
 
----
-
 #### IX Projects 
 - [IX student projects](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín](https://gagarin.is/)
 
 ---
 
-#### Gestures 
+### Gestures 
 - [Soli](https://atap.google.com/soli/) and [Gesture Detection with IR](https://create.arduino.cc/projecthub/electropeak/easy-motion-and-gesture-detection-by-pir-sensor-arduino-101fcc?ref=similar&ref_id=161047&offset=0)
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
 - [Hand Gesture Recognition using OpenCV and JavaScript.](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
@@ -37,13 +35,14 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 ---
 
-#### Web APIs and services
+### Web APIs and services
   - [Sensors For The Web!](https://developers.google.com/web/updates/2017/09/sensors-for-the-web)
   - [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
   - [Web of things (W3C)](https://www.w3.org/TR/?tag=webapi#w3c_all)
   - [JavaScript Azure Cognitive Services modules](https://docs.microsoft.com/en-us/javascript/api/overview/azure/cognitive-services?view=azure-node-latest) 
 
 ---
+
 
 
 
