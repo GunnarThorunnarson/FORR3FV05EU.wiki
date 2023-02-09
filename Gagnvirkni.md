@@ -1,12 +1,3 @@
----
-
-### Graphical user interface (GUI)
-A form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator such as primary notation, instead of text-based user interfaces, typed command labels or text navigation. [Wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface). <br>
-
-[7GUIs](https://eugenkiss.github.io/7guis/) (7 Graphical User Interfaces) is a programming benchmark to compare implementations in terms of their notation. 7GUIs defines 7 tasks that represent typical challenges in GUI programming. [7GUIs](https://7guis.bradwoods.io/) by Brad Woods implements the 7 tasks using vanilla HTML, CSS & JavaScript.
-
----
-
 ### Human computer interactions (HCI)
 Studies the design and use of computer technology, focused on the interfaces between people (users) and computers. Researchers in the field of HCI observe the ways in which humans interact with computers and design technologies that let humans interact with computers in novel ways. [Wikipedia](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 
