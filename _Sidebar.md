@@ -8,8 +8,9 @@
 1. [Gagnvirkni](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
 1. [Grafískt viðmót (GUI)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Vi%C3%B0m%C3%B3t)
 
-### Verkefni 
 <!--
+### Verkefni 
+
 * [Verkefni 1](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni1.md)
 * [Verkefni 2](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni2.md)
 * [Verkefni 3](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/Verkefni3.md)
