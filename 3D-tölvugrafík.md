@@ -21,7 +21,7 @@
 ### Three.js
 
 - [Threejs](https://threejs.org/)
-- [Discover ThreeJS](https://discoverthreejs.com/book/contents/) _kafli 1_
+- [Discover ThreeJS](https://discoverthreejs.com/book/) 
 - [ThreeJS fundamentals](https://threejs.org/manual/)
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
 
