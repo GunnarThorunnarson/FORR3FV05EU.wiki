@@ -5,8 +5,7 @@
 1. [3D tölvugrafík](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3D-t%C3%B6lvugraf%C3%ADk)
 1. [Framlengdur veruleiki (AR)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Framlengdur-veruleiki-(XR))
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
-1. [Gagnvirkni](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
-1. [Grafískt viðmót (GUI)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Vi%C3%B0m%C3%B3t)
+1. [Gagnvirk viðmót](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Gagnvirkni)
 
 ### Verkefni 
 
