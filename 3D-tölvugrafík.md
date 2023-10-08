@@ -12,7 +12,7 @@
 
 ### WebGL
 
-- [WebGL Experiments)](https://experiments.withgoogle.com/search?q=WebGL)
+- [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
 - [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
 
