@@ -34,17 +34,16 @@ IxD is "the practice of designing interactive digital products, environments, sy
 ---
 
 ### Custom UI Elements
+_SVG + CSS + JS, að búa til UI component frá grunni_
 
-1. SVG + CSS + JS, að búa til UI component frá grunni.
 1. [Material Design](https://material.io/components) 
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
     -  make custom elements with dedicated UI, style, and logic in one consolidated place 
 1. [JavaScript modules](https://v8.dev/features/modules)
 1. State Based UI
    - [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
-   - [State Based UI - Kennari](https://github.com/GunnarThorunnarson/Kennari-FORR3JS05DU/blob/master/UI/StateBasedUI.md)
-1. JS UI Söfn: 
-   - [React](https://reactjs.org/), Vue.js
+1. JS UI söfn: 
+   - [React](https://reactjs.org/)
    - [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
 
 ---
