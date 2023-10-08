@@ -26,14 +26,14 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 ---
 
+<!--
 ### Web APIs and services
   - [Sensors For The Web!](https://developers.google.com/web/updates/2017/09/sensors-for-the-web)
   - [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
   - [Web of things (W3C)](https://www.w3.org/TR/?tag=webapi#w3c_all)
   - [JavaScript Azure Cognitive Services modules](https://docs.microsoft.com/en-us/javascript/api/overview/azure/cognitive-services?view=azure-node-latest) 
 
----
-
+-->
 
 
 
