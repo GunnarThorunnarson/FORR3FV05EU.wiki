@@ -33,10 +33,7 @@
 
 ---
 
-
 <!--
-
-- Að búa til 3D vefsíður: [react-three-fiber](https://github.com/pmndrs/react-three-fiber)
 
 ### 3D Models
 - [Blender](https://www.blender.org/)
