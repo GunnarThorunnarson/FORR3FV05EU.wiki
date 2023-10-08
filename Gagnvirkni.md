@@ -40,8 +40,7 @@ _SVG + CSS + JS, að búa til UI component frá grunni_
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
     -  make custom elements with dedicated UI, style, and logic in one consolidated place 
 1. [JavaScript modules](https://v8.dev/features/modules)
-1. State Based UI
-   - [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
+1. [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. JS UI söfn: 
    - [React](https://reactjs.org/)
    - [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
