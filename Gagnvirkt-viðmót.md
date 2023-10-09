@@ -25,23 +25,26 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 ---
 
-### Custom UI Elements
-_SVG + CSS + JS, að búa til UI component frá grunni_
+### Custom UI components
 
+1. [State-Based UI component](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template#state-based-ui)
 1. [Material Design](https://material.io/components) 
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
-    -  make custom elements with dedicated UI, style, and logic in one consolidated place 
 1. [JavaScript modules](https://v8.dev/features/modules)
-1. [State-Based UI](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template)
 1. JS UI söfn: 
+   - [P5.js](https://p5js.org/)
+   - [D3.js](https://d3js.org/)
    - [React](https://reactjs.org/)
-   - [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
+
+<!--  
+ - [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
+--> 
 
 ---
 
 ### Gestures 
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585) & [Hand Gesture Recognition using OpenCV and JavaScript](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
-- [Process með Arduino/ESP32/RPi](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
+- [Processing með Arduino/ESP32/RPi](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
 
 ---
 
