@@ -25,14 +25,6 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 ---
 
-### Gestures 
-- [Soli](https://atap.google.com/soli/) and [Gesture Detection with IR](https://create.arduino.cc/projecthub/electropeak/easy-motion-and-gesture-detection-by-pir-sensor-arduino-101fcc?ref=similar&ref_id=161047&offset=0)
-- [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
-- [Hand Gesture Recognition using OpenCV and JavaScript.](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
-- [Process með Arduino, MPU6050](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
-
----
-
 ### Custom UI Elements
 _SVG + CSS + JS, að búa til UI component frá grunni_
 
@@ -44,6 +36,12 @@ _SVG + CSS + JS, að búa til UI component frá grunni_
 1. JS UI söfn: 
    - [React](https://reactjs.org/)
    - [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
+
+---
+
+### Gestures 
+- [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585) & [Hand Gesture Recognition using OpenCV and JavaScript](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
+- [Process með Arduino/ESP32/RPi](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
 
 ---
 
