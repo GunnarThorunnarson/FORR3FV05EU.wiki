@@ -1,4 +1,4 @@
-### Vikuáætlun  _drög_
+### Vikuáætlun 
 
 | Vika | Mánudagur (2x50 mín) | Miðvikudagur (2x50 mín) | Fimmtudagur (4x50 mín) |
 | --- | --- | --- | --- |
