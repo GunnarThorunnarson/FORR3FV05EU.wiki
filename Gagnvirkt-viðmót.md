@@ -28,11 +28,10 @@ IxD is "the practice of designing interactive digital products, environments, sy
 ### Custom UI components
 
 1. [State-Based UI component](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template#state-based-ui)
-1. [Material Design](https://material.io/components) 
+1. [Material Design components](https://material.io/components) og [Material UI Design](https://mui.com/material-ui/) (React) 
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
 1. [JavaScript modules](https://v8.dev/features/modules)
 1. JS UI söfn: 
-   - [Material Design components](https://mui.com/material-ui/)
    - [P5.js](https://p5js.org/) byggt á [Processing](https://processing.org/)
    - [D3.js](https://d3js.org/)
    - [React](https://reactjs.org/) (Vefforritun II)
