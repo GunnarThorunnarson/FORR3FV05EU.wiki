@@ -30,9 +30,7 @@ IxD is "the practice of designing interactive digital products, environments, sy
 - [IX student projects](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín](https://gagarin.is/)
 
----
-
-### Gestures 
+#### Gestures 
 - [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585) & [Hand Gesture Recognition using OpenCV and JavaScript](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
 - [Processing](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
