@@ -5,6 +5,15 @@ A form of user interface that allows users to interact with electronic devices t
 
 ---
 
+### Custom UI components
+
+1. [State-Based UI component](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template#state-based-ui)
+1. [Material Design components](https://material.io/components) (Google) og [Material UI Design](https://mui.com/material-ui/) (React) 
+1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
+1. [JavaScript modules](https://v8.dev/features/modules)
+
+---
+
 ### Human computer interactions (HCI)
 Studies the design and use of computer technology, focused on the interfaces between people (users) and computers. Researchers in the field of HCI observe the ways in which humans interact with computers and design technologies that let humans interact with computers in novel ways. [Wikipedia](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 
@@ -22,15 +31,6 @@ IxD is "the practice of designing interactive digital products, environments, sy
 #### IX Projects 
 - [IX student projects](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín](https://gagarin.is/)
-
----
-
-### Custom UI components
-
-1. [State-Based UI component](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template#state-based-ui)
-1. [Material Design components](https://material.io/components) (Google) og [Material UI Design](https://mui.com/material-ui/) (React) 
-1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
-1. [JavaScript modules](https://v8.dev/features/modules)
 
 ---
 
