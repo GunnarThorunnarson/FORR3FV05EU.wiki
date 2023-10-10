@@ -32,13 +32,6 @@ IxD is "the practice of designing interactive digital products, environments, sy
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
 1. [JavaScript modules](https://v8.dev/features/modules)
 
-<!--  
-1. JS UI söfn: 
-   - [P5.js](https://p5js.org/) byggt á [Processing](https://processing.org/)
-   - [D3.js](https://d3js.org/)
-- [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
---> 
-
 ---
 
 ### Gestures 
