@@ -31,31 +31,22 @@ IxD is "the practice of designing interactive digital products, environments, sy
 1. [Material Design components](https://material.io/components) (Google) og [Material UI Design](https://mui.com/material-ui/) (React) 
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
 1. [JavaScript modules](https://v8.dev/features/modules)
+
+<!--  
 1. JS UI söfn: 
    - [P5.js](https://p5js.org/) byggt á [Processing](https://processing.org/)
    - [D3.js](https://d3js.org/)
-   - [React](https://reactjs.org/) (Vefforritun II)
-
-<!--  
- - [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
+- [Writing a Front End Component With Vanilla JS](https://medium.com/swlh/writing-a-front-end-component-with-vanilla-js-8a8fbff56299)
 --> 
 
 ---
 
 ### Gestures 
+- [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585) & [Hand Gesture Recognition using OpenCV and JavaScript](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
-- [Processing með Arduino/ESP32/RPi](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
+- [Processing](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
 
----
 
-<!--
-### Web APIs and services
-  - [Sensors For The Web!](https://developers.google.com/web/updates/2017/09/sensors-for-the-web)
-  - [Generic Sensor API playground](https://intel.github.io/generic-sensor-demos/)
-  - [Web of things (W3C)](https://www.w3.org/TR/?tag=webapi#w3c_all)
-  - [JavaScript Azure Cognitive Services modules](https://docs.microsoft.com/en-us/javascript/api/overview/azure/cognitive-services?view=azure-node-latest) 
-
--->
 
 
 
