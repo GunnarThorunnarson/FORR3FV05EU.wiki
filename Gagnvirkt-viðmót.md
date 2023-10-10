@@ -3,9 +3,7 @@ A form of user interface that allows users to interact with electronic devices t
 
 [7GUIs](https://eugenkiss.github.io/7guis/) (7 Graphical User Interfaces) is a programming benchmark to compare implementations in terms of their notation. 7GUIs defines 7 tasks that represent typical challenges in GUI programming. [7GUIs](https://7guis.bradwoods.io/) by Brad Woods implements the 7 tasks using vanilla HTML, CSS & JavaScript.
 
----
-
-### Custom UI components
+#### Custom UI components
 
 1. [State-Based UI component](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template#state-based-ui)
 1. [Material Design components](https://material.io/components) (Google) og [Material UI Design](https://mui.com/material-ui/) (React) 
