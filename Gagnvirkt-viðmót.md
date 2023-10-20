@@ -3,10 +3,10 @@ A form of user interface that allows users to interact with electronic devices t
 
 [7GUIs](https://eugenkiss.github.io/7guis/) (7 Graphical User Interfaces) is a programming benchmark to compare implementations in terms of their notation. 7GUIs defines 7 tasks that represent typical challenges in GUI programming. [7GUIs](https://7guis.bradwoods.io/) by Brad Woods implements the 7 tasks using vanilla HTML, CSS & JavaScript.
 
-#### Custom UI components
+#### User interface (UI) 
+UI is just "user interface." GUI is a subset of UI. UI can include non-graphical interfaces such as screen readers or command line interfaces which aren't considered GUI.
 
-1. [State-Based UI component](https://github.com/GunnarThorunnarson/FORR3JS05DU/wiki/Template#state-based-ui)
-1. [Material Design components](https://material.io/components) (Google) og [Material UI Design](https://mui.com/material-ui/) (React) 
+1. [Material Design components](https://material.io/components) & [Material UI](https://mui.com/material-ui/) (Google)  
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
 1. [JavaScript modules](https://v8.dev/features/modules)
 
