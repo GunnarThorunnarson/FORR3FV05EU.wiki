@@ -1,7 +1,7 @@
 ## Viðmótforritun (FORR3FV05EU)
 
 Nemendur fást við notendaupplifun (UX), viðmót (UI) og viðmótsforritun fyrir mismunandi aðstæður og umhverfi.
-Við vinnum með SVG (2D), WebGL (3D) og viðbættan veruleika (e. Augmented Reality). Ýmis söfn, tæki og tól eru skoðuð og notuð. Áhersla er lögð á sköpun gagnvirkrar frumgerðar. <br> 
+Við vinnum með 2D tölvugrafík (SVG), kvikun, 3D tölvugrafík (WebGL / Three.js) og framlengdan veruleika (XR). Ýmis söfn, tæki og tól eru skoðuð og notuð. Áhersla er lögð á sköpun gagnvirkrar frumgerðar. <br> 
 
 
 
