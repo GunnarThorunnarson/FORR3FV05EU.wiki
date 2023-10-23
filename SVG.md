@@ -45,7 +45,7 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 #### Kóðaritlar til að vinna með SVG
 
 - [Visual Studio Code](https://code.visualstudio.com/)  
-   - _náðu í SVG Previewer extension_
+   - _náðu í SVG og SVG Previewer extensions_
 - [CodePen](https://codepen.io/)
 
 ---
