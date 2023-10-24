@@ -24,6 +24,7 @@
 - [ThreeJS fundamentals](https://threejs.org/manual/) (manual)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) 
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
+- [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
 
 ---
 
