@@ -1,7 +1,7 @@
 ### Grunnatriðin í 3D
 
 - [Explaining basic 3D theory (Rendering pipeline)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [3D Game Rendering 101 (5 vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
+- _ítarefni_ [3D Game Rendering 101 (5 vefgreinar)](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
 
 <!--
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
@@ -24,7 +24,9 @@
 - [ThreeJS fundamentals](https://threejs.org/manual/) (manual)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) 
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
+<!--
 - [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
+-->
 
 ---
 
