@@ -11,7 +11,7 @@
 
 ---
 
-### WebGL
+### WebGL _ítraefni_
 
 - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
