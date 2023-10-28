@@ -10,16 +10,16 @@
 
 ---
 
-### Three.js
+### [Threejs](https://threejs.org/)
 
-- [Threejs](https://threejs.org/)
 - [ThreeJS fundamentals](https://threejs.org/manual/) (manual)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) 
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
-- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
+
 
 <!--
+- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 - [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
 -->
 
