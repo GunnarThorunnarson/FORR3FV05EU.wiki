@@ -26,9 +26,6 @@ You can not load textures or 3D models without setting up a web server due to br
 -->
 
 ---
-<!--
-### Tól til að vinna með Three.JS
--->
 
 ### WebGL (ítarefni)
 
