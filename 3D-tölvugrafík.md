@@ -1,7 +1,7 @@
 ### Grunnatriðin í 3D
 
 - [Explaining basic 3D theory (Rendering pipeline)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (5 vefgreinar)
+- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (5 vefgreinar) _ítarefni_
 
 <!--
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
@@ -35,6 +35,7 @@ You can not load textures or 3D models without setting up a web server due to br
 - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
 - [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+- [WebGPU from WebGL](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) successor of WebGL
 
 ---
 
