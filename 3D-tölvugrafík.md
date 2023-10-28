@@ -10,7 +10,7 @@
 
 ---
 
-### [Threejs](https://threejs.org/)
+### Threejs
 
 - [ThreeJS fundamentals](https://threejs.org/manual/) (manual)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) 
