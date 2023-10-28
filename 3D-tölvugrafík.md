@@ -29,7 +29,7 @@
 
 ---
 
-### WebGL (ítraefni)
+### WebGL (ítarefni)
 
 - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
@@ -37,7 +37,7 @@
 
 ---
 
-### 3D Models (ítraefni)
+### 3D Models (ítarefni)
 - [Blender](https://www.blender.org/)
 - [Meshroom](https://alicevision.org/#meshroom)
 
