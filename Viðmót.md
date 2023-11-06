@@ -51,7 +51,9 @@ IxD is "the practice of designing interactive digital products, environments, sy
 - [Leap motion](https://www.ultraleap.com/)
 - [Processing](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/) með gyro
 
-
+<!--
+1. Notendastýring með [GamePad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
+-->
 
 
 
