@@ -15,7 +15,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 - [Google ARCore](https://developers.google.com/ar), also [Google AR & VR](https://arvr.google.com/) 
 - [Apple ARKit](https://developer.apple.com/augmented-reality/) 
-- [Unity game engine](https://unity3d.com/learn/unity-xr-apps), also [AR foundation](https://unity.com/unity/features/arfoundation)
+- [AR foundation](https://unity.com/unity/features/arfoundation) _Unity_
 - [Vuforia engine](https://www.ptc.com/en/products/vuforia/vuforia-engine)
 
 ---
