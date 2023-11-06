@@ -24,6 +24,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 [WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. WebXR provide real world information; Surfaces, objects etc. Use hit test to determine collisions.  [11 ways to use WebAR for your business in 2023](https://www.youtube.com/watch?v=Zh3V71LtgiY&ab_channel=Zappar) (youtube)
 
+- [Web Augmented Reality in 2022](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288)
 - [WebXR history (youtube)](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s)
 - [WebXR samples](https://immersive-web.github.io/webxr-samples/)
 - [WebXR (Google)](https://developers.google.com/ar/develop/webxr)
