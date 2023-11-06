@@ -47,7 +47,8 @@ IxD is "the practice of designing interactive digital products, environments, sy
 - [Handtracking](https://hackernoon.com/handtrackjs-677c29c1d585)
 - [Hand Gesture Recognition using OpenCV and JavaScript](https://medium.com/@muehler.v/simple-hand-gesture-recognition-using-opencv-and-javascript-eb3d6ced28a0)
 - [Multiple Hands Detection in p5.js](https://www.youtube.com/watch?v=BX8ibqq0MJU&ab_channel=KazukiUmeda)
-- [Processing](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/)
+- [Leap motion](https://www.ultraleap.com/)
+- [Processing](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/) með gyro
 
 
 
