@@ -14,42 +14,35 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 # WebXR
 
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. 
-- [11 use cases](https://www.youtube.com/watch?v=Zh3V71LtgiY&ab_channel=Zappar).
-- [WebAR in 2022](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288) _samantekt & samanburður_
-- [WebXR history (youtube)](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s)
-- [WebXR samples](https://immersive-web.github.io/webxr-samples/)
-- [WebXR (Google)](https://developers.google.com/ar/develop/webxr)
-- [WebXR Device API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API)
-- [WebXR emulator extension fyrir VR](https://blog.mozvr.com/webxr-emulator-extension/)
-- [WebXR Viewer (vafri) fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
-- [p5xr](https://p5xr.org/)
+[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers.
 
-<!--
-The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br> 
-
-For more information see [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
-
-[WebXR](https://developers.google.com/ar/develop/webxr) uses ARCore to power AR experiences on the Google Chrome browser on Android devices.
--->
-
-### WebXR with Three.js
-- [Three.js: How to create VR content](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
+- [WebAR in 2022](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288) _vefgrein_
 - [WebXR: AR with Three.js](https://immersiveweb.dev/#three.js)
 - [WebXR tutorial](https://developers.google.com/ar/develop/webxr/hello-webxr)
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
-- [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) (kostar)
+- [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
+- [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
 
-### AR/VR libraries with Three.js
-- [A-Frame, framework for VR based on three.js](https://aframe.io/)
-- [AR.js, library (Image Tracking, Location based AR and Marker tracking)](https://ar-js-org.github.io/AR.js-Docs/)
+> [WebXR history](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s) (youtube)
+
+---
+
+### AR/VR söfn með Three.js
+- [AR.js](https://ar-js-org.github.io/AR.js-Docs/) _Library (Image Tracking, Location based AR and Marker tracking)
+- [A-Frame](https://aframe.io/) _framework for VR based on three.js_
+
 
 <!--
+Ýmislegt:
+- [WebXR emulator extension fyrir VR](https://blog.mozvr.com/webxr-emulator-extension/)
+- [Three.js: How to create VR content](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
 - [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
 - [sýnidæmi](https://stemkoski.github.io/AR-Examples/) 
 - kynning / slides (https://josdirksen.github.io/devoxx-2018-threejs/slides/#/9/1) 
+- [Webxr 11 use cases](https://www.youtube.com/watch?v=Zh3V71LtgiY&ab_channel=Zappar).
+- [p5xr](https://p5xr.org/) _P5.js safnið_
+- [WebXR Device API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API)
 -->
 
----
 
 
