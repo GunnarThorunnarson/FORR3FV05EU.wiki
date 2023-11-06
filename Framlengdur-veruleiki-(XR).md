@@ -14,9 +14,9 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 # WebXR
 
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. WebXR provide real world information; Surfaces, objects etc. Use hit test to determine collisions.  [11 ways to use WebAR for your business in 2023](https://www.youtube.com/watch?v=Zh3V71LtgiY&ab_channel=Zappar) (youtube)
-
-- [WebAR in 2022](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288)
+[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers. 
+- [11 use cases](https://www.youtube.com/watch?v=Zh3V71LtgiY&ab_channel=Zappar).
+- [WebAR in 2022](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288) _samantekt & samanburður_
 - [WebXR history (youtube)](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s)
 - [WebXR samples](https://immersive-web.github.io/webxr-samples/)
 - [WebXR (Google)](https://developers.google.com/ar/develop/webxr)
@@ -29,7 +29,6 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 The [WebXR Device API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API) implements the core of the WebXR feature set, managing the selection of output devices, render the 3D scene to the chosen device at the appropriate frame rate, and manage motion vectors created using input controllers. <br> 
 
 For more information see [WebXR Device API Specification](https://github.com/immersive-web/webxr) and [Fundamentals of WebXR](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API/Fundamentals).
-
 
 [WebXR](https://developers.google.com/ar/develop/webxr) uses ARCore to power AR experiences on the Google Chrome browser on Android devices.
 -->
