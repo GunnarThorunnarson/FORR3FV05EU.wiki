@@ -18,5 +18,5 @@
 - Verkefni 1 2D tölvugrafík 10% (8 x 50 mín) 
 - Verkefni 2 3D tölvugrafík 10% (10 x 50 mín) 
 - Verkefni 3 Viðbótarveruleiki 10% (8 x 50 mín)
-- Verkefni 4 Gagnvirk viðmótshönnun og notendaupplifun 35% (18 x 50 mín)
-- Verkefni 5 Lokaverkefni 35% (18 x 50 mín)
+- Verkefni 4 Gagnvirk viðmótshönnun og notendaupplifun 35% (16 x 50 mín)
+- Verkefni 5 Lokaverkefni 35% (20 x 50 mín)
