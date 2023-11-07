@@ -8,7 +8,7 @@
 | 4. ( 06.11 - 12.11 ) | AR (V3)| Verkefni 3 | Verkefni 3 | 
 | 5. ( 13.11 - 17.11 ) | Gagnvirk viðmót (V4) | Verkefni 4 | Verkefni 4 | 
 | 6. ( 20.11 - 24.11 ) | Verkefni 4 | Verkefni 4 | Verkefni 4 | 
-| 7. ( 27.11 - 03.12 ) | Verkefni 4 | Verkefni 5 | Verkefni 5 | 
+| 7. ( 27.11 - 03.12 ) | Verkefni 5 | Verkefni 5 | Verkefni 5 | 
 | 8. ( 04.12 - 10.12 ) | Verkefni 5 | Verkefni 5 | Verkefni 5 | 
 | 9. ( 11.12 - 13.12 ) | Verkefni 5 | Verkefni 5 | x | 
 
