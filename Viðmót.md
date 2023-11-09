@@ -15,7 +15,8 @@ A form of user interface that allows users to interact with electronic devices t
 ### User interface (UI) 
 UI is just "user interface." GUI is a subset of UI. UI can include non-graphical interfaces such as screen readers or command line interfaces which aren't considered GUI.
 
-1. [Material Design components](https://material.io/components) & [Material UI](https://mui.com/material-ui/) (Google)  
+1. [Material Design](https://m3.material.io/)
+1. [Material Design components](https://material.io/components) & [Material UI](https://mui.com/material-ui/)
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) 
 
 ---
@@ -31,8 +32,7 @@ UX design involves managing the user journey as they interact with a product or 
 ### Interaction design (IxD)
 IxD is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it. [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
 
-- [Communication design (data visualization, dashboards, launch screen](https://material.io/design/communication/confirmation-acknowledgement.html#usage)
-- [Machine learning design (live camera, object detection, barcode scanning)](https://m2.material.io/design/machine-learning/understanding-ml-patterns.html#)
+- [Machine learning design](https://m2.material.io/design/machine-learning/understanding-ml-patterns.html#)
 - [IX student projects](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín](https://gagarin.is/) _íslenskt fyrirtæki_
 
