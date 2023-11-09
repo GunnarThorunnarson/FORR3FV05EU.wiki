@@ -33,10 +33,8 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 - [Communication design (data visualization, dashboards, launch screen](https://material.io/design/communication/confirmation-acknowledgement.html#usage)
 - [Machine learning design (live camera, object detection, barcode scanning)](https://m2.material.io/design/machine-learning/understanding-ml-patterns.html#)
-
-#### IX Projects 
 - [IX student projects](http://interactions.acm.org/enter/section/how-was-it-made)
-- [Gagarín](https://gagarin.is/)
+- [Gagarín](https://gagarin.is/) _íslenskt fyrirtæki_
 
 ---
 
