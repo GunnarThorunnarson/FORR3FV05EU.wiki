@@ -31,7 +31,6 @@ UX design involves managing the user journey as they interact with a product or 
 ### Interaction design (IxD)
 IxD is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it. [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
 
-- [Interaction design (gestures, selection, states)](https://material.io/design/interaction/gestures.html#principles)
 - [Communication design (data visualization, dashboards, launch screen](https://material.io/design/communication/confirmation-acknowledgement.html#usage)
 - [Machine learning design (live camera, object detection, barcode scanning)](https://m2.material.io/design/machine-learning/understanding-ml-patterns.html#)
 
@@ -42,6 +41,7 @@ IxD is "the practice of designing interactive digital products, environments, sy
 ---
 
 ### Gestures
+- [Interaction design (gestures, selection, states)](https://material.io/design/interaction/gestures.html#principles)
 - [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
 - [Hand gesture](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Hand-gesture)
 
