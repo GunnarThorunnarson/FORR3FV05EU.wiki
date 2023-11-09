@@ -9,6 +9,8 @@ Til að prófa touch virkni í síma þá er hægt að tengja símann við Live 
 1. [Touch Events, Elequent JS](https://eloquentjavascript.net/15_event.html#i_jF9QgltzXD)  (kóðadæmi) _multitouch_
 1. [Touch í 2d leik](https://youtu.be/D74Z_0I0CUk?t=286) (myndband) _touchstart, touchmove, touchend, swipe direction._
 
+<br>
+
 > [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) _Material design guidelines_<br>
 > [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
 
