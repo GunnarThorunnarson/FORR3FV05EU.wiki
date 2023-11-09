@@ -1,3 +1,10 @@
+### Human computer interactions (HCI)
+Studies the design and use of computer technology, focused on the interfaces between people (users) and computers. Researchers in the field of HCI observe the ways in which humans interact with computers and design technologies that let humans interact with computers in novel ways. [Wikipedia](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
+
+As a field of research, human–computer interaction is situated at the intersection of computer science, behavioural sciences, design, media studies, and several other fields of study, [14 HCI examples](https://www.getsmarter.com/blog/market-trends/14-human-computer-interaction-examples/).
+
+---
+
 ### Graphical user interface (GUI)
 A form of user interface that allows users to interact with electronic devices through graphical icons and audio indicator such as primary notation, instead of text-based user interfaces, typed command labels or text navigation. [Wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface). <br>
 
@@ -21,13 +28,6 @@ UX design involves managing the user journey as they interact with a product or 
 
 ---
 
-### Human computer interactions (HCI)
-Studies the design and use of computer technology, focused on the interfaces between people (users) and computers. Researchers in the field of HCI observe the ways in which humans interact with computers and design technologies that let humans interact with computers in novel ways. [Wikipedia](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
-
-As a field of research, human–computer interaction is situated at the intersection of computer science, behavioural sciences, design, media studies, and several other fields of study, [14 HCI examples](https://www.getsmarter.com/blog/market-trends/14-human-computer-interaction-examples/).
-
----
-
 ### Interaction design (IxD)
 IxD is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it. [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
 
@@ -41,7 +41,7 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 ---
 
-### Notendastýring (gestures) 
+### Gestures
 - [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
 - [Hand gesture](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Hand-gesture)
 
