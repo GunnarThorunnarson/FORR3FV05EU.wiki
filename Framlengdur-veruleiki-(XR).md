@@ -30,6 +30,11 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 > Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
 
+<!--
+nft image marker
+- https://ar-js-org.github.io/AR.js-Docs/image-tracking/
+- https://github.com/AR-js-org/AR.js/blob/master/three.js/examples/nft.html
+-->
 
 ---
 
