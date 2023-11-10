@@ -19,7 +19,7 @@
 
 > **Note**  
 You can not load textures or 3D models without setting up a web server due to browser security restrictions. <br>
-[Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension)
+[Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) <br>
 [HTTPS server running on localhost npm](https://www.npmjs.com/package/https-localhost)
 
 <!--
