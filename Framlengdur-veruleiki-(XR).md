@@ -25,7 +25,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 > [WebXR history](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s) (youtube)
 
-
+> Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
 
 <!--
 Ýmislegt:
