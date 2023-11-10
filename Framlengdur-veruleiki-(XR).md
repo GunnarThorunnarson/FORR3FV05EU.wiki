@@ -24,13 +24,19 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 - [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
+- Önnur AR söfn:
+  - [AR.js](https://ar-js-org.github.io/AR.js-Docs/) 
+  - [A-Frame](https://aframe.io/) _framework for VR based on three.js_
 
 > Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
 
+
+---
+
+
 <!--
 Ýmislegt:
-- [AR.js](https://ar-js-org.github.io/AR.js-Docs/) 
-- [A-Frame](https://aframe.io/) _framework for VR based on three.js_
+
 - [WebXR history](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s) (youtube)
 - [WebXR emulator extension fyrir VR](https://blog.mozvr.com/webxr-emulator-extension/)
 - [Three.js: How to create VR content](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
