@@ -17,7 +17,7 @@ UI is just "user interface." GUI is a subset of UI. UI can include non-graphical
 
 1. [Material Design](https://m3.material.io/)
 1. [Material Design components](https://material.io/components) & [Material UI](https://mui.com/material-ui/)
-1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) og [WRITING COMPONENTS THAT WORK IN ANY FRONTEND FRAMEWORK](https://component-odyssey.com/articles/01-writing-components-that-work-in-any-framework)
+1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) og [tutorial með lit](https://component-odyssey.com/articles/01-writing-components-that-work-in-any-framework)
 
 ---
 
