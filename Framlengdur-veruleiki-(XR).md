@@ -5,6 +5,8 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [Google ARCore](https://developers.google.com/ar)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/) 
 - [Apple Vision Pro](https://www.apple.com/apple-vision-pro/), [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/).
+- [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
+
 <!-- 
 - [AR trends](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020)
 - [AR foundation](https://unity.com/unity/features/arfoundation) _Unity_
