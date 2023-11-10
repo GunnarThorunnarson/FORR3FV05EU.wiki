@@ -26,7 +26,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
 - Önnur AR söfn:
   - [AR.js](https://ar-js-org.github.io/AR.js-Docs/) 
-  - [A-Frame](https://aframe.io/) _framework for VR based on three.js_
+  - [A-Frame](https://aframe.io/) 
 
 > Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
 
