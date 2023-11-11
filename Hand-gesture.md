@@ -4,7 +4,7 @@
 - [Multiple Hands Detection in p5.js](https://www.youtube.com/watch?v=BX8ibqq0MJU&ab_channel=KazukiUmeda)
 - [handy-work](https://github.com/AdaRoseCannon/handy-work/tree/main) _á að virka með Three.js_
 
-### Hardware lausnir
+#### Hardware lausnir
 
 - [Processing](https://www.instructables.com/Arduino-MPU6050-GY521-6-Axis-Accelerometer-Gyro-3D/) _með Arduino & Gyro skynjara_
 - [Leap motion](https://www.ultraleap.com/) _VR, eigum eitt tæki_
