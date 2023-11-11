@@ -39,7 +39,6 @@ IxD is "the practice of designing interactive digital products, environments, sy
 ---
 
 ### Gestures
-- [Interaction design (gestures, selection, states)](https://material.io/design/interaction/gestures.html#principles)
 - [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
 - [Hand gesture](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Hand-gesture)
 
