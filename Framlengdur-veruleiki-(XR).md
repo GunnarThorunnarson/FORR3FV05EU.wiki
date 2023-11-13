@@ -33,9 +33,8 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 
 > **Note**
-- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
-- [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) 
-- [HTTPS server running on localhost npm](https://www.npmjs.com/package/http-server)
+Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. <br>
+[Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) eða [HTTPS server running on localhost npm](https://www.npmjs.com/package/http-server).
 
 
 <!--
