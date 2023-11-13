@@ -1,4 +1,4 @@
-Notaðu [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa einfaldan**touch** virkni í tölvu (multitouch virkar samt ekki). Til að prófa touch virkni í síma þá er hægt að tengja símann við Live Server í VSCode og vinna þannig beint á símann, sjá [myndband](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified). Einnig er hægt að láta public Github repository hýsa kóðann (slow) og prófa. 
+Notaðu [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa einfaldan**touch** virkni í tölvu (multitouch virkar samt ekki). Til að prófa touch virkni í síma þá er hægt að tengja símann við Live Server í VSCode og vinna þannig beint á símann, sjá [myndband](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified). <br> Einnig er hægt að láta public Github repository hýsa kóðann (en það er hægvirkt). 
 <!-- Svo er hægt er að nota t.d. [Touch emulator](http://hammerjs.github.io/touch-emulator/) til að prófa multi-touch. -->
  
 
