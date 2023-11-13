@@ -18,9 +18,7 @@
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
 
 > **Note**  
-You can not load textures or 3D models without setting up a web server due to browser security restrictions. <br>
-[Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) <br>
-[HTTPS server running on localhost npm](https://www.npmjs.com/package/http-server)
+Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúin 3D models.
 
 <!--
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
