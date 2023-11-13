@@ -31,11 +31,12 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
      - [Creating Web-Based Augmented Reality With Just 10 Lines of HTML Code (For Beginners — AR.js)](https://medium.com/@fauziali/creating-web-based-augmented-reality-with-just-10-lines-of-html-code-for-beginners-ar-js-d62ef596eab)
   - [A-Frame](https://aframe.io/) 
 
-> Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
 
-> **Note**  
-[Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) <br>
-[HTTPS server running on localhost npm](https://www.npmjs.com/package/http-server)
+> **Note**
+- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra.
+- [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) 
+- [HTTPS server running on localhost npm](https://www.npmjs.com/package/http-server)
+
 
 <!--
 nft image marker
