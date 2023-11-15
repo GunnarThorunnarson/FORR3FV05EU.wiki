@@ -1,4 +1,4 @@
-Notaðu vefinn ("googlaðu") til að finna heppilegt "handtrack" safn í javascript til að nota með Three.js og AR. 
+Notaðu vefinn ("googlaðu") til að finna heppilegt "handtrack" safn í javascript til að nota með Three.js og svo í AR. 
 
 #### Gamalt
 - [handtrack.js & TenserFlow.js](https://hackernoon.com/handtrackjs-677c29c1d585)  _2019_
