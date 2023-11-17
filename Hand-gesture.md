@@ -2,6 +2,7 @@ Notaðu vefinn ("googlaðu") til að finna heppilegt "handtrack" safn í javascr
 
 #### Áhugavert 2023
 - [MediaPipe](https://developers.google.com/mediapipe/solutions/vision/gesture_recognizer#get_started) _frá Google_
+- [Handtrack.js](https://victordibia.com/handtrack.js/#/)
 
 #### Gamalt 
 - [handtrack.js & TenserFlow.js](https://hackernoon.com/handtrackjs-677c29c1d585)  _2019_
