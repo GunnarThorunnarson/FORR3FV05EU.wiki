@@ -42,11 +42,12 @@ IxD is "the practice of designing interactive digital products, environments, sy
 - [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
 - [Hand gesture](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Hand-gesture)
 
+
+> [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) eða [HTTPS server running on localhost npm](https://www.npmjs.com/package/http-server).
+
 <!--
 1. Notendastýring með [GamePad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
 -->
 
 ---
-
-
 
