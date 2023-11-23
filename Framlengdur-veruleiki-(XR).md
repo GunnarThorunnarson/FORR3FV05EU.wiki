@@ -34,8 +34,9 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 <br>
 
 
-**Ath** Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. <br>
-Þú þarft að hafa HTTPS á miðlara til að vinna með AR, sjá t.d. [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension).
+**Ath**<br> 
+Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. <br>
+Þú þarft líka að hafa HTTPS á miðlara til að vinna með AR, sjá t.d. [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension), það er líka hægt að hýsa á Github (hægvirkt).
 
 
 <!--
