@@ -1,7 +1,7 @@
 ### Leiðir til að vinna með touch virkni:
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). <br>
 - Til að prófa touch virkni með einum fingri í Android síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann sjá [myndband](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified). <br> 
-- Til að prófa multitouch virkni þá þarf `https`:
+- Til að prófa multitouch virkni þá þarf `https`
   - [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension).
   - Github repository (public) hýsir kóðann (hægvirkt). 
 
