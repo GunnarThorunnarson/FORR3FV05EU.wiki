@@ -1,6 +1,6 @@
 ### Leiðir til að vinna með touch virkni:
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). <br>
-- Til að prófa touch virkni með einum fingri í Android síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann sjá [myndband](https://www.youtube.com/watch?v=TaPdgj8mucI&ab_channel=WebDevSimplified). <br> 
+- Til að prófa touch virkni með einum fingri í Android síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann sjá [myndband](https://youtu.be/TaPdgj8mucI?t=213). <br> 
 - Til að prófa multitouch virkni þá þarf `https`
   - [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension).
   - Github repository (public) hýsir kóðann (hægvirkt). 
@@ -11,9 +11,10 @@
 
 ### Bjargir
 
-1. [Touch Events](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
-1. [JavaScript Touch Events](https://www.codeguage.com/courses/js/touch-events-introduction) (leiðbeiningar)
-1. [Touch í 2d leik](https://youtu.be/D74Z_0I0CUk?t=286) (myndband) _touchstart, touchmove, touchend, swipe direction._
+1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
+1. [JavaScript Touch Events](https://www.codeguage.com/courses/js/touch-events-introduction) (grein og kóðasýnidæmi)
+1. [Learn JS Touch Events In 17 Minutes](https://www.youtube.com/watch?v=TaPdgj8mucI) (youtube)
+1. [swipe](https://youtu.be/D74Z_0I0CUk?t=286) (youtube) 
 
 <!-- 
 - [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) (Pure JavaScript approach) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
