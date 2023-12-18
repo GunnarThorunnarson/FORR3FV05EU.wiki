@@ -1,17 +1,10 @@
 Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/). 
 
-#### Mismunandi leiðir:
+Til eru mismunandi leiðir til að vinna með sem hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best.  [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)  er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
 
-1. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) _hætt að nota_
-1. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) 
-1. [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) 
-1. [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88)
+[Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er enn ábótavant (drög). 
 
-Ofangreindar leiðir hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. SMIL var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. CSS animation er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
-
-Web Animation API sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er enn ábótavant (drög). 
-
-Í dag eru það JavaScript söfn sem bjóða upp á mestu breidd og gagnvirkni kvikun. 
+Í dag eru það [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88) sem bjóða upp á mestu breidd og gagnvirkni kvikun. 
 
 Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
 
