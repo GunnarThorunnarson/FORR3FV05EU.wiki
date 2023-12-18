@@ -1,4 +1,4 @@
-Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [The State of Web Animation: Part 1](https://www.viget.com/articles/the-state-of-web-animation-part-1/). 
+Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [stutt myndband](https://www.viget.com/articles/the-state-of-web-animation-part-1/). 
 
 Til eru mismunandi leiðir til að vinna með sem hafa sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best.  [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)  er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
 
