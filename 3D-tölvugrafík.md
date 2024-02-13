@@ -1,9 +1,9 @@
 ### Grunnatriðin í 3D
 
-- [Explaining basic 3D theory (Rendering pipeline)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (5 vefgreinar) _ítarefni_
+[Explaining basic 3D theory (Rendering pipeline)](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 
 <!--
+- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (5 vefgreinar) _ítarefni_
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
 - [Physically Based Rendering](https://discoverthreejs.com/book/first-steps/physically-based-rendering/)
 -->
