@@ -1,5 +1,5 @@
 
-[Grunnatriðin í 3D](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
+[Grunnatriði í 3D tölvugrafík](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 
 <!--
 - [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (5 vefgreinar) _ítarefni_
