@@ -7,8 +7,6 @@
 - [Physically Based Rendering](https://discoverthreejs.com/book/first-steps/physically-based-rendering/)
 -->
 
----
-
 ### Threejs
 - [ThreeJS](https://threejs.org/docs/index.html#manual/en/introduction/Installation)
 - [ThreeJS fundamentals](https://threejs.org/manual/) (manual)
