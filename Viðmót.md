@@ -36,16 +36,5 @@ IxD is "the practice of designing interactive digital products, environments, sy
 - [IX student projects](http://interactions.acm.org/enter/section/how-was-it-made)
 - [Gagarín](https://gagarin.is/) _íslenskt fyrirtæki_
 
----
 
-### Gestures
-- [Touch](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Touch)
-- [Hand gesture](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Hand-gesture)
-
-
-<!--
-1. Notendastýring með [GamePad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
--->
-
----
 
