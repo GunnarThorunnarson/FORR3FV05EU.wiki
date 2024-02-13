@@ -25,15 +25,14 @@ Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúi
 -->
 
 ---
-
+<!--
 ### WebGL (ítarefni)
 
 - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
 - [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
 - [WebGPU from WebGL](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) successor of WebGL
-
----
+-->
 
 ### 3D Models (ítarefni)
 - [Blender](https://www.blender.org/)
