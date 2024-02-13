@@ -2,7 +2,8 @@
 Kvikun er frábær leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt ([myndband](https://www.viget.com/articles/the-state-of-web-animation-part-1/)). 
 -->
 
-Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best.  [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
+Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er lítið notað í dag. <br>
+[CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er frekar takmarkað og býður ekki uppá mikla gagnvirki. 
 
 [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) sem menn horfa mikið til í dag er innbyggt í vafra og býður uppá meiri stjórn og flóknari effecta. Web Animation API byggir á því að nota CSS og JavaScript, en stuðningur er enn ábótavant. 
 
