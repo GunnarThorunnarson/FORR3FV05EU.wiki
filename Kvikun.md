@@ -6,7 +6,7 @@ Til eru mismunandi leiðir til að vinna að kivkun sem hver hefur sína kosti o
 
 Í dag eru það [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88) sem bjóða upp á mestu breidd og gagnvirkni kvikun. 
 
-Sjá nánar vefgrein með samanburð á mismunandi leiðum [A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)
+> _[A Comparison of Animation Technologies](https://css-tricks.com/comparison-animation-technologies/)_
 
 ---
 
