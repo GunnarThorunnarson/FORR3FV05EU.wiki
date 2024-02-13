@@ -20,10 +20,7 @@ Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúi
 <!--
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 - [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
--->
 
----
-<!--
 ### WebGL (ítarefni)
 
 - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
