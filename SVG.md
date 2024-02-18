@@ -1,4 +1,5 @@
 **SVG** (Scalable Vector Graphics) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) sem notast við XML-staðalinn. SVG er opinn staðall þróaður af W3C frá árinu 1999. 
+
 * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
 * SVG getur notað CSS fyrir stílsnið og EcmaScript fyrir kóðun. 
 * SVG getur innihaldið raster grafík t.d. PNG og JPEG myndir og texta
@@ -33,6 +34,7 @@ Hægt að breyta SVG með venjulegum textaritli eða notast við teikniforrit se
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
+- [24 examples](https://www.freecodecamp.org/news/svg-tutorial-learn-to-code-images/) og [youtube](https://youtu.be/kBT90nwUb_o)
 - [Bezier curve](https://javascript.info/bezier-curve) og [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
 
