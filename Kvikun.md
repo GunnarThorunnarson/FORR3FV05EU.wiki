@@ -18,7 +18,7 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 ### Grunnatriði í kvikun
 - [12 grunnreglur hreyfimyndagerðar (myndband)](https://vimeo.com/93206523)
 - [Animated icons](https://material.io/design/iconography/animated-icons.html#usage)
-- [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage), [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles), [Speed](https://material.io/design/motion/speed.html#controlling-speed), [Choreography](https://material.io/design/motion/choreography.html#sequencing).
+- [States](https://m2.material.io/design/interaction/states.html#hover), [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage), [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles), [Speed](https://material.io/design/motion/speed.html#controlling-speed), [Choreography](https://material.io/design/motion/choreography.html#sequencing).
 
 ---
 
