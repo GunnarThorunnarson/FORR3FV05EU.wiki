@@ -1,14 +1,10 @@
 [Inkscape](https://inkscape.org/learn/tutorials/) er frjálst teikniforrit til að vinna með vigurmyndir. Forritið er öflugt teikniforrit sem styður allar helstu teikniaðgerðir, umbrot texta og litakerfi. [Kynning á Inkscape](https://www.youtube.com/watch?v=pa6a7oz7vEE) (stutt myndband).
 
-[Helstu aðgerðir í Inkskape](https://www.youtube.com/watch?v=qq7HsMvEVmU) (10 mín myndband)
-   1. form (e. shape) og formaðgerðir t.d; fylling (e. fill), útlínur (e. stroke), hópar (e. groups) og hæð (e. level).
-   1. línu og ferla (e. path) notkun; Bezier verkfærið og það sem á við með því t.d; bræða saman (e. union), skörun (e. intersection), sundra (e. subpath, break apart) og sameina (e. combining), fríhendis (e. freehand), innfella (e. inset) og útfella (e. outset).
-   1. litir, texti og leturgerð.
-
 ---
 
 #### Tutorials
 - [Official Inkscape tutorials](https://inkscape.org/learn/tutorials/)
+- [All 21 Inkscape Tools Explained in 10 Minutes](https://www.youtube.com/watch?v=qq7HsMvEVmU)
 - [Inkscape Explained](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&) (8 myndbönd)
 - [Inkscape Beginner Tutorials](https://www.youtube.com/playlist?list=PLynG8gQD-n8BMplEVZVsoYlaRgqzG1qc4)  
 
@@ -41,3 +37,9 @@
 ---
 
 ![Inkskape umhverfið](https://github.com/VESM1VS/V21-1/blob/main/Myndir/900px-Inkscape-program-overview.jpg)
+
+<!--
+   1. form (e. shape) og formaðgerðir t.d; fylling (e. fill), útlínur (e. stroke), hópar (e. groups) og hæð (e. level).
+   1. línu og ferla (e. path) notkun; Bezier verkfærið og það sem á við með því t.d; bræða saman (e. union), skörun (e. intersection), sundra (e. subpath, break apart) og sameina (e. combining), fríhendis (e. freehand), innfella (e. inset) og útfella (e. outset).
+   1. litir, texti og leturgerð.
+-->
