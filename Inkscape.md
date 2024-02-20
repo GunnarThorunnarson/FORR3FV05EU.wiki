@@ -2,8 +2,7 @@
 
 ---
 
-#### Tutorials
-- [Official Inkscape tutorials](https://inkscape.org/learn/tutorials/)
+#### Tutorials (myndbönd)
 - [All 21 Inkscape Tools Explained in 10 Minutes](https://www.youtube.com/watch?v=qq7HsMvEVmU)
 - [Inkscape Explained](https://www.youtube.com/playlist?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC&) (8 myndbönd)
 - [Inkscape Beginner Tutorials](https://www.youtube.com/playlist?list=PLynG8gQD-n8BMplEVZVsoYlaRgqzG1qc4)  
