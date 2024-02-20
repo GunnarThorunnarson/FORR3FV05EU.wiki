@@ -1,4 +1,4 @@
-[Inkscape](https://inkscape.org/learn/tutorials/) er frjálst teikniforrit til að vinna með vigurmyndir. Forritið er öflugt teikniforrit sem styður allar helstu teikniaðgerðir, umbrot texta og litakerfi. [Kynning á Inkscape](https://www.youtube.com/watch?v=pa6a7oz7vEE) (stutt myndband).
+[Inkscape](https://inkscape.org/learn/tutorials/) er frjálst teikniforrit til að vinna með vigurmyndir. Forritið er öflugt teikniforrit sem styður allar helstu teikniaðgerðir, umbrot texta og litakerfi. [Kynning á Inkscape](https://www.youtube.com/watch?v=pa6a7oz7vEE).
 
 ---
 
