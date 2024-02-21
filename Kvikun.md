@@ -23,7 +23,6 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 
 ### CSS kvikun
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
-  - transition (easing), transform (rotate, scale, translate)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 - [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/)
 - [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
