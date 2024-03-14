@@ -9,7 +9,7 @@
 
 ---
 
-### Touch: Greinar & tutorials
+### Greinar & tutorials
 
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
 1. [JavaScript Touch Events](https://www.codeguage.com/courses/js/touch-events-introduction) (grein og kóðasýnidæmi)
@@ -17,7 +17,7 @@
 1. [swipe](https://youtu.be/D74Z_0I0CUk?t=286) (youtube) 
 
 
-### Touch: UI & UX
+### UI & UX
 - [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) _Material design guidelines_<br>
 - [types of gestures](https://m2.material.io/design/interaction/gestures.html#types-of-gestures)
 - [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
