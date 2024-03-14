@@ -7,7 +7,6 @@
   - Github repository (public) hýsir kóðann (hægvirkt). 
 -->
 
----
 
 ### Greinar & tutorials
 
