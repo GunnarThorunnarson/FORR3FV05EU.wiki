@@ -16,7 +16,7 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 ---
 
 ### Grunnatriðin í kvikun
-- [Motion](https://m2.material.io/design/motion/understanding-motion.html#principles) 
+- Motion
    - [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
    - [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
    - [Choreography](https://material.io/design/motion/choreography.html#sequencing).
