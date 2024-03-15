@@ -16,12 +16,13 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 ---
 
 ### Grunnatriðin í kvikun
-- Motion
-   - [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
-   - [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
-   - [Choreography](https://material.io/design/motion/choreography.html#sequencing).
-- [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
-- [States](https://m2.material.io/design/interaction/states.html#hover)
+
+1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
+1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
+1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
+1. [Choreography](https://material.io/design/motion/choreography.html#sequencing).
+1. [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
+1. [States](https://m2.material.io/design/interaction/states.html#hover)
 
 <!-- [Illusion of life](https://vimeo.com/93206523) (myndband) -->
 
