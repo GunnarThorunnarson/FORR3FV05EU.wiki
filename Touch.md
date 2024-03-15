@@ -10,9 +10,11 @@
 
 ### Greinar & tutorials
 
-- [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
-- [JavaScript Touch Events](https://www.codeguage.com/courses/js/touch-events-introduction) (grein og kóðasýnidæmi)
 - [Learn JS Touch Events In 17 Minutes](https://www.youtube.com/watch?v=TaPdgj8mucI) (youtube)
+- [JavaScript Touch Events](https://www.codeguage.com/courses/js/touch-events-introduction) (grein og kóðasýnidæmi)
+- [Javascript touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations)
+- [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events).
+
 <!-- 1. [swipe](https://youtu.be/D74Z_0I0CUk?t=286) (youtube)  -->
 
 
