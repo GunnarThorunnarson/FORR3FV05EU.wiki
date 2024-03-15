@@ -23,7 +23,7 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 - [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
 - [States](https://m2.material.io/design/interaction/states.html#hover)
 
-<-- [Illusion of life](https://vimeo.com/93206523) (myndband) -->
+<!-- [Illusion of life](https://vimeo.com/93206523) (myndband) -->
 
 ---
 
