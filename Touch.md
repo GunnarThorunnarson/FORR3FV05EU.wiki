@@ -7,7 +7,12 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
 https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-via-chrome-inspect
 
 1. passa að stilla usb á file transfer ekki default charging
-1. slökkva kveikja á usb debug
+1. slökkva kveikja á usb debugginh
+
+1. While in Chrome, keep chrome://inspect/#devices page opened
+1. Click and accept, Android Phone -> Settings -> Developer Options -> Revoke USB debugging authorizations
+1. Turn off USB debugging
+1. Turn on USB debugging, accept Allow USB debugging.
 -->
 
 ---
