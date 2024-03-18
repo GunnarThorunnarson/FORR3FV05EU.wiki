@@ -3,10 +3,11 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
 
 > [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/)
 
-<!--
-- Til að prófa multitouch virkni þá þarf `https`
-  - [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension).
-  - Github repository (public) hýsir kóðann (hægvirkt). 
+<!-- 
+https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-via-chrome-inspect
+
+1. passa að stilla usb á file transfer ekki default charging
+1. slökkva kveikja á usb debug
 -->
 
 ---
