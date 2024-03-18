@@ -9,6 +9,7 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
   - Github repository (public) hýsir kóðann (hægvirkt). 
 -->
 
+---
 
 ### Greinar & tutorials
 
@@ -18,6 +19,7 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
 
 <!-- 1. [swipe](https://youtu.be/D74Z_0I0CUk?t=286) (youtube)  -->
 
+---
 
 ### UI & UX
 - [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) 
