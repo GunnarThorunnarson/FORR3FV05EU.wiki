@@ -11,8 +11,8 @@
 ---
 
 ### Threejs
-- [ThreeJS](https://threejs.org/docs/index.html#manual/en/introduction/Installation) uppsetning - teningur
-- [ThreeJS fundamentals](https://threejs.org/manual/) (manual)
+- [ThreeJS](https://threejs.org/docs/index.html#manual/en/introduction/Installation) (uppsetning, teningur)
+- [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) 
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
 - _ítarefni [Three.js Journey](https://threejs-journey.com/#) (kostar)_
