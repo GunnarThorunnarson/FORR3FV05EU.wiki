@@ -1,7 +1,7 @@
 
 ### Grunnatriðin í 3D tölvugrafík
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) _ítarefni_
+- _ítarefni: [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/)_
 
 <!--
 - [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
@@ -15,7 +15,7 @@
 - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
-- _ítarefni [Three.js Journey](https://threejs-journey.com/#) (kostar)_
+- _ítarefni: [Three.js Journey](https://threejs-journey.com/#) (kostar)_
 
 > Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúin 3D models.
 
