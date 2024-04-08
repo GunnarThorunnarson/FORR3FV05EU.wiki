@@ -7,10 +7,6 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [Apple Vision Pro](https://www.apple.com/apple-vision-pro/), [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/).
 - [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
 
-<!-- 
-- [AR trends](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020)
-- [AR foundation](https://unity.com/unity/features/arfoundation) _Unity_
--->
 
 ---
 
@@ -23,45 +19,15 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [WebAR sýnidæmi](https://threejs.org/examples/?q=webxr) _frá Three.js_
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
-- [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
-- Önnur AR söfn:
-  - [AR.js](https://ar-js-org.github.io/AR.js-Docs/) 
-     - [So you want to get started with AR.js](https://medium.com/@aschmelyun/so-you-want-to-get-started-with-ar-js-41dd4fba5f81)
-     - [Tips + tricks to spice up your AR.js projects](https://medium.com/@aschmelyun/tips-tricks-to-spice-up-your-ar-js-projects-fa89bc2ec296)
-     - [Creating Web-Based Augmented Reality With Just 10 Lines of HTML Code (For Beginners — AR.js)](https://medium.com/@fauziali/creating-web-based-augmented-reality-with-just-10-lines-of-html-code-for-beginners-ar-js-d62ef596eab)
-  - [A-Frame](https://aframe.io/) 
 
-<br>
 
 <!--
 **Athugaðu**
 - Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
 - Þú þarft líka að hafa HTTPS á miðlara til að vinna með AR, sjá t.d. [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Það er líka hægt að hýsa á Github en það er hægvirkt.
-
 -->
 
-<!--
-nft image marker
-- https://ar-js-org.github.io/AR.js-Docs/image-tracking/
-- https://github.com/AR-js-org/AR.js/blob/master/three.js/examples/nft.html
--->
-
----
-
-
-<!--
-Ýmislegt:
-
-- [WebXR history](https://www.youtube.com/watch?v=E5HYm-Tnc0E&list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh&index=2&t=275s) (youtube)
-- [WebXR emulator extension fyrir VR](https://blog.mozvr.com/webxr-emulator-extension/)
-- [Three.js: How to create VR content](https://threejs.org/docs/#manual/en/introduction/How-to-create-VR-content)
-- [30 WebVR Projects In 30 Days](https://risonsimon.com/days-in-vr/) 
-- [sýnidæmi](https://stemkoski.github.io/AR-Examples/) 
-- kynning / slides (https://josdirksen.github.io/devoxx-2018-threejs/slides/#/9/1) 
-- [Webxr 11 use cases](https://www.youtube.com/watch?v=Zh3V71LtgiY&ab_channel=Zappar).
-- [p5xr](https://p5xr.org/) _P5.js safnið_
-- [WebXR Device API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API)
--->
+<!-- [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056) -->
 
 
 
