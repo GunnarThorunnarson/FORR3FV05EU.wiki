@@ -24,17 +24,11 @@
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 - [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
-
-
-### 3D Models (ítarefni)
-- [Blender](https://www.blender.org/)
-- [Meshroom](https://alicevision.org/#meshroom)
-
 -->
 
 ---
 
-#### Ítarefni
+### Ítarefni 
 
 <details>
 <summary>WebGL</summary>
@@ -53,3 +47,9 @@
 - [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
 </details>
+
+<!--
+### 3D Models (ítarefni)
+- [Blender](https://www.blender.org/)
+- [Meshroom](https://alicevision.org/#meshroom)
+-->
