@@ -1,7 +1,7 @@
 
 ### Grunnatriðin í 3D tölvugrafík
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-<details>
+
 
 ---
 
