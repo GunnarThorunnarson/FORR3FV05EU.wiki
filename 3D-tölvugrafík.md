@@ -24,16 +24,19 @@
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 - [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
 
-### WebGL (ítarefni)
-
-- [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
-- [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
-- [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
-- [WebGPU from WebGL](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) successor of WebGL
-
 
 ### 3D Models (ítarefni)
 - [Blender](https://www.blender.org/)
 - [Meshroom](https://alicevision.org/#meshroom)
 
 -->
+
+### Ítarefni
+
+<details>
+<summary>WebGL</summary>
+- [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
+- [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
+- [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+- [WebGPU from WebGL](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) successor of WebGL
+</details>
