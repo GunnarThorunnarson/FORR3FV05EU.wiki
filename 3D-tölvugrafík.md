@@ -20,6 +20,7 @@
 
 <details>
 <summary>3D tölvugrafík</summary>
+
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) 
 - [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
