@@ -1,10 +1,3 @@
-
-### Grunnatriðin í 3D tölvugrafík
-- [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-
-
----
-
 ### Threejs
 - [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
 - [ThreeJS](https://threejs.org/docs/index.html#manual/en/introduction/Installation) (uppsetning, teningur)
@@ -27,7 +20,7 @@
 
 <details>
 <summary>3D tölvugrafík</summary>
-
+- [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
 - [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) 
 - [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
 - [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
