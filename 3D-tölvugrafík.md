@@ -11,6 +11,7 @@
 ---
 
 ### Threejs
+- [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
 - [ThreeJS](https://threejs.org/docs/index.html#manual/en/introduction/Installation) (uppsetning, teningur)
 - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
@@ -33,7 +34,7 @@
 
 ---
 
-### Ítarefni
+#### Ítarefni
 
 <details>
 <summary>WebGL</summary>
@@ -41,6 +42,14 @@
 - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
 - [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
-- [WebGPU from WebGL](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) successor of WebGL
+- [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
+
+</details>
+
+<details>
+<summary>3D Math</summary>
+
+- [Matrix math for the web](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web)
+- [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
 </details>
