@@ -1,12 +1,7 @@
 
 ### Grunnatriðin í 3D tölvugrafík
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- _ítarefni: [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/)_
-
-<!--
-- [Ray Tracing vs Rasterization](https://blogs.nvidia.com/blog/2018/03/19/whats-difference-between-ray-tracing-rasterization/)
-- [Physically Based Rendering](https://discoverthreejs.com/book/first-steps/physically-based-rendering/)
--->
+<details>
 
 ---
 
@@ -29,6 +24,16 @@
 ---
 
 ### Ítarefni 
+
+<details>
+<summary>3D tölvugrafík</summary>
+
+- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) 
+- [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
+- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
+- [Ray Tracing](https://www.youtube.com/watch?v=gBPNO6ruevk&list=PLs59hM6wCkPnukQ6neBnbipvHOxOjOPoT) (youtube)
+
+</details>
 
 <details>
 <summary>WebGL</summary>
