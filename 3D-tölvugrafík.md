@@ -4,7 +4,7 @@
 - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
-- _ítarefni: [Three.js Journey](https://threejs-journey.com/#) (kostar)_
+- _ítarefni: [Three.js Journey](https://threejs-journey.com/#) (kostar en hægt að sjá slatta frítt)_
 
 > Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúin 3D models.
 
