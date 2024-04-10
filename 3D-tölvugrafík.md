@@ -1,7 +1,7 @@
 ### Threejs
 - [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0)
-- [ThreeJS](https://threejs.org/docs/index.html#manual/en/introduction/Installation) (uppsetning, teningur)
-- [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
+- Teningur [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g) og [grein](https://threejs.org/docs/index.html#manual/en/introduction/Installation) 
+- [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
 - _ítarefni: [Three.js Journey](https://threejs-journey.com/#) (kostar)_
