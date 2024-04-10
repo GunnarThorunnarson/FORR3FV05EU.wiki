@@ -1,12 +1,18 @@
+<!-- intro 3D computer graphics
+When we turn to 3D graphics, we find that the most common approaches have more in common with vector graphics than with raster graphics.
+-->
+
 ### Threejs
+
+Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúin 3D models. 
+
 - [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0) (glærur)
 - Teningur [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g) og [grein](https://threejs.org/docs/index.html#manual/en/introduction/Installation) 
 - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
+- [Three.js Journey](https://threejs-journey.com/#) (kostar en hægt að sjá slatta frítt)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
-- [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)
-- _ítarefni: [Three.js Journey](https://threejs-journey.com/#) (kostar en hægt að sjá slatta frítt)_
+- _[3D Viewer extension for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)_
 
-> Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúin 3D models.
 
 <!--
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
@@ -21,9 +27,9 @@
 <details>
 <summary>3D tölvugrafík</summary>
 
-- [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory)
-- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) 
-- [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/)
+- [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
+- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (áfangi, myndbönd)
+- [Introduction to Computer Graphics](http://math.hws.edu/graphicsbook/) (vefbók)
 - [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
 - [Ray Tracing](https://www.youtube.com/watch?v=gBPNO6ruevk&list=PLs59hM6wCkPnukQ6neBnbipvHOxOjOPoT) (youtube)
 
