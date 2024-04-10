@@ -3,7 +3,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 ---
 
-# AR
+## AR
 - [Grunnhugtök í AR](https://developers.google.com/ar/discover/concepts) og [myndband](https://developers.google.com/ar/develop/video).
 - [Google ARCore](https://developers.google.com/ar) og [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/) 
@@ -12,7 +12,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 ---
 
-# WebXR
+## WebXR
 
 [WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers.
 
