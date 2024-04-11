@@ -21,7 +21,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr) 
 
 Tutorials
-- [Hello WebXR](https://developers.google.com/ar/develop/webxr/hello-webxr) _tutorial frá Google_
+- [Hello WebXR](https://developers.google.com/ar/develop/webxr/hello-webxr) 
 - [Grae n (youtube)](https://www.youtube.com/channel/UC_EkMqKOm7Ej_g03Ryv0UZw/videos)
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
