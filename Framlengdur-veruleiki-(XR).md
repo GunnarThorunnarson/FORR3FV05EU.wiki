@@ -27,7 +27,7 @@ Tutorials
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 
 
-> Punktar
+#### Punktar
 - Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
 - WebXR only works over secure HTTPS connections, with the exception that non-SSL HTTP servers running on localhost are allowed. 
 - [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
