@@ -15,7 +15,9 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 
 ---
 
-### Grunnatriðin í kvikun
+<details>
+<summary>Grunnatriðin í kvikun</summary>
+
 
 1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
 1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
@@ -25,6 +27,8 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 1. [States](https://m2.material.io/design/interaction/states.html#hover)
 
 <!-- [Illusion of life](https://vimeo.com/93206523) (myndband) -->
+
+</details>
 
 ---
 
