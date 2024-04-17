@@ -4,6 +4,8 @@
 - [nemalausnir Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
 
+<br>
+
 #### Tölvustillingar til að kanna vinnsluhraða (GPU/CPU):
 Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](https://help.glorify.com/en/articles/3730301-turn-hardware-acceleration-on-in-google-chrome). Þú getur prófað síðu sem keyrir á GPU t.d. youtube eða webgl, enable þá. Notaðu `delegate GPU` í kóðanum (`delegate CPU` til vara ekki eins hraðvirkt, fer eftir tölvum hvort hentar betur).
 
