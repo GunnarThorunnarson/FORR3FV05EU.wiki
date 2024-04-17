@@ -5,15 +5,11 @@
 - [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
 
-<br>
-
-> [!Note] 
-- Að kanna vinnsluhraða (GPU/CPU): 
+#### Punktar
+- Að kanna vinnsluhraða (GPU/CPU)
 Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](https://help.glorify.com/en/articles/3730301-turn-hardware-acceleration-on-in-google-chrome). Þú getur prófað síðu sem keyrir á GPU t.d. youtube eða webgl, enable þá. Notaðu `delegate GPU` í kóðanum (`delegate CPU` til vara ekki eins hraðvirkt, fer eftir tölvum hvort hentar betur).
-
 - [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Það er líka hægt að hýsa á Github en það er hægvirkt.
 
----
 
 #### Önnur söfn (ekki nota) til að vinna með handapat í JavaScript.
 - Tenserflow með Handpose
