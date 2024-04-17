@@ -22,8 +22,6 @@ Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúi
 
 ---
 
-### Ítarefni 
-
 <details>
 <summary>3D tölvugrafík</summary>
 
