@@ -4,6 +4,8 @@
 - [Hand landmark detection kóðasýnidæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) (typescript)
 - [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
+> Ítarefni: [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/)  (python frá 2022)
+
 <br>
 
 > [!Note] 
