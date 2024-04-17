@@ -3,6 +3,7 @@
 - [Gesture recognition kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html)
 - [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
+<br>
 
 > [!Note] 
 Að kanna vinnsluhraða (GPU/CPU): 
