@@ -1,4 +1,4 @@
-Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum nota [MediaPipe](https://developers.google.com/mediapipe) frá Google. [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/)  (python frá 2022)
+Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum nota [MediaPipe](https://developers.google.com/mediapipe) frá Google. [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/).
 
 - [Gesture recognition kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html) (javascript)
 - [Hand landmark detection kóðasýnidæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) (typescript)
