@@ -1,16 +1,16 @@
-Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum nota [MediaPipe](https://developers.google.com/mediapipe) frá Google.
+Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum nota [MediaPipe](https://developers.google.com/mediapipe) frá Google. [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/)  (python frá 2022)
 
 - [Gesture recognition kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html) (javascript)
 - [Hand landmark detection kóðasýnidæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) (typescript)
 - [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
-> Ítarefni: [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/)  (python frá 2022)
 
 <br>
 
 > [!Note] 
 Að kanna vinnsluhraða (GPU/CPU): 
 Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](https://help.glorify.com/en/articles/3730301-turn-hardware-acceleration-on-in-google-chrome). Þú getur prófað síðu sem keyrir á GPU t.d. youtube eða webgl, enable þá. Notaðu `delegate GPU` í kóðanum (`delegate CPU` til vara ekki eins hraðvirkt, fer eftir tölvum hvort hentar betur).
+
 
 
 ---
