@@ -13,13 +13,18 @@
 
 ---
 
-#### Önnur söfn (ekki nota)
+<details>
+<summary>Önnur söfn (ekki nota)</summary>
+
+<br>
+
 - Tenserflow með Handpose
    - [3D Hand Pose with MediaPipe and TensorFlow.js](https://blog.tensorflow.org/2021/11/3D-handpose.html)
    - [MediaPipe Vs. TensorFlow: Human Pose Estimation Giants](https://medium.com/@codetrade/mediapipe-vs-c1a57a2fac7e)
    - [tfjs og Handpose kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handgesture.html) 
 - [Handtrack.js](https://victordibia.com/handtrack.js/#/) 
 
+</details>
 
 
 
