@@ -13,7 +13,7 @@
 
 ---
 
-#### Önnur söfn (ekki nota) til að vinna með handapat í JavaScript.
+#### Önnur söfn (ekki nota)
 - Tenserflow með Handpose
    - [3D Hand Pose with MediaPipe and TensorFlow.js](https://blog.tensorflow.org/2021/11/3D-handpose.html)
    - [MediaPipe Vs. TensorFlow: Human Pose Estimation Giants](https://medium.com/@codetrade/mediapipe-vs-c1a57a2fac7e)
