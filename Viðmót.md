@@ -1,7 +1,12 @@
-### Human computer interactions (HCI)
+<details>
+<summary>Human computer interactions (HCI)</summary>
+
 Studies the design and use of computer technology, focused on the interfaces between people (users) and computers. Researchers in the field of HCI observe the ways in which humans interact with computers and design technologies that let humans interact with computers in novel ways. [Wikipedia](https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction)
 
 As a field of research, human–computer interaction is situated at the intersection of computer science, behavioural sciences, design, media studies, and several other fields of study, [14 HCI examples](https://www.getsmarter.com/blog/market-trends/14-human-computer-interaction-examples/).
+
+
+</details>
 
 ---
 
