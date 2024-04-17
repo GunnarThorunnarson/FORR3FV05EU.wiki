@@ -40,7 +40,7 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 - [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
 - [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f),  sjá [kóðasýnidæmi](https://codepen.io/chriscoyier/pen/NRwANp)
 
-<details>
+</details>
 
 
 <!--
