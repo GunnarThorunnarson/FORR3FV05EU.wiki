@@ -1,7 +1,7 @@
 Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum nota [MediaPipe](https://developers.google.com/mediapipe/solutions/vision/gesture_recognizer#get_started) safnið frá Google.
 
-- [Gesture recognition kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html) _grunnur_
-- [Hand landmark detection kóðasýnidæmi (typescript)](https://codepen.io/mediapipe-preview/pen/gOKBGPN)
+- [Gesture recognition kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html) (grunnur)
+- [Hand landmark detection kóðasýnidæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) (typescript)
 - [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
 <br>
