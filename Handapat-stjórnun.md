@@ -2,7 +2,7 @@
 
 - [Gesture recognition kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html) (javascript)
 - [Hand landmark detection kóðasýnidæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) (typescript)
-- [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
+- [Nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
 
 ---
