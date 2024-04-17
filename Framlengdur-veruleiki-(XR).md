@@ -34,7 +34,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 <!--
 **Athugaðu**
 - [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
-- Þú þarft líka að hafa HTTPS á miðlara til að vinna með AR, sjá t.d. [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Það er líka hægt að hýsa á Github en það er hægvirkt.
+- [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Það er líka hægt að hýsa á Github en það er hægvirkt.
 -->
 
 
