@@ -1,8 +1,7 @@
 Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum nota [MediaPipe](https://developers.google.com/mediapipe/solutions/vision/gesture_recognizer#get_started) safnið frá Google.
 
-- [kóðadæmi (JavaScript)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html) _grunnur_ 
-- [nemalausnir Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
-
+- [Gesture recognition kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/hedinn.html)
+- [nemalausnir: Haust 2023](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
 
 <br>
 
@@ -12,8 +11,11 @@ Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](http
 
 ---
 
-#### Önnur söfn (ekki nota) til að vinna með AR í JavaScript.
-- [tfjs og Handpose kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handgesture.html) 
+#### Önnur söfn (ekki nota) til að vinna með handapat í JavaScript.
+- Tenserflow með Handpose
+   - [3D Hand Pose with MediaPipe and TensorFlow.js](https://blog.tensorflow.org/2021/11/3D-handpose.html)
+   - [MediaPipe Vs. TensorFlow: Human Pose Estimation Giants](https://medium.com/@codetrade/mediapipe-vs-c1a57a2fac7e)
+   - [tfjs og Handpose kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handgesture.html) 
 - [Handtrack.js](https://victordibia.com/handtrack.js/#/) 
 
 
