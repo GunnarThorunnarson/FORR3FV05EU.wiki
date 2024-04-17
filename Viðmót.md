@@ -2,6 +2,8 @@ Viðmót er í tölvunarfræði mörk á milli tveggja hluta tölvukerfis sem up
 
 Viðmót skiptast í þrjár aðaltegundir: vélbúnaðarviðmót, hugbúnaðarviðmót og notandaviðmót. Vélbúnaðarmót er að finna í mörgum tölvuíhlutum, sérstaklega inntak- og úttakstækjum. Hugbúnaðarmót eru margvísleg og á mörgum stigum. Notandaviðmótið er samskiptapunkturinn á milli tölvunnar og notandans og getur falið í sér ólík samskiptaform, svo sem myndir, hljóð, hreyfingu og fleira. _Tekið af [Wikipedia](https://is.wikipedia.org/wiki/Vi%C3%B0m%C3%B3t)._
 
+> [Introduction to Computer Graphics](https://math.hws.edu/graphicsbook/) 
+
 <br>
 
 <details>
