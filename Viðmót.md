@@ -60,8 +60,6 @@ UX design involves managing the user journey as they interact with a product or 
 <details>
 <summary>Interaction design (IxD)</summary>
 
-<br>
-
 #### Interaction design (IxD)
 IxD is "the practice of designing interactive digital products, environments, systems, and services." Beyond the digital aspect, interaction design is also useful when creating physical (non-digital) products, exploring how a user might interact with it. [Wikipedia](https://en.wikipedia.org/wiki/Interaction_design)
 
