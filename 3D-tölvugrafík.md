@@ -10,6 +10,7 @@ Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúi
 - Teningur [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g) og [grein](https://threejs.org/docs/index.html#manual/en/introduction/Installation) 
 - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
 - [Three.js Journey](https://threejs-journey.com/#) (kostar en hægt að sjá slatta frítt)
+- [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 - _[3D Viewer extension for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview)_
 
