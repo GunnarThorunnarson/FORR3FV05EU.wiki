@@ -2,7 +2,10 @@
 
 - [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kennslu%C3%A1%C3%A6tlun) 
 - [Verkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/)
+- [test](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Test)
+
 ---
+
 1. [Viðmót](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Vi%C3%B0m%C3%B3t)
 1. [2D tölvugrafík (SVG)](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG)
 1. [Kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun)
