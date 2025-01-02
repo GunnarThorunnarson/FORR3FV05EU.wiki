@@ -2,7 +2,6 @@
 
 - [Námsáætlun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kennslu%C3%A1%C3%A6tlun) 
 - [Verkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Verkefni/)
-- [test](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Test)
 
 ---
 
