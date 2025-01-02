@@ -47,5 +47,4 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
 - [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
-
 -->
