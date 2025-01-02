@@ -1,26 +1,30 @@
-### Vikuáætlun 
+### Vikuáætlun  Vor 2025
 
-|  Vika | Þriðjudagur (4x50mín) | Föstudagur (4x50mín) | 
-| --- | --- | --- |
-| 10 ( 04.03 - 10.03 ) | x | SVG |
-| 11 ( 11.03 - 17.03 ) | Kvikun| V1|
-| 12 ( 18.03 - 24.03 ) | Touch | V2 |
-| 13 ( 25.03 - 31.03 ) | páskafrí | páskafrí |
-| 14 ( 01.04 - 07.04 ) | páskafrí | 3D |
-| 15 ( 08.04 - 14.04 ) | V3 | XR |
-| 16 ( 15.04 - 21.04 ) | V4 | Hand gestures |
-| 17 ( 22.04 - 28.04 ) | V5 | Vetrarfrí |
-| 18 ( 29.04 - 05.05 ) | V6 | V6 |
-| 19 ( 06.05 - 12.05 ) | V6 | V6 |
-| 20 ( 13.05 - 19.05 ) | V6 | námsmat |
+| Vika ........... | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
+| --- | --- | --- | --- | --- |
+| 06.01-12.01 | SVG | SVG | CSS Kvikun | JS Kvikun |  
+| 13.01-19.01 | V1 | V1 | V1 | touch |  
+| 20.01-26.01 | touch | multi-touch | V2 | V2 |  
+| 27.01-02.02 | 3D | Three.js | 3D skönnun | 3D kvikun |  
+| 03.02-09.02 | AR | V3 | V3 | _Námsmat_ |  
+| 10.02-16.02 | V3 | Handapat | Handapat | V4 |  
+| 17.02-23.02 | V5 | V5 | V5 | V5 |  
+| 24.02-02.03 |  V5 | V5 | V5 | V5 |  
+| 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
 
+- 7 feb. Námsmat / Miðspannarmat / Skóli lokaður
+- 3 - 4. mars. Námsmat
+- 5 mars. Starfsdagur / Skóli lokaður
+     
 ---
 
-### Verkefnin
-- V1: 2D tölvugrafík og kvikun 15%
-- V2: Snertiskynjun (e. touch) 15%
-- V3: 3D tölvugrafík 15%
-- V4: Viðbættur raunveruleiki (e. AR) 15%
-- V5: Handapat (e. hand gestures) 15%
-- V6: Lokaverkefni 25%
-
+### Námsmat
+1. 2D tölvugrafík (25%)
+   1. SVG og CSS
+   2. kvikun  
+2. Snertistjórnun (e. touch gestures) (10%)
+3. 3D tölvugrafík (25%)
+    1. Three.js
+    1. Viðbættur raunveruleiki (e. AR) 
+4. Handapatstýring (e. hand gestures) (10%)
+5. Lokaverkefni (30%)
