@@ -3,7 +3,7 @@ Scalable Vector Graphics (SVG) er stafrænt myndasnið fyrir vigurmyndir (bæði
 * SVG hentar mjög vel í alla flata 2D grafík t.d. logo og icons.
 * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
 * SVG getur notað CSS og JavaScript til að breyta útlit, lögun og kvikun. 
-* Hægt að búa til SVG með [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) og VSCode. 
+* Hægt að búa til SVG t.d. með [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) og VSCode. 
 
 Dæmi um SVG: 
 
