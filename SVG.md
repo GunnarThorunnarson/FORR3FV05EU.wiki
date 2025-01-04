@@ -14,6 +14,8 @@ Dæmi um SVG:
  ```
 Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
 
+> [Bezier curve](https://javascript.info/bezier-curve)
+
 ---
 
 #### SVG Tutorials
@@ -34,4 +36,4 @@ Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er a
 - [Visual Studio Code](https://code.visualstudio.com/)  _náðu í SVG og SVG Previewer extensions_
 - [CodePen](https://codepen.io/search/pens?q=SVG)
 - [svgomg](https://jakearchibald.github.io/svgomg/) eða [SVG optimiser](https://svgoptimizer.com/) til að hreinsa SVG
-- [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67), _([Bezier curve](https://javascript.info/bezier-curve))_
+- [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
