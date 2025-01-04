@@ -1,6 +1,6 @@
 ### Vikuáætlun  Vor 2025
 
-| Vika ........... | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
+| Vika ............. | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
 | --- | --- | --- | --- | --- |
 | 06.01-12.01 | SVG | SVG | Kvikun | Kvikun |  
 | 13.01-19.01 | V1 | V1 | V1 | V1 |  
