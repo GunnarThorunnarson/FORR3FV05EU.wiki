@@ -9,7 +9,7 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 ---
 
 <details>
-<summary>Grunnatriðin í kvikun</summary>
+<summary>kvikun (fræðin)</summary>
 
 <br>
 
@@ -19,7 +19,6 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 1. [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
 1. [States](https://m2.material.io/design/interaction/states.html#hover)
 
-<!-- [Illusion of life](https://vimeo.com/93206523) (myndband) -->
 
 </details>
 
@@ -34,6 +33,11 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 - [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/)
 - [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
 - [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f),  sjá [kóðasýnidæmi](https://codepen.io/chriscoyier/pen/NRwANp)
+
+<!--
+- [An Interactive Guide to CSS Transitions](https://www.joshwcomeau.com/animation/css-transitions/)
+- [CSS tricks: How CSS Perspective Works](https://css-tricks.com/how-css-perspective-works/)
+-->
 
 </details>
 
