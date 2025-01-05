@@ -19,7 +19,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 <br>
 
-1. [Kvikun _íslenska_](https://bok.vefforritun.is/19.kvikun)
+1. [Kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
 1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
 1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
 1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
