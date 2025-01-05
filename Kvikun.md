@@ -19,7 +19,6 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 <br>
 
-1. [Kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
 1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
 1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
 1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
@@ -36,7 +35,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 <br>
 
-Í CSS er hægt að gera hreyfingar með transition og animation eigindunum:
+- [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 - [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/)
