@@ -1,4 +1,5 @@
-Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum reglum og er góð leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, ([myndband](https://www.viget.com/articles/the-state-of-web-animation-part-1/)). Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. 
+Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum reglum og er góð leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, ([myndband](https://www.viget.com/articles/the-state-of-web-animation-part-1/)). 
+Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. 
 
 - [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er **ekki notað** í dag. 
 - [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) notar CSS og JavaScript og er innbyggt í vafra. Það býður uppá meiri stjórn og flóknari effecta en stuðningur í dag er **enn ábótavant** (_draft útgáfa_).  
