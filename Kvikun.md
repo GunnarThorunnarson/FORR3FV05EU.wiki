@@ -9,20 +9,6 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 ---
 
 <details>
-<summary>kvikun (fræðin)</summary>
-
-<br>
-
-1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
-1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
-1. [Choreography](https://material.io/design/motion/choreography.html#sequencing).
-1. [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
-1. [States](https://m2.material.io/design/interaction/states.html#hover)
-
-
-</details>
-
-<details>
 <summary>CSS kvikun</summary>
 
 <br>
@@ -41,6 +27,19 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 
 </details>
 
+<details>
+<summary>Fræðin</summary>
+
+<br>
+1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
+1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
+1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
+1. [Choreography](https://material.io/design/motion/choreography.html#sequencing).
+1. [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
+1. [States](https://m2.material.io/design/interaction/states.html#hover)
+
+
+</details>
 
 <details>
 <summary>Æfingaverkefni</summary>
