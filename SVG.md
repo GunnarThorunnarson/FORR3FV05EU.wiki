@@ -1,6 +1,6 @@
 Scalable Vector Graphics (SVG) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) þróaður af W3C frá árinu 1999. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics).
 
-* SVG hentar mjög vel í alla flata 2D grafík t.d. logo og icons.
+* SVG hentar mjög vel í alla flata 2D grafík t.d. logo og icons, sjá nánar [Bezier curve](https://javascript.info/bezier-curve).
 * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
 * SVG getur notað CSS og JavaScript til að breyta útlit, lögun og kvikun. 
 * Hægt að búa til SVG t.d. með [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) og VSCode. 
@@ -14,27 +14,26 @@ Dæmi um SVG:
  ```
 Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
 
-> [Bezier curve](https://javascript.info/bezier-curve)
 
 ---
 
 <details>
 <summary>SVG Tutorials</summary>
 
+<br>
+
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
 - [24 examples](https://www.freecodecamp.org/news/svg-tutorial-learn-to-code-images/) og [youtube](https://youtu.be/kBT90nwUb_o)
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
-
-<!--
-- [Ítarefni (myndbönd): Everything You Need To Know About SVG](https://css-tricks.com/lodge/svg/)
--->
 
 </details>
 
 
 <details>
 <summary>Tól og ritlar </summary>
+
+<br>
 
 - [Visual Studio Code](https://code.visualstudio.com/)  _náðu í SVG og SVG Previewer extensions_
 - [CodePen](https://codepen.io/search/pens?q=SVG)
@@ -46,6 +45,7 @@ Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er a
 <details>
 <summary>Tímaverkefni (æfing)</summary>
 
+<br>
 
 Hannaðu með [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) þitt eigið [logo eða icon](https://m2.material.io/design/iconography/product-icons.html#icon-treatments) í Inkscape og VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). 
 
