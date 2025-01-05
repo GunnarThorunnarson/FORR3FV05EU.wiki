@@ -32,7 +32,7 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 
 <br>
 
-Útfærðu CSS kvikun fyrir SVG icon eða logo. Skoðaðu eftirfarandi; [Icons](https://m3.material.io/styles/icons/overview), [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
+Útfærðu CSS kvikun fyrir SVG icon eða logo. Skoðaðu [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
 
 `<style>` á að vera innan um `<SVG>`, dæmi: 
  
