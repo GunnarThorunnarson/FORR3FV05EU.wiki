@@ -37,3 +37,25 @@ Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er a
 - [CodePen](https://codepen.io/search/pens?q=SVG)
 - [svgomg](https://jakearchibald.github.io/svgomg/) eða [SVG optimiser](https://svgoptimizer.com/) til að hreinsa SVG
 - [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
+
+---
+
+#### Tímaverkefni (æfing)
+
+Hannaðu með [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) þitt eigið [logo eða icon](https://m2.material.io/design/iconography/product-icons.html#icon-treatments) í Inkscape og VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). 
+
+1. Notaðu _Pen tool_ í [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) til að teikna eingöngu útlínur (Bezier curve) á logo. 
+1. Notaðu því næst [tól](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG#t%C3%B3l-og-ritlar) til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) sem þú gerðir með Inkscape. 
+1. Færðu SVG skránna yfir í VSCode og kláraðu logi með kóða, notaðu _**Inline SVG**_. 
+
+SVG Logo þarf að innihalda eftirfarandi:
+
+- [ ] Bezier curve `<path>` notkun með Inkscape. 
+- [ ] Hugað er að Fills og Strokes í VSCode.
+- [ ] Inniheldur grunnform `<rect> <circle> <ellipse> <line> <polyline> <polygon>` og `<g>`í VSCode.
+- [ ] Stilltu af `viewBox viewport` svæðið, SVG þarf að vera [skalanlegt](https://css-tricks.com/scale-svg/) gert í VSCode.
+
+<br>
+
+> Valkvæmt:  <br> _Text, Transformations (translation, rotation, scaling, skewing), gradients, pattern, clipping and masking, embedding raster images, filter effects, use, defs_ 
+
