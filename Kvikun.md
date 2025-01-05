@@ -43,6 +43,34 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 </details>
 
 
+<details>
+<summary>Tímaverkefni (æfing)</summary>
+
+Útfærðu [CSS kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun#css-kvikun) fyrir logoið eða icon, [sýnidæmi](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
+
+`<style>` á að vera innan um `<SVG>`, dæmi: 
+ 
+ ```
+ <svg viewBox="0 0 10 10" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    circle {
+      fill: gold;
+      stroke: maroon;
+      stroke-width: 2px;
+    }
+  </style>
+  <circle cx="5" cy="5" r="4" />
+</svg>
+ ```
+
+- [ ] Notaðu CSS `Animation` til að gera samsetta kvikun (e. sequencing) sem varir í 200ms (e. average).
+- [ ] Notaðu CSS `transitions` (easing) til að gera mjúka breytingu frá einni stöðu í aðra stöðu á logo/icon.
+- [ ] Notaðu CSS `transforms` (rotate, scale, skew, translate) til að breyta frá einni stöðu í aðra stöðu á logo/icon. 
+- [ ] Notaðu CSS Line drawing animation eða morphing.
+
+</details>
+
+
 <!--
 ### Anime.js
 - [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
