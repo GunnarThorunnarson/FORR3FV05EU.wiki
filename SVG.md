@@ -43,7 +43,7 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 </details>
 
 <details>
-<summary>Tímaverkefni (æfing)</summary>
+<summary>Æfingaverkefni</summary>
 
 <br>
 
