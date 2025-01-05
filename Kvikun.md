@@ -19,7 +19,6 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 <br>
 
-1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
 1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
 1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
 1. [Choreography](https://material.io/design/motion/choreography.html#sequencing).
@@ -50,7 +49,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 <br>
 
-Útfærðu CSS kvikun fyrir SVG icon eða logo, [sýnidæmi](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
+Útfærðu CSS kvikun fyrir SVG icon (eða logo), [sýnidæmi](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
 
 `<style>` á að vera innan um `<SVG>`, dæmi: 
  
