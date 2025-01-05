@@ -31,6 +31,7 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 <summary>Fræðin</summary>
 
 <br>
+
 1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
 1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
 1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
@@ -46,7 +47,7 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 
 <br>
 
-Útfærðu CSS kvikun fyrir SVG icon (eða logo), [sýnidæmi](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
+Útfærðu CSS kvikun fyrir SVG icon eða logo. Skoðaðu eftirfarandi; [Icons](https://m3.material.io/styles/icons/overview), [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
 
 `<style>` á að vera innan um `<SVG>`, dæmi: 
  
@@ -70,9 +71,3 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 
 </details>
 
-
-<!--
-### Anime.js
-- [Anime.js Makes Animating CSS and SVG Easy](https://www.jotform.com/blog/anime-js-css-svg-98489/)
-- [Creating JavaScript Animations with Anime.js](https://medium.com/@ajmeyghani/creating-javascript-animations-with-anime-js-f2b14716cdc6)
--->
