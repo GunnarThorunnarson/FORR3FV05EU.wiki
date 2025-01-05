@@ -37,7 +37,9 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 
 - [Visual Studio Code](https://code.visualstudio.com/)  _náðu í SVG og SVG Previewer extensions_
 - [CodePen](https://codepen.io/search/pens?q=SVG)
-- [svgomg](https://jakearchibald.github.io/svgomg/) eða [SVG optimiser](https://svgoptimizer.com/) til að hreinsa SVG
+- [svgomg](https://jakearchibald.github.io/svgomg/) til að hreinsa SVG
+
+<!-- [SVG optimiser](https://svgoptimizer.com/) -->
 
 </details>
 
