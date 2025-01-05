@@ -45,7 +45,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 
 <details>
-<summary>Tímaverkefni (æfing)</summary>
+<summary>Æfingaverkefni</summary>
 
 <br>
 
