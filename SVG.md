@@ -47,7 +47,7 @@ Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er a
 
 <br>
 
-Hannaðu með [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) þitt eigið [logo eða icon](https://m2.material.io/design/iconography/product-icons.html#icon-treatments) í Inkscape og VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). 
+Hannaðu þitt eigið [logo eða icon](https://m2.material.io/design/iconography/product-icons.html#icon-treatments) í Inkscape og VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). 
 
 1. Notaðu _Pen tool_ í [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) til að teikna eingöngu útlínur (Bezier curve) á logo. 
 1. Notaðu því næst [tól](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG#t%C3%B3l-og-ritlar) til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) sem þú gerðir með Inkscape. 
