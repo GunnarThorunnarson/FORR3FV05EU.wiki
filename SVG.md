@@ -12,7 +12,7 @@ Dæmi um SVG:
   <circle cx="5" cy="5" r="4" />
 </svg>
  ```
-Hér eru [skyggnur](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
+Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
 
 
 ---
