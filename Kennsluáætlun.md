@@ -7,7 +7,7 @@
 | 20.01-26.01 | touch | multi-touch | V2 | V2 |  
 | 27.01-02.02 | Three.js | Three.js | 3D skönnun | AR |  
 | 03.02-09.02 | V3 | V3 | V3 | _Námsmat_ |  
-| 10.02-16.02 | Handapat | Bodypose | V4 | V4 |  
+| 10.02-16.02 | Handapat | Handapat/Bodypose | V4 | V4 |  
 | 17.02-23.02 | V5 | V5 | V5 | V5 |  
 | 24.02-02.03 | V5 | V5 | V5 | V5 |  
 | 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
