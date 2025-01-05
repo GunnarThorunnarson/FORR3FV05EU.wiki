@@ -18,6 +18,7 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 <details>
 <summary>Grunnatriðin í kvikun</summary>
 
+<br>
 
 1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
 1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
@@ -33,6 +34,7 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 <details>
 <summary>CSS kvikun</summary>
 
+<br>
 
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
@@ -46,7 +48,9 @@ Til eru mismunandi leiðir til að vinna að kvikun (e. animation) sem hver hefu
 <details>
 <summary>Tímaverkefni (æfing)</summary>
 
-Útfærðu [CSS kvikun](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Kvikun#css-kvikun) fyrir logoið eða icon, [sýnidæmi](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
+<br>
+
+Útfærðu CSS kvikun fyrir SVG icon eða logo, [sýnidæmi](https://m2.material.io/design/iconography/animated-icons.html#usage) og [Icons Animation Inspiration](https://medium.muz.li/icons-animation-inspiration-73a907732bca). 
 
 `<style>` á að vera innan um `<SVG>`, dæmi: 
  
