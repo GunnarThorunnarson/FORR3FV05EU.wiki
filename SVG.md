@@ -18,7 +18,8 @@ Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er a
 
 ---
 
-#### SVG Tutorials
+<details>
+<summary>SVG Tutorials</summary>
 
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
@@ -29,18 +30,22 @@ Hér eru [dæmi](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er a
 - [Ítarefni (myndbönd): Everything You Need To Know About SVG](https://css-tricks.com/lodge/svg/)
 -->
 
----
+</details>
 
-#### Tól og ritlar 
+
+<details>
+<summary>Tól og ritlar </summary>
 
 - [Visual Studio Code](https://code.visualstudio.com/)  _náðu í SVG og SVG Previewer extensions_
 - [CodePen](https://codepen.io/search/pens?q=SVG)
 - [svgomg](https://jakearchibald.github.io/svgomg/) eða [SVG optimiser](https://svgoptimizer.com/) til að hreinsa SVG
 - [cubic-bezier tól](https://cubic-bezier.com/#.17,.67,.83,.67)
 
----
+</details>
 
-#### Tímaverkefni (æfing)
+<details>
+<summary>Tímaverkefni (æfing)</summary>
+
 
 Hannaðu með [SVG](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/SVG) þitt eigið [logo eða icon](https://m2.material.io/design/iconography/product-icons.html#icon-treatments) í Inkscape og VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). 
 
@@ -59,3 +64,4 @@ SVG Logo þarf að innihalda eftirfarandi:
 
 > Valkvæmt:  <br> _Text, Transformations (translation, rotation, scaling, skewing), gradients, pattern, clipping and masking, embedding raster images, filter effects, use, defs_ 
 
+</details>
