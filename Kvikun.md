@@ -28,7 +28,7 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 
 <br>
 
-- [CSS kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
+- [Kafli 19: Kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 - [Animate SVG with CSS](https://blog.logrocket.com/animating-svg-with-css-83e8e27d739c/)
