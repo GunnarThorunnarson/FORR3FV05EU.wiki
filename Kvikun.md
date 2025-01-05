@@ -28,21 +28,6 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 </details>
 
 <details>
-<summary>Fræðin</summary>
-
-<br>
-
-1. [Animated icons](https://m2.material.io/design/iconography/animated-icons.html#usage)
-1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
-1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
-1. [Choreography](https://material.io/design/motion/choreography.html#sequencing).
-1. [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
-1. [States](https://m2.material.io/design/interaction/states.html#hover)
-
-
-</details>
-
-<details>
 <summary>Æfingaverkefni</summary>
 
 <br>
@@ -71,3 +56,20 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 
 </details>
 
+<!--
+<details>
+<summary>Fræði & hönnun</summary>
+
+<br>
+
+1. [Animated icons - Material Design 2](https://m2.material.io/design/iconography/animated-icons.html#usage)
+1. [Easing and duration - Material Design 3](https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration)
+1. [Transitions - Material Design 3](https://m3.material.io/styles/motion/transitions/transition-patterns)
+1. [Understanding motion](https://material.io/design/motion/understanding-motion.html#principles)   
+   1. [Speed](https://material.io/design/motion/speed.html#controlling-speed)   
+   1. [Choreography](https://material.io/design/motion/choreography.html#sequencing).
+1. [Shape and motion](https://m2.material.io/design/shape/shape-motion.html#usage)
+1. [States](https://m2.material.io/design/interaction/states.html#hover)
+
+</details>
+-->
