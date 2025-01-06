@@ -1,4 +1,4 @@
-Scalable Vector Graphics (SVG) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) þróaður af W3C frá árinu 1999. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics).
+Scalable Vector Graphics (SVG) er stafrænt myndasnið fyrir vigurmyndir (bæði stillimyndir og hreyfimyndir) þróaður af W3C frá árinu 1999. [Wikipedia](https://en.wikipedia.org/wiki/Scalable_Vector_Graphics). SVG 1.1 Second Edition er sú útgáfa sem er notðuð (uppfært 2011) í dag. SVG2 er í vinnslu (Candidate Recommendation) hjá W3C.
 
 * SVG hentar mjög vel í alla flata 2D grafík t.d. logo og icons, ([Bezier curve](https://javascript.info/bezier-curve)).
 * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
