@@ -1,4 +1,4 @@
-Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum reglum og er góð leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [_The State of Web Animation_](https://www.viget.com/articles/the-state-of-web-animation-part-1/). <br>
+Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum reglum frá einni stöðu í aðra og er góð leið til að koma skilaboðum til neytandans á skemmtilegan og áhrifaríkan hátt, [_The State of Web Animation_](https://www.viget.com/articles/the-state-of-web-animation-part-1/). <br>
 Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti og galla en það fer eftir viðfangsefni hverju sinni hvað hentar best. 
 
 - [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er **ekki notað** í dag. 
