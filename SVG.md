@@ -8,8 +8,15 @@ Scalable Vector Graphics (SVG) er stafrænt myndasnið fyrir vigurmyndir (bæði
 Dæmi um SVG: 
 
  ```HTML
- <svg viewBox="0 0 100 100" version="1.1" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="50" cy="50" r="40" />
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+ <style>
+   circle {
+     fill: gold;
+     stroke: maroon;
+     stroke-width: 2px;
+   }
+ </style>
+ <circle cx="50" cy="50" r="40" />
 </svg>
  ```
 Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
