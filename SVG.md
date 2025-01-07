@@ -31,9 +31,10 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [24 examples](https://www.freecodecamp.org/news/svg-tutorial-learn-to-code-images/) og [youtube](https://youtu.be/kBT90nwUb_o)
-- [How to Scale SVG](https://css-tricks.com/scale-svg/) 
+- [How to Scale SVG](https://css-tricks.com/scale-svg/)
 - [svgomg](https://jakearchibald.github.io/svgomg/) 
-   - til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) úr Inkscape. Skoða stillingar, taka af t.d. _`Shapes to (smaller) paths`_
+   - til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) úr Inkscape. 
+   - Skoða stillingar, taka m.a. af _`Shapes to (smaller) paths`_
 
 </details>
 
