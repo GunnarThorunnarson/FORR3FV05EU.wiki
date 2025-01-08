@@ -53,11 +53,11 @@ Hannaðu þitt eigið SVG icon eða logo í Inkscape og með VSCode, [sýnidæmi
 
 SVG Logo þarf að innihalda:
 
-- [ ] Stilltu af `viewBox viewport` svæðið í VSCode.
-- [ ] Bezier curve `<path>` notkun með Inkscape. 
+- [ ] `viewBox viewport`.
+- [ ] Bezier curve `<path>`. 
 - [ ] Grunnform td. `<rect> <circle> <ellipse> <line> <polyline> <polygon>`.
 - [ ] `<g>` og `<defs>`.
-- [ ] Transformations (translation, rotation, scaling, skewing)
+- [ ] Transformations (translation, rotation, scaling, skewing).
 
 <br>
 
