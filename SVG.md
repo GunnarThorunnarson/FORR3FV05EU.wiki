@@ -61,6 +61,6 @@ SVG Logo þarf að innihalda:
 
 <br>
 
-> Valkvæmt:  <br> _Text, gradients, pattern, clipping and masking, embedding raster images, filter effects, use._ 
+> Valkvæmt:  _Text, gradients, pattern, clipping and masking, embedding raster images, filter effects, use._ 
 
 </details>
