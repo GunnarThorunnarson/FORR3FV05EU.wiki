@@ -3,7 +3,7 @@ Scalable Vector Graphics (SVG) er stafrænt myndasnið fyrir vigurmyndir (bæði
 * SVG hentar mjög vel í alla 2D grafík t.d. logo og icons.
 * SVG er hægt að skala án þess að tapa gæðum og er með litla skráarstærð.
 * SVG getur notað CSS og JavaScript til að breyta útlit, lögun og kvikun. 
-* Hægt að búa til SVG t.d. með [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) og VSCode ( _náðu í SVG extension_). 
+* Hægt að búa til SVG t.d. með Inkscape og VSCode (_náðu í SVG extension_). 
 
 Dæmi um SVG: 
 
@@ -32,6 +32,8 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [24 examples](https://www.freecodecamp.org/news/svg-tutorial-learn-to-code-images/) og [youtube](https://youtu.be/kBT90nwUb_o)
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
+- [Bezier curve](https://javascript.info/bezier-curve)
+- [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape)
 - [svgomg](https://jakearchibald.github.io/svgomg/) 
    - til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) úr Inkscape. 
    - Skoða stillingar, taka m.a. af _`Shapes to (smaller) paths`_
