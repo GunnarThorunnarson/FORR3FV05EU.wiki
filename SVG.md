@@ -8,7 +8,7 @@ Scalable Vector Graphics ([SVG](https://developer.mozilla.org/en-US/docs/Web/SVG
 Dæmi um SVG: 
 
  ```HTML
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <style>
    circle {
      fill: gold;
