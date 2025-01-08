@@ -45,18 +45,17 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 
 <br>
 
-Hannaðu þitt eigið SVG icon eða logo í Inkscape og VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). Skoðaðu [Icons](https://m3.material.io/styles/icons/designing-icons) og [Icon treatments](https://m2.material.io/design/iconography/product-icons.html#icon-treatments).
+Hannaðu þitt eigið SVG icon eða logo í Inkscape og með VSCode, [sýnidæmi](https://icons8.com/icons/set/logo). Skoðaðu [Icons](https://m3.material.io/styles/icons/designing-icons) og [Icon treatments](https://m2.material.io/design/iconography/product-icons.html#icon-treatments).
 
-1. Notaðu _Pen tool_ í [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) til að teikna eingöngu útlínur ([Bezier curve](https://javascript.info/bezier-curve)) á logo. 
+1. Notaðu _Pen tool_ í [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape) til að teikna útlínur ([Bezier curve](https://javascript.info/bezier-curve)) á logo. 
 1. Notaðu því næst [svgomg](https://jakearchibald.github.io/svgomg/) til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) sem þú gerðir með Inkscape. 
-1. Færðu SVG skránna yfir í VSCode og kláraðu logo/icon með kóða, notaðu _**Inline SVG**_. 
+1. Færðu SVG skránna yfir í VSCode og kláraðu logo/icon með kóðavinnu, notaðu _**Inline SVG**_. 
 
-SVG Logo þarf að innihalda eftirfarandi:
+SVG Logo þarf að innihalda:
 
-- [ ] Bezier curve `<path>` notkun með Inkscape. 
-- [ ] Hugað er að Fills og Strokes í VSCode.
-- [ ] Inniheldur grunnform `<rect> <circle> <ellipse> <line> <polyline> <polygon>` og `<g>`í VSCode.
 - [ ] Stilltu af `viewBox viewport` svæðið í VSCode.
+- [ ] Bezier curve `<path>` notkun með Inkscape. 
+- [ ] Einhver grunnform `<rect> <circle> <ellipse> <line> <polyline> <polygon>` og `<g>`í VSCode.
 
 <br>
 
