@@ -6,6 +6,10 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 - [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er **frekar takmarkað** og býður ekki uppá mikla gagnvirkni eða tímastjórnun. 
 - [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88) bjóða upp á **mestu möguleikana** í kvikun í dag. 
 
+<!--
+> [Ultimate Guide to Web Animation Techniques in 2024](https://blog.pixelfreestudio.com/ultimate-guide-to-web-animation-techniques-in-2024/)
+-->
+
 ---
 
 <details>
