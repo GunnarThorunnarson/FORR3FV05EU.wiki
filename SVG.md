@@ -57,10 +57,10 @@ SVG Logo þarf að innihalda:
 - [ ] Bezier curve `<path>`. 
 - [ ] Grunnform td. `<rect> <circle> <ellipse> <line> <polyline> <polygon>`.
 - [ ] `<g>` og `<defs>`.
-- [ ] Transformations (translation, rotation, scaling, skewing).
+
 
 <br>
 
-> Valkvæmt:  _Text, gradients, pattern, clipping and masking, embedding raster images, filter effects, use._ 
+> Valkvæmt:  _Text, gradients, pattern, clipping and masking, embedding raster images, filter effects, use, Transformations (translation, rotation, scaling, skewing).._ 
 
 </details>
