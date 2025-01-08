@@ -55,10 +55,11 @@ SVG Logo þarf að innihalda:
 
 - [ ] Stilltu af `viewBox viewport` svæðið í VSCode.
 - [ ] Bezier curve `<path>` notkun með Inkscape. 
-- [ ] Einhver grunnform `<rect> <circle> <ellipse> <line> <polyline> <polygon>` og `<g>`í VSCode.
+- [ ] Grunnform td. `<rect> <circle> <ellipse> <line> <polyline> <polygon>`.
+- [ ] `<g>` og `<defs>`.
 
 <br>
 
-> Valkvæmt:  <br> _Text, Transformations (translation, rotation, scaling, skewing), gradients, pattern, clipping and masking, embedding raster images, filter effects, use, defs_ 
+> Valkvæmt:  <br> _Text, Transformations (translation, rotation, scaling, skewing), gradients, pattern, clipping and masking, embedding raster images, filter effects, use._ 
 
 </details>
