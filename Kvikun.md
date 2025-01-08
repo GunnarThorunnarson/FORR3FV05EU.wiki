@@ -37,7 +37,7 @@ Til eru mismunandi leiðir til að vinna að kvikun sem hver hefur sína kosti o
 `<style>` á að vera innan um `<SVG>`, dæmi: 
  
  ```
- <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+ <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" version="1.1">
   <style>
     circle {
       fill: gold;
