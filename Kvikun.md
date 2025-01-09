@@ -36,9 +36,6 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 <br>
 
 - [anime.js](https://animejs.com/) 
-- [25+ AnimeJS sýnidæmi](https://www.youtube.com/watch?v=29IQwtXVYqA&t=9s) _youtube_
-
-Tutorials:
 - [Anime.js Tutorial - Part 1: Basics, Keyframes, Staggering, Timeline](https://www.youtube.com/watch?v=uRDLFXxihgc&t=0s) _youtube_
 - [Anime.js Tutorial - Part 2: SVG Path, Morphing, Line Drawing](https://www.youtube.com/watch?v=mAKYW_1f-dw) _youtube_
 - [Basic Animations](https://blog.dotenx.com/become-an-animation-master-with-animejs-setting-up-the-environment-and-basic-animations) _vefgrein_
