@@ -6,7 +6,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er **frekar takmarkað** og býður ekki uppá mikla gagnvirkni eða tímastjórnun. 
 - [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88) bjóða upp á **mestu möguleikana** í kvikun í dag. 
 
-
+---
 
 <details>
 <summary>CSS kvikun</summary>
@@ -42,8 +42,6 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [SVG (morphing, line Drawing)](https://www.educative.io/answers/how-to-animate-svg-using-animejs) _vefgrein_
 
 </details>
-
----
 
 <details>
 <summary>Æfingaverkefni (CSS Kvikun)</summary>
