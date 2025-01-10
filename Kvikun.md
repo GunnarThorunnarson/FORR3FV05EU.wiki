@@ -40,6 +40,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [Part 1: Basic Animations](https://blog.dotenx.com/become-an-animation-master-with-animejs-setting-up-the-environment-and-basic-animations) _vefgrein_
 - [Part 2: Timing, Easing, and Keyframes](https://dev.to/mohsenkamrani/animation-techniques-with-animejs-timing-easing-and-keyframes-4986) _vefgrein_
 - [SVG (morphing, line Drawing)](https://www.educative.io/answers/how-to-animate-svg-using-animejs) _vefgrein_
+- [How to Use Anime.js for Complex Web Animations](https://blog.pixelfreestudio.com/how-to-use-anime-js-for-complex-web-animations/)
 
 </details>
 
