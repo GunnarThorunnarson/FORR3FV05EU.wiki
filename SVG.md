@@ -38,7 +38,6 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
    - til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) úr Inkscape. 
    - Skoða stillingar, taka m.a. af _`Shapes to (smaller) paths`_
 
-> [Masking vs. Clipping: When to Use Each](https://css-tricks.com/masking-vs-clipping-use/)
 
 </details>
 
