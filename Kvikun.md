@@ -17,7 +17,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 - [SVG 24 examples](https://svg-tutorial.com/)
-- [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) og [Animated line drawing in SVG](https://jakearchibald.com/2013/animated-line-drawing-svg/)
+- [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) 
 - [Einfalt path morphing](https://codepen.io/chriscoyier/pen/NRwANp) _ath. þarf að vera sami fjöldi af hnitapunktum (nodes)_
 
 <!--
