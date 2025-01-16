@@ -1,5 +1,6 @@
 ### Að vinna með touch 
-Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). Til að prófa multi-touch virkni í síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann, sjá leiðbeiningar fyrir báðar leiðir í [myndbandi](https://www.youtube.com/watch?v=TaPdgj8mucI) (Android síma). <br> 
+- Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). 
+- Til að prófa multi-touch virkni í síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann, sjá leiðbeiningar fyrir báðar leiðir í [myndbandi](https://www.youtube.com/watch?v=TaPdgj8mucI) (Android síma). <br> 
 
 > [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/) <br>
 > [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service)
