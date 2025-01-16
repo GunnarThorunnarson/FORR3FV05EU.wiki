@@ -4,6 +4,7 @@
 
 > [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/) <br>
 > [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service)
+> touch virkar ekki í safari vafranum.
 
 <!-- 
 https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-via-chrome-inspect
