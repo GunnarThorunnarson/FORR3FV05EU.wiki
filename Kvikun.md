@@ -18,7 +18,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 - [SVG 24 examples](https://svg-tutorial.com/)
 - [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) 
-- [Einfalt path morphing](https://codepen.io/chriscoyier/pen/NRwANp) _ath. þarf að vera sami fjöldi af hnitapunktum (nodes)_
+- [Morphing](https://blog.pixelfreestudio.com/how-to-implement-css-shape-morphing-animations/) _ath. þarf að vera sami fjöldi af hnitapunktum (nodes)_
 - [kóðadæmi: Click event og CSS](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/kvikun/clickcss.html)
 
 <!--
