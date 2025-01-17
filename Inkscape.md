@@ -22,6 +22,7 @@
 1. Pen tool (bezier curve) [æfingaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/03_01_DrawingPen.svg) og
 [kennslumyndband (enska)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/drawpen.webm) 
 1. [Path functions (object to path), myndband](https://youtu.be/R8lE2wyfSYY?list=PLynG8gQD-n8Byyq30_FOq9ylUFL1nTkGC)
+1. [Morphing shapes](https://www.youtube.com/watch?v=FYC_fVWOIyE)
 
 ---
 
