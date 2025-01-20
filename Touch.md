@@ -41,7 +41,7 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 <br>
 
-[!Gestures](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/touch-chart-large-opt.jpg)
+![Gestures](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/touch-chart-large-opt.jpg)
 
 ---
 
