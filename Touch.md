@@ -24,6 +24,9 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events)
+
+> [Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _youtube_
+
 <!--
 1. [Javascript touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations)
 1. [Kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/touch) _frá kennara_
