@@ -39,10 +39,12 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 ---
 
+<!--
 #### Aðrir UI events
 
 - [Pointer events](https://javascript.info/pointer-events)
 - [Drag and drop](https://www.codeguage.com/courses/js/drag-and-drop-basics)
+-->
 
 <!-- https://tammergard.se/blog/mouse-touch-and-pointer-events/ -->
 
