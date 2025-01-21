@@ -39,7 +39,10 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 ---
 
-> [Pointer events](https://javascript.info/pointer-events)
+#### Aðrir UI events
+
+- [Pointer events](https://javascript.info/pointer-events)
+- [Drag and drop](https://www.codeguage.com/courses/js/drag-and-drop-basics)
 
 <!-- 
 - [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) (Pure JavaScript approach) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
