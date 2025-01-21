@@ -39,6 +39,8 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 ---
 
+> [Pointer events](https://javascript.info/pointer-events)
+
 <!-- 
 - [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) (Pure JavaScript approach) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
 - [@use-gesture](https://use-gesture.netlify.app/docs/) _ experimental safn_ 
