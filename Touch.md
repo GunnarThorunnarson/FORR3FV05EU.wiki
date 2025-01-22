@@ -1,6 +1,6 @@
 ### Að vinna með touch 
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). 
-- Til að prófa multi-touch virkni í síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann, sjá leiðbeiningar í [myndbandi](https://www.youtube.com/watch?v=TaPdgj8mucI) og [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/) (Android síma). Önnur lausn er að nota [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service) (ath. vera loggaður á símanum líka á github).
+- Til að prófa multi-touch virkni í síma þá er hægt að tengja hann við `Live Server` í VSCode og vinna þannig beint á símann, sjá leiðbeiningar í [myndbandi](https://www.youtube.com/watch?v=TaPdgj8mucI) og [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/) (Android síma). Önnur lausn er að nota [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service) (ath. vera loggaður á símanum líka á github). Svo er líka hægt að nota t.d. [CodePen](https://codepen.io/) til að redda sér.
 
 > Safari vafrinn styður ekki touch events.
 
