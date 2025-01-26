@@ -3,16 +3,24 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 ---
 
-## AR
+<details>
+<summary>AR</summary>
+
+<br>
+
 - [Grunnhugtök í AR](https://developers.google.com/ar/discover/concepts) og [myndband](https://developers.google.com/ar/develop/video).
 - [Google ARCore](https://developers.google.com/ar) og [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/) 
 - [Apple Vision Pro](https://www.apple.com/apple-vision-pro/), [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/).
 
+</details>
 
 ---
 
-## WebXR
+<details>
+<summary>WebXR</summary>
+
+<br>
 
 [WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers.
 
@@ -31,12 +39,15 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
 - WebXR only works over secure HTTPS connections, with the exception that non-SSL HTTP servers running on localhost are allowed. Notaðu port forwarding.
 
-
 <!--
 **Athugaðu**
 - [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
 - [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Það er líka hægt að hýsa á Github en það er hægvirkt.
 -->
+
+</details>
+
+
 
 
 
