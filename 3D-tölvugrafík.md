@@ -5,17 +5,16 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 ### Threejs
 
 1. Teningur: [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g), [tutorial](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóði](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html)
-1. Tutorials
+1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
-   - [Three.js Journey](https://threejs-journey.com/#) (kostar en hægt að sjá slatta frítt)
    - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
-   - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
-
+   - [Three.js Journey](https://threejs-journey.com/#) (sumt frítt t.d. kafi 2: haunted house)
 
 > Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models og [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
 
 <!--
+- [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
 - [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
