@@ -6,7 +6,6 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúin 3D models. 
 
-- [Intro to WebGL with Three.js](https://davidlyons.dev/threejs-intro/#slide-0) (glærur)
 - Teningur [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g) og [grein](https://threejs.org/docs/index.html#manual/en/introduction/Installation) 
 - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
 - [Three.js Journey](https://threejs-journey.com/#) (kostar en hægt að sjá slatta frítt)
