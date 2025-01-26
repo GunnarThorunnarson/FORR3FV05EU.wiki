@@ -35,12 +35,11 @@ Notaðu Live Server í VSCode editor til að sækja (load) textures eða tilbúi
 
 <details>
 <summary>WebGL & WebGPU</summary>
-- [3D web graphics](https://www.cadpeople.com/cases/the-future-of-web-graphics/) og [myndband](https://www.youtube.com/watch?v=K2JzIUIHIhc)
-- [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL)
-- [WebGL2 Fundamentals](https://webgl2fundamentals.org/)
-- [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
-- [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
 
+- [Vefgrein](https://www.cadpeople.com/cases/the-future-of-web-graphics/) og [myndband](https://www.youtube.com/watch?v=K2JzIUIHIhc)
+- [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+- [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
+<!-- - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL) -->
 </details>
 
 <details>
