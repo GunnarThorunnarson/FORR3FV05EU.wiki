@@ -10,7 +10,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 
-**VSCode editor:** <br>
+
 Notaðu Live Server til að sækja (load) textures eða tilbúin 3D models og [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
 
