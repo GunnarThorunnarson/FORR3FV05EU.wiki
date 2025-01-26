@@ -15,7 +15,6 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 </details>
 
----
 
 <details>
 <summary>WebXR</summary>
