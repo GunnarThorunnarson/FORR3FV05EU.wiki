@@ -38,6 +38,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 #### Punktar
 - WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed. Einfaldast að nota port forwarding.
 - Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
+- Virkar ekki í Firefox eða Safari vafra.
 
 <!--
 **Athugaðu**
