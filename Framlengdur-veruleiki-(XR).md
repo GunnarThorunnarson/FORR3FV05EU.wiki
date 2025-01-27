@@ -22,7 +22,8 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 <br>
 
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers, [W3C Candidate Recommendation Draft](https://www.w3.org/standards/types#CRD), 21 October 2024.
+[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers, 
+_[W3C Candidate Recommendation Draft](https://www.w3.org/standards/types#CRD), 21 October 2024_.
 
 - [WebAR samantekt og kynning](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288)
 - [WebAR sýnidæmi](https://threejs.org/examples/?q=webxr) með Three.js
