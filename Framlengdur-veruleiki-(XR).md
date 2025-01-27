@@ -36,7 +36,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
 
 
-#### [WebXR requirements](https://developers.google.com/ar/develop/webxr/requirements)
+#### WebXR [requirements](https://developers.google.com/ar/develop/webxr/requirements)
 
 - WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed. Líka hægt að nota port forwarding.
 - Við þurfum síma með ARCore stuðning, [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
