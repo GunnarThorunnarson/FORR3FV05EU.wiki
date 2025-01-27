@@ -9,7 +9,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 <br>
 
 - [Grunnhugtök í AR](https://developers.google.com/ar/discover/concepts) og [under the hood](https://developers.google.com/ar/develop/video) _(myndband)_
-- [Google ARCore](https://developers.google.com/ar) <!-- og [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices) -->
+- [Google ARCore](https://developers.google.com/ar)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/) og [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) 
 
 <!-- Hætt: [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/). -->
@@ -35,10 +35,11 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 - [AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
 
-#### Punktar
+#### Athugaðu
 - WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed. Einfaldast að nota port forwarding.
-- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
+- Þurfum síma með ARCore stuðning, [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
 - Virkar ekki í Firefox eða Safari vafra.
+- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
 
 <!--
 **Athugaðu**
