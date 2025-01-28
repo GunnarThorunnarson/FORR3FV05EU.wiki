@@ -18,7 +18,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [Kiri engine](https://www.kiriengine.app/)
 
 <details>
-<summary>Önnur 3D scan forrit: </summary>
+<summary>Önnur 3D scan forrit</summary>
 
 <br>
 
