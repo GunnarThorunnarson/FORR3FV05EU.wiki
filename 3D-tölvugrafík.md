@@ -6,8 +6,8 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 1. Teningur: [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g), [tutorial](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóði](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html)
 1. Tutorials:
-   - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
-   - [Dan Greenheck](https://www.youtube.com/@dangreenheck/videos) (youtube myndbönd)
+   - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
+   - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) (youtube rás)
       - [teningur](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(ljós, camera, resize, stats.js, lil-gui)_
       - [Add a 3D Model (gLTF)](https://www.youtube.com/watch?v=aOQuuotM-Ww) _(skuggar, camera stillingar)_
    - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
