@@ -26,16 +26,17 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 1. Kynning og samantekt um WebAR, [vefgrein](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288).
 1. Prófaðu með símanum þínum WebAR með Three.js [kóðasýnidæmi](https://threejs.org/examples/?q=webxr).
-1. Til að prófa jaðarlausnir t.d. skuggga skoðaðu [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
+1.[AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
 
-#### Tutorials
+
+#### Tutorials 
 
 - [Hello WebXR](https://developers.google.com/ar/develop/webxr/hello-webxr) _gamalt sýnidæmi, v0.126.0_
+- Til að prófa jaðarlausnir (t.d. skugga) skoðaðu [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
 - [Grae n](https://www.youtube.com/channel/UC_EkMqKOm7Ej_g03Ryv0UZw/videos) (youtube)
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 - Að sjá 3D hlut með [Image Tracking with Webxr](https://www.youtube.com/watch?v=9LwTDKWC9G0&t=77s), sjá einnig [Creating good markers](https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers). 
-- [AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
 
 
 #### WebXR requirements
