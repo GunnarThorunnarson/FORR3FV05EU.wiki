@@ -9,7 +9,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 
 - [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js
 - [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_
-- [Add an Interactive 3D Model to Your Website: Falcon Crest](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (youtube)_
+- [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (youtube)_
  
 ---
 
