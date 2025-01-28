@@ -4,16 +4,16 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 ### Threejs
 
-1. Teningur: [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g), [tutorial](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóði](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html)
+1. Teningur: 
+   1. [myndband](https://www.youtube.com/watch?v=RM76Oe36T9g), [tutorial](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóði](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html)
 1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
-   - [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) (youtube)
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) (youtube rás)
       - [teningur](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(ljós, camera, resize, stats.js, lil-gui)_
-      - [Add a 3D Model (gLTF)](https://www.youtube.com/watch?v=aOQuuotM-Ww) _(skuggar, camera stillingar)_
    - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
    - [Three.js Journey](https://threejs-journey.com/#) (sumt frítt sjá t.d. kafi 2: haunted house)
    - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _margt gagnlegt_
+1. [3D Models og 3D scan](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3DModels)
 
 > Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models og [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
