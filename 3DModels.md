@@ -1,7 +1,3 @@
-## 3D Models 
-
----
-
 ### GLB vs GLTF
 
 The GLB locates all of the elements part of a 3D scene, including materials, node hierarchy and cameras, in one single compressed file. In comparison, the GLTF file requires external processing file formats, such other formats such as textures, shaders and animation data. GLB format is a binary format of glTF. 
