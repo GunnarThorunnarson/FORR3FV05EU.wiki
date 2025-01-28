@@ -8,9 +8,9 @@ When we turn to 3D graphics, we find that the most common approaches have more i
    - [Teningur: Installation & Creating a scene](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóðaskrá (CDN)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) _tutorial af three.js_
    - [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_
    - [teningur: ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(youtube)_
-1. [3D Models og scan](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3DModels)
 1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin)
+   - [3D Models & 3D Scan](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3DModels)
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) (youtube rás)
    - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
    - [Three.js Journey](https://threejs-journey.com/#) (myndbönd, sumt frítt sjá t.d. kafi 2: haunted house) 
