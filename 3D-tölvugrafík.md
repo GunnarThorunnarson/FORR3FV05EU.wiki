@@ -8,8 +8,8 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  (grunnatriðin í Three.js)
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/videos) (youtube myndbönd)
-      - [teningur (ljós, camera, resize, stats.js, lil-gui)](https://www.youtube.com/watch?v=DIdHr_ZPeT8)
-      - [Add a 3D Model (gLTF)](https://www.youtube.com/watch?v=aOQuuotM-Ww) _skuggar, camera_
+      - [teningur](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(ljós, camera, resize, stats.js, lil-gui)_
+      - [Add a 3D Model (gLTF)](https://www.youtube.com/watch?v=aOQuuotM-Ww) _(skuggar, camera stillingar)_
    - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) (greinar)
    - [Three.js Journey](https://threejs-journey.com/#) (sumt frítt t.d. kafi 2: haunted house)
    - [Three.js and TypeScript Tutorials](https://sbcode.net/threejs/) _video kostar_
