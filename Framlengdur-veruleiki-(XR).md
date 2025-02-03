@@ -27,14 +27,18 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 1. Kynning og samantekt um WebAR, [vefgrein](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288).
 1. Prófaðu með símanum þínum WebAR með Three.js [kóðasýnidæmi](https://threejs.org/examples/?q=webxr).
 1. Tutorial: Hello WebXR (sólblóm, v0.126.0); [vefgrein](https://developers.google.com/ar/develop/webxr/hello-webxr) og [myndband](https://www.youtube.com/watch?v=gAzIkjkJSzM)
-1. [AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
+1. Skoðaðu [AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
 
 
-#### WebXR requirements
-- WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed. Líka hægt að nota port forwarding.
-- Við þurfum síma með ARCore stuðning, [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices)
-- Virkar ekki í Firefox eða Safari vafra.
-- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
+#### að vinna með AR (sími/spjaldtölva og VSCode)
+1. Við þurfum síma/spjaldtölvu með ARCore stuðning, sjá [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices) eða prófa AR sýnidæmi.
+1. Tengdu símann með usb snúru (stilla síma á file transfer ekki charging). Notaðu Chrome vafra (virkar ekki í Firefox eða Safari). Þú þarft að vera innskráður á Github í símanum. 
+1. VSCode editor: Það er best að nota [port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service) með VSCode live Server extension (port 5500). 
+
+> WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
+
+
+<!--  Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. -->
 
 
 #### Tutorials 
