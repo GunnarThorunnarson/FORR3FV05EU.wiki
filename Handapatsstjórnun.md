@@ -2,7 +2,7 @@
 
 - [Gesture recognition](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/hand_gesture_recognition.html) _(kóðasýnidæmi)_
 - [Hand landmark detection](https://codepen.io/mediapipe-preview/pen/gOKBGPN) _(kóðasýnidæmi)_
-- [Nemalausnir](https://gunnarthorunnarson.github.io/FORR3FV05EU/h23/v4/)
+- [Nemalausnir](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/nemalausnir.md)
 
 
 ---
