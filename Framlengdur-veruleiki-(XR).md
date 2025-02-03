@@ -30,7 +30,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 1. Skoðaðu [AR verkefni frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/nemaverkefni.md)
 
 
-### Að vinna með AR (sími/spjaldtölva og VSCode í tölvu)
+#### Að vinna með AR (sími/spjaldtölva og VSCode í tölvu)
 1. Við þurfum síma/spjaldtölvu með ARCore stuðning, sjá [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices) eða prófa AR sýnidæmi.
 1. Tengdu símann með usb snúru (stilla síma á file transfer ekki charging). Notaðu Chrome vafra (virkar ekki í Firefox eða Safari). Þú þarft að vera innskráður á Github í símanum. 
 1. VSCode editor: Það er best að nota [port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service) með VSCode live Server extension (port 5500). 
@@ -40,12 +40,13 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 <!--  Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. -->
 
+---
 
-#### Tutorials 
+#### Aðrir tutorials og sýnidæmi
 
 - Til að prófa jaðarlausnir (t.d. skugga) skoðaðu [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
-- Að sjá 3D hlut með [Image Tracking with Webxr](https://www.youtube.com/watch?v=9LwTDKWC9G0&t=77s), sjá einnig [Creating good markers](https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers). 
 - [Grae n](https://www.youtube.com/channel/UC_EkMqKOm7Ej_g03Ryv0UZw/videos) _(youtube myndbönd)_
+- Að sjá 3D hlut með [Image Tracking with Webxr](https://www.youtube.com/watch?v=9LwTDKWC9G0&t=77s), sjá einnig [Creating good markers](https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers). 
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 
