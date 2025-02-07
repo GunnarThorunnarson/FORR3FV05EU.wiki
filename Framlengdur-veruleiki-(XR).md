@@ -3,6 +3,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 ---
 
+<!--
 <details>
 <summary>AR</summary>
 
@@ -16,6 +17,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 </details>
 
+-->
 
 <details>
 <summary>WebXR</summary>
@@ -29,20 +31,19 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 1. Tutorial: Hello WebXR (sólblóm, v0.126.0); [vefgrein](https://developers.google.com/ar/develop/webxr/hello-webxr) og [myndband](https://www.youtube.com/watch?v=gAzIkjkJSzM)
 1. Skoðaðu [AR lausnir frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/AR/nemalausnir.md)
 
-
-#### Að vinna með AR (sími/spjaldtölva og VSCode í tölvu)
+#### Að vinna með WebAR (sími/spjaldtölva og VSCode í tölvu)
 1. Við þurfum síma/spjaldtölvu með ARCore stuðning, sjá [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices) eða prófa AR sýnidæmi.
 1. Tengdu símann með usb snúru (stilla síma á file transfer ekki charging). Notaðu Chrome vafra (virkar ekki í Firefox eða Safari). Þú þarft að vera innskráður á Github í símanum. 
 1. VSCode editor: Það er best að nota [port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service) með VSCode live Server extension (port 5500). 
 
 > WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
 
-
 <!--  Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. -->
 
----
+<details>
+<summary>Aðrir tutorials</summary>
 
-#### Aðrir tutorials og sýnidæmi
+<br>
 
 - Til að prófa jaðarlausnir (t.d. skugga) skoðaðu [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
 - [Grae n](https://www.youtube.com/channel/UC_EkMqKOm7Ej_g03Ryv0UZw/videos) _(youtube myndbönd)_
