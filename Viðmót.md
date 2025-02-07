@@ -1,4 +1,4 @@
-Viðmót er í tölvunarfræði mörk á milli tveggja hluta tölvukerfis sem upplýsingum eru miðlað yfir. Mörkin geta verið á milli [hugbúnaðar](https://is.wikipedia.org/wiki/Hugb%C3%BAna%C3%B0ur), [vélbúnaðar](https://is.wikipedia.org/wiki/V%C3%A9lb%C3%BAna%C3%B0ur), jaðartækja og manneskja. Notandaviðmótið er samskiptapunkturinn á milli tölvunnar og notandans og getur falið í sér ólík samskiptaform, svo sem myndir, hljóð, hreyfingu og fleira. _Tekið af [Wikipedia](https://is.wikipedia.org/wiki/Vi%C3%B0m%C3%B3t)._
+Viðmót er í tölvunarfræði mörk á milli tveggja hluta tölvukerfis sem upplýsingum eru miðlað yfir. Mörkin geta verið á milli hugbúnaðar, vélbúnaðar, jaðartækja og manneskja. Notandaviðmótið er samskiptapunkturinn á milli tölvunnar og notandans og getur falið í sér ólík samskiptaform, svo sem myndir, hljóð, hreyfingu og fleira. _Tekið af [Wikipedia](https://is.wikipedia.org/wiki/Vi%C3%B0m%C3%B3t)._
 
 <br>
 
