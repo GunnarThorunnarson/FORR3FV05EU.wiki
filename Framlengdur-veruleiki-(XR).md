@@ -33,8 +33,6 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 1. Tengdu símann með usb snúru (stilla síma á file transfer ekki charging). Notaðu Chrome vafra (virkar ekki í Firefox eða Safari). Þú þarft að vera innskráður á Github í símanum. 
 1. VSCode editor: Það er best að nota [port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service) með VSCode live Server extension (port 5500). 
 
-> WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
-
 
 <details>
 <summary>Aðrir tutorials</summary>
@@ -50,7 +48,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 </details>
 
-
+> WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
 
 <!--  
 - Hætt: [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/). 
