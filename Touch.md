@@ -59,18 +59,17 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 ![Gestures](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/touch-chart-large-opt.jpg)
 
----
 
 <!--
 #### Aðrir UI events
 
 - [Pointer events](https://javascript.info/pointer-events)
 - [Drag and drop](https://www.codeguage.com/courses/js/drag-and-drop-basics)
+
 -->
 
-<!-- https://tammergard.se/blog/mouse-touch-and-pointer-events/ -->
-
 <!-- 
+- https://tammergard.se/blog/mouse-touch-and-pointer-events/ 
 - [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) (Pure JavaScript approach) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
 - [@use-gesture](https://use-gesture.netlify.app/docs/) _ experimental safn_ 
 -->
