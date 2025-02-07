@@ -4,6 +4,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 ---
 
 <!--
+
 <details>
 <summary>AR</summary>
 
@@ -13,23 +14,17 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [Google ARCore](https://developers.google.com/ar)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/) og [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) 
 
-<!-- Hætt: [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/). -->
-
 </details>
 
 -->
 
-<details>
-<summary>WebXR</summary>
-
-<br>
-
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers, <br>
+### [WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers, <br>
 
 1. Kynning og samantekt um WebAR, [vefgrein](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288).
 1. Prófaðu með símanum þínum WebAR með Three.js [kóðasýnidæmi](https://threejs.org/examples/?q=webxr).
 1. Tutorial: Hello WebXR (sólblóm, v0.126.0); [vefgrein](https://developers.google.com/ar/develop/webxr/hello-webxr) og [myndband](https://www.youtube.com/watch?v=gAzIkjkJSzM)
 1. Skoðaðu [AR lausnir frá nemendum](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/AR/nemalausnir.md)
+
 
 #### Að vinna með WebAR (sími/spjaldtölva og VSCode í tölvu)
 1. Við þurfum síma/spjaldtölvu með ARCore stuðning, sjá [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices) eða prófa AR sýnidæmi.
@@ -38,7 +33,6 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 > WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
 
-<!--  Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. -->
 
 <details>
 <summary>Aðrir tutorials</summary>
@@ -52,16 +46,15 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 
 
-<!--
-**Athugaðu**
-- [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
-- [Enabling HTTPS for Live Server, VS Code extension](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Það er líka hægt að hýsa á Github en það er hægvirkt.
--->
-
 </details>
 
 
 
+<!--  
+- Hætt: [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/). 
+- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
+- [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
+-->
 
 
 
