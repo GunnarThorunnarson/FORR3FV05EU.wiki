@@ -15,6 +15,16 @@ As a field of research, human–computer interaction is situated at the intersec
 </details>
 
 <details>
+<summary>User interface (UI) </summary>
+
+<br>
+
+
+UI is just "user interface." GUI is a subset of UI. UI can include non-graphical interfaces such as screen readers or command line interfaces which aren't considered GUI.
+
+</details>
+
+<details>
 <summary>Graphical user interface (GUI)</summary>
 
 <br>
@@ -29,16 +39,6 @@ A form of user interface that allows users to interact with electronic devices t
 
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) og [tutorial með lit](https://component-odyssey.com/articles/01-writing-components-that-work-in-any-framework)
 -->
-
-</details>
-
-<details>
-<summary>User interface (UI) </summary>
-
-<br>
-
-
-UI is just "user interface." GUI is a subset of UI. UI can include non-graphical interfaces such as screen readers or command line interfaces which aren't considered GUI.
 
 </details>
 
