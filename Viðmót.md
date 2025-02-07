@@ -2,6 +2,8 @@ Viðmót er í tölvunarfræði mörk á milli tveggja hluta tölvukerfis sem up
 
 <br>
 
+#### Skilgreiningar 
+
 <details>
 <summary>Human computer interactions (HCI)</summary>
 
