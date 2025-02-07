@@ -64,8 +64,9 @@ IxD is "the practice of designing interactive digital products, environments, sy
 
 - [Gagarín](https://gagarin.is/) _íslenskt fyrirtæki_
 - [IX student projects](https://interactions.acm.org/enter/section/demo-hour)
-- [Machine learning design](https://m2.material.io/design/machine-learning/understanding-ml-patterns.html#)
 
 </details>
 
+<!--
 > [Introduction to Computer Graphics](https://math.hws.edu/graphicsbook/) 
+-->
