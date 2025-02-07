@@ -23,10 +23,10 @@ A form of user interface that allows users to interact with electronic devices t
 
 [7GUIs](https://eugenkiss.github.io/7guis/) (7 Graphical User Interfaces) is a programming benchmark to compare implementations in terms of their notation. 7GUIs defines 7 tasks that represent typical challenges in GUI programming. [7GUIs](https://7guis.bradwoods.io/) by Brad Woods implements the 7 tasks using vanilla HTML, CSS & JavaScript.
 
+<!-- 
 1. [Material Design](https://m3.material.io/get-started)
 1. [Material UI (React)](https://mui.com/material-ui/)
 
-<!-- 
 1. [Web Components](https://coderpad.io/blog/development/intro-to-web-components-vanilla-js/) og [tutorial með lit](https://component-odyssey.com/articles/01-writing-components-that-work-in-any-framework)
 -->
 
