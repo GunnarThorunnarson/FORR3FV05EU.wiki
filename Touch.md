@@ -5,6 +5,25 @@
 > Safari vafrinn styður ekki touch events.
 
 <!-- 
+Útbúa leiðbeiningar:
+1. vscode: 
+logg í Github
+setja live server í gang
+smella á port forwarding takka í terminal
+slá inn 5500
+stillingar private, https 
+senda link á síma
+
+2. sími: 
+opna chrome og login  í github
+tengja síma við tölvu með usb snúru
+usb transfer
+usb controlled by This device
+fara á link í símann í chrome.  
+samþykkj  glugga
+
+---
+
 https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-via-chrome-inspect
 
 1. passa að stilla usb á file transfer ekki default charging
