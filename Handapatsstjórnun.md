@@ -1,11 +1,11 @@
 Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum notast við [MediaPipe](https://developers.google.com/mediapipe) frá Google. MediaPipe leyfir þér að bæta við vélanámi (e. Machine Learning), sjá nánar t.d. [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/).
 
-Gesture Recognition:
+#### Gesture Recognition:
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
 - [Gesture recognition task guide](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) _veljum svo Web_
 - [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/hand_gesture_recognition.html)
 
-Hand landmark detection:
+#### Hand landmark detection:
 - [Kynning](https://www.youtube.com/watch?v=hV5S4iQhNkI) _(myndband)_
 - [Hand landmarks detection guide](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  _veljum svo Web_
 - [kóðadæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) 
