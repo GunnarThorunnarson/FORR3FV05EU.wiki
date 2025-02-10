@@ -3,7 +3,7 @@
 #### Gesture Recognition:
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
 - [Gesture recognition task guide](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) _veljum svo Web_
-- [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/hand_gesture_recognition.html) og  _[live á codepen](https://codepen.io/mediapipe-preview/pen/zYamdVd?editors=1010)_
+- [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/hand_gesture_recognition.html) og  [keyrandi á codepen](https://codepen.io/mediapipe-preview/pen/zYamdVd?editors=1010)
 
 #### Hand landmark detection:
 - [Kynning](https://www.youtube.com/watch?v=hV5S4iQhNkI) _(myndband)_
