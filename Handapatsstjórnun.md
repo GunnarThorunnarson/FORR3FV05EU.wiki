@@ -17,7 +17,7 @@
 ---
 
 ### Að vinna með Mediapipe
-- Notaðu http**s** með [port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service). Einnig hægt að [Enabling HTTPS for Live Server (VS Code extension)](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension). Svo er hægt að hýsa á Github en það er hægvirkt.
+- Notaðu http**s** með [port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding#:~:text=In%20both%20cases%2C%20VS%20Code,can%20access%20the%20forwarded%20service). Það er líka hægt að [Enabling HTTPS for Live Server (VS Code extension)](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) (meira vesen). Svo er hægt að hýsa á Github en það er hægvirkt.
 - Að kanna vinnsluhraða (GPU/CPU): Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](https://help.glorify.com/en/articles/3730301-turn-hardware-acceleration-on-in-google-chrome). Þú getur prófað síðu sem keyrir á GPU t.d. youtube eða webgl, enable þá. Notaðu `delegate GPU` í kóðanum (`delegate CPU` til vara ekki eins hraðvirkt, fer eftir tölvum hvort hentar betur).
 
 
