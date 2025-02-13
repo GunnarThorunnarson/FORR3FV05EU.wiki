@@ -4,12 +4,12 @@
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
 - [Gesture recognition task guide](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) _veljum svo Web_
 - [MediaPipe Studio](https://mediapipe-studio.webapps.google.com/)  _(þarft Google account), prófaðu að breyta CPU/GPU_
-- [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/hand_gesture_recognition.html) og  [keyrandi á codepen](https://codepen.io/mediapipe-preview/pen/zYamdVd?editors=1010)
+- [kóðadæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html) og annað á [codepen](https://codepen.io/mediapipe-preview/pen/zYamdVd?editors=1010)
 
 #### Hand landmark detection:
 - [Kynning](https://www.youtube.com/watch?v=hV5S4iQhNkI) _(myndband)_
 - [Hand landmarks detection guide](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  _veljum svo Web_
-- [kóðadæmi](https://codepen.io/mediapipe-preview/pen/gOKBGPN) 
+- [kóðadæmi (rotate)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) og annað á [codepen](https://codepen.io/mediapipe-preview/pen/gOKBGPN) 
 
 
 > [Nemalausnir](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/nemalausnir.md)
