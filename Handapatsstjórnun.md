@@ -11,9 +11,10 @@
 - [Hand landmarks detection guide](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  _veljum svo Web_
 - [kóðadæmi (rotate)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) og annað á [codepen](https://codepen.io/mediapipe-preview/pen/gOKBGPN) 
 
+#### Verkefni og tutorials
+- [Nemalausnir](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/nemalausnir.md) 
+- [Tutorial: Creating a 3D Hand Controller Using a Webcam with MediaPipe and Three.js](https://tympanus.net/codrops/2024/10/24/creating-a-3d-hand-controller-using-a-webcam-with-mediapipe-and-three-js/)
 
-> [Nemalausnir](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/nemalausnir.md)
-> [Tutorial: Creating a 3D Hand Controller Using a Webcam with MediaPipe and Three.js](https://tympanus.net/codrops/2024/10/24/creating-a-3d-hand-controller-using-a-webcam-with-mediapipe-and-three-js/)
 ---
 
 ### Að vinna með Mediapipe
