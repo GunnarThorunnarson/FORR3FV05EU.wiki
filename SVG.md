@@ -21,7 +21,6 @@ Dæmi um SVG:
  ```
 Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
 
----
 
 <details>
 <summary>SVG Tutorials</summary>
