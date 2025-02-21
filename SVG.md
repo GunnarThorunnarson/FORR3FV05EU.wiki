@@ -22,10 +22,7 @@ Dæmi um SVG:
 Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
 
 
-<details>
-<summary>SVG Tutorials</summary>
-
-<br>
+### SVG Tutorials
 
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
@@ -36,9 +33,6 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 - [svgomg](https://jakearchibald.github.io/svgomg/) 
    - til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) úr Inkscape. 
    - Skoða stillingar, taka m.a. af _`Shapes to (smaller) paths`_
-
-
-</details>
 
 <!--
 <details>
