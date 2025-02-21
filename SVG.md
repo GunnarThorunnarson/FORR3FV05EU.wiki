@@ -41,6 +41,7 @@ Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt e
 
 </details>
 
+<!--
 <details>
 <summary>Æfingaverkefni</summary>
 
@@ -65,3 +66,4 @@ SVG Logo þarf að innihalda:
 > Valkvæmt:  _Text, gradients, pattern, clipping and masking, embedding raster images, filter effects, use, Transformations (translation, rotation, scaling, skewing).._ 
 
 </details>
+-->
