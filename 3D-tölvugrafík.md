@@ -35,7 +35,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
 - [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (áfangi, myndbönd)
-- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/)
+- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgreinar)
 <!--
 - [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
 -->
