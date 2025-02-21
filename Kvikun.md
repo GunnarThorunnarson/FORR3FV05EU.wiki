@@ -47,6 +47,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 </details>
 
+<!--
 <details>
 <summary>Æfingaverkefni (CSS Kvikun)</summary>
 
@@ -75,6 +76,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [ ] Notaðu CSS Line drawing animation eða morphing.
 
 </details>
+-->
 
 <!--
 <details>
