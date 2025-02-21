@@ -5,6 +5,8 @@ Scalable Vector Graphics ([SVG](https://developer.mozilla.org/en-US/docs/Web/SVG
 * SVG getur notað CSS og JavaScript til að breyta útlit, lögun og kvikun. 
 * Hægt að búa til SVG t.d. með Inkscape og VSCode (_náðu í SVG extension_). 
 
+Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
+
 Dæmi um SVG: 
 
  ```HTML
@@ -19,7 +21,6 @@ Dæmi um SVG:
  <circle cx="50" cy="50" r="40" />
 </svg>
  ```
-Hér er [samantekt](http://slides.com/sdrasner/svg-can-do-that) um hvað hægt er að gera með SVG.
 
 
 ### SVG Tutorials
