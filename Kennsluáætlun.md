@@ -2,7 +2,7 @@
 
 | Vika ............. | Þriðjudagur | Miðvikudagur | Fimmtudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
-| 18.08-24.08 | SVG | Incscape og SVG | CSS kvikun | Anime.js  |  
+| 18.08-24.08 | SVG | Incscape (morphing) | CSS kvikun | Anime.js  |  
 | 25.08-31.08 | Verkefni 1 | Verkefni 1  | Verkefni 1 | Verkefni 1 |  
 | 01.09-07.09 | Touch | Multitouch | Verkefni 2 | Verkefni 2  |  
 | 08.09-14.09 | Three.js | Three.js  |  Verkefni 3 |  Verkefni 3 |  
