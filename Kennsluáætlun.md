@@ -1,30 +1,13 @@
-### Vikuáætlun  Vor 2025
+## Vikuáætlun  Haust 2025 
 
-| Vika ............. | Mánudagar (2x50mín) | Þriðjudagar (2x50mín) | Fimmtudagar (2x50mín) | Föstudagar (2x50mín) |
+| Vika ............. | Þriðjudagur | Miðvikudagur | Fimmtudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
-| 06.01-12.01 | SVG | SVG | Kvikun | Kvikun |  
-| 13.01-19.01 | V1 | V1 | V1 | V1 |  
-| 20.01-26.01 | touch | multi-touch | V2 | V2 |  
-| 27.01-02.02 | Three.js | Three.js | 3D skönnun | AR |  
-| 03.02-09.02 | V3 | V3 | V3 | _Námsmat_ |  
-| 10.02-16.02 | Handapat | Handapat | V4 | V4 |  
-| 17.02-23.02 | V5 | V5 | V5 | V5 |  
-| 24.02-02.03 | V5 | V5 | V5 | V5 |  
-| 03.03-09.03 | _Námsmat_ | _Námsmat_ | _starfsdagur_ |  |  
-
-- 7 feb. Námsmat / Miðspannarmat / Skóli lokaður
-- 3 - 4. mars. Námsmat
-- 5 mars. Starfsdagur / Skóli lokaður
-     
----
-
-### Námsmat
-1. 2D tölvugrafík (25%)
-   1. SVG og CSS
-   2. kvikun  
-2. Snertistjórnun (e. touch gestures) (10%)
-3. 3D tölvugrafík (25%)
-    1. Three.js
-    1. Viðbættur raunveruleiki (e. AR) 
-4. Handapatstýring (e. hand gestures) (10%)
-5. Lokaverkefni (30%)
+| 18.08-24.08 | SVG | Incscape og SVG | CSS kvikun | Anime.js  |  
+| 25.08-31.08 | Verkefni 1 | Verkefni 1  | Verkefni 1 | Verkefni 1 |  
+| 01.09-07.09 | Touch | Multitouch | Verkefni 2 | Verkefni 2  |  
+| 08.09-14.09 | Three.js | Three.js  |  Verkefni 3 |  Verkefni 3 |  
+| 15.09-21.09 | 3D skönnun | AR | Verkefni 4 | _Námsmat_ |  
+| 22.09-28.09 | Handapat | Handapat | _Tækniskóladagur_ | Verkefni 5 |  
+| 29.09-05.10 | Verkefni 6 | Verkefni 6 | Verkefni 6 | Verkefni 6 |  
+| 06.10-12.10 | Verkefni 6 | Verkefni 6 | Verkefni 6 |  Verkefni 6 |  
+| 13.10-19.10 | _Námsmat_ |  _starfsdagur_  |  |  |  
