@@ -28,12 +28,12 @@ Dæmi um SVG:
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
 - [24 examples](https://www.freecodecamp.org/news/svg-tutorial-learn-to-code-images/) og [youtube](https://www.youtube.com/watch?v=kBT90nwUb_o)
-- [How to Scale SVG](https://css-tricks.com/scale-svg/)
-- [Bezier curve](https://javascript.info/bezier-curve)
+- [Bezier curve](https://javascript.info/bezier-curve) _til að skilja paths_
 - [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape#paths) _læra að vinna með paths_
 - [svgomg](https://jakearchibald.github.io/svgomg/) 
    - til að hreinsa SVG teikningu (fækka punktum og óþarfa kóða) úr Inkscape. 
    - Skoða stillingar, taka m.a. af _`Shapes to (smaller) paths`_
+- [How to Scale SVG](https://css-tricks.com/scale-svg/)
 
 <!--
 <details>
