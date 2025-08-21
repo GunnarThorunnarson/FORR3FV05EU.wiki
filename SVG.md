@@ -33,7 +33,7 @@ Dæmi um SVG:
    - [SVG Path Visualizer](https://svg-path-visualizer.netlify.app/) 
    - [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape#paths) _teikna paths_
 - [svgomg](https://jakearchibald.github.io/svgomg/) 
-   - til að hreinsa SVG teikningu (fækka path punktum og óþarfa kóða) úr Inkscape. 
+   - Tól til að hreinsa SVG teikningu (fækka path punktum og óþarfa kóða) úr Inkscape. 
    - Skoða stillingar, taka m.a. af _`Shapes to (smaller) paths`_
 - [How to Scale SVG](https://css-tricks.com/scale-svg/)
 
