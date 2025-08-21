@@ -8,9 +8,6 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ---
 
-
-<br>
-
 ### CSS kvikun
 
 - [Kafli 19: Kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
