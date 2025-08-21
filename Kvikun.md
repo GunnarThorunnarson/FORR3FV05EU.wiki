@@ -8,10 +8,10 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ---
 
-<details>
-<summary>CSS kvikun</summary>
 
 <br>
+
+### CSS kvikun
 
 - [Kafli 19: Kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
@@ -32,7 +32,6 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f) 
 -->
 
-</details>
 
 <!--
 <details>
