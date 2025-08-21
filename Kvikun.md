@@ -15,6 +15,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 - [Kafli 19: Kvikun (á íslensku)](https://bok.vefforritun.is/19.kvikun)
 - [CSS Transitions and Transforms for Beginners](https://thoughtbot.com/blog/transitions-and-transforms)
+   - [cubic-bezier hröðunartól](https://cubic-bezier.com/)
 - [CSS Animation for Beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 - [SVG 24 examples](https://svg-tutorial.com/)
 - [SVG Line Drawing Animation](https://css-tricks.com/svg-line-animation-works/) 
