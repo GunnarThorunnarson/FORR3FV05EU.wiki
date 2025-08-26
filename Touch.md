@@ -4,44 +4,11 @@
 
 > Safari vafrinn styður ekki touch events.
 
-<!-- 
-
-Útbúa leiðbeiningar:
-1. vscode: 
-logg í Github
-setja live server í gang
-smella á port forwarding takka í terminal
-slá inn 5500
-stillingar private, https 
-senda link á síma
-
-2. sími: 
-opna chrome og login  í github
-tengja síma við tölvu með usb snúru
-usb transfer
-usb controlled by This device
-fara á link í símann í chrome.  
-samþykkj  glugga
-
----
-[CodePen](https://codepen.io/) til að redda sér.
-Önnur lakari http lausn [myndbandi](https://www.youtube.com/watch?v=TaPdgj8mucI) og [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/) (Android síma). 
-
-
-https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-via-chrome-inspect
-
-1. passa að stilla usb á file transfer ekki default charging
-1. slökkva kveikja á usb debuggin
-1. While in Chrome, keep chrome://inspect/#devices page opened
-1. Click and accept, Android Phone -> Settings -> Developer Options -> Revoke USB debugging authorizations
-1. Turn off USB debugging
-1. Turn on USB debugging, accept Allow USB debugging.
--->
-
 ---
 
 ### Greinar & tutorials
 
+1. [Pointer events](https://javascript.info/pointer-events)
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events)
 1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
@@ -62,14 +29,37 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 
 <!--
 #### Aðrir UI events
-
-- [Pointer events](https://javascript.info/pointer-events)
 - [Drag and drop](https://www.codeguage.com/courses/js/drag-and-drop-basics)
-
 -->
 
 <!-- 
-- https://tammergard.se/blog/mouse-touch-and-pointer-events/ 
-- [Mobile touch controls](https://developer.mozilla.org/en-US/docs/Games/Techniques/Control_mechanisms/Mobile_touch) (Pure JavaScript approach) og [demo](https://end3r.github.io/JavaScript-Game-Controls/)
-- [@use-gesture](https://use-gesture.netlify.app/docs/) _ experimental safn_ 
+Útbúa leiðbeiningar:
+1. vscode: 
+logg í Github
+setja live server í gang
+smella á port forwarding takka í terminal
+slá inn 5500
+stillingar private, https 
+senda link á síma
+
+2. sími: 
+opna chrome og login  í github
+tengja síma við tölvu með usb snúru
+usb transfer
+usb controlled by This device
+fara á link í símann í chrome.  
+samþykkj  glugga
+---
+
+[CodePen](https://codepen.io/) til að redda sér.
+Önnur lakari http lausn [myndbandi](https://www.youtube.com/watch?v=TaPdgj8mucI) og [remote debugging](https://developer.chrome.com/docs/devtools/remote-debugging/) (Android síma). 
+
+https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-via-chrome-inspect
+
+1. passa að stilla usb á file transfer ekki default charging
+1. slökkva kveikja á usb debuggin
+1. While in Chrome, keep chrome://inspect/#devices page opened
+1. Click and accept, Android Phone -> Settings -> Developer Options -> Revoke USB debugging authorizations
+1. Turn off USB debugging
+1. Turn on USB debugging, accept Allow USB debugging.
 -->
