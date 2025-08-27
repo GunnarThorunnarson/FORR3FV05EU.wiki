@@ -1,4 +1,4 @@
-### Að vinna með touch 
+### Að vinna með snertingu á skjá.
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). 
 - Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni til að prófa multi-touch virkni í síma (ath. vera loggaður á símanum líka á GitHub).
 
@@ -8,7 +8,7 @@
 
 ### Greinar & tutorials
 
-1. [Pointer events](https://javascript.info/pointer-events)
+1. [Pointer events](https://javascript.info/pointer-events) 
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events)
 1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
