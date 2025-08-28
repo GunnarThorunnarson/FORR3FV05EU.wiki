@@ -29,6 +29,9 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 - [Creating Morphing Animations with CSS clip-path](https://blog.bitsrc.io/creating-morphing-animations-with-css-clip-path-3c3bf5e4335f) 
 -->
 
+### Anime.js V4
+- [Sýnidæmi á codepen](https://codepen.io/search/pens?q=anime.js++v4)
+   - [Easing visualizer](https://codepen.io/juliangarnier/pen/gbOqbVR)
 
 <!--
 <details>
