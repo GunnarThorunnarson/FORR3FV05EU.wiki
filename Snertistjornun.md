@@ -8,13 +8,13 @@
 
 ### Pointer Events
 1. [Pointer events](https://javascript.info/pointer-events) 
-   1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
+1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
 
 ### Touch Events _(ekki nota)_
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) 
-   1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
-   1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
-   1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
+1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
+1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
+1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
 
 <!--
 > [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_
