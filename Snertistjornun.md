@@ -2,7 +2,6 @@
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). 
 - Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni til að prófa multi-touch virkni í síma (ath. vera loggaður á símanum líka á GitHub).
 
-> Safari vafrinn styður ekki touch events.
 
 ---
 
@@ -66,5 +65,7 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
 1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
 
-> [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_
+> Safari vafrinn styður ekki touch events.
+
+<!-- > [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_ -->
 
