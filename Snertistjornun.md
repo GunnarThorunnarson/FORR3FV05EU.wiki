@@ -12,18 +12,6 @@
 
 ---
 
-### Touch Events _(ekki nota)_
-1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) 
-1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
-1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
-1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
-
-<!--
-> [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_
--->
-
----
-
 ### UI & UX
 - [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) 
 - [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
@@ -69,3 +57,13 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 1. Turn off USB debugging
 1. Turn on USB debugging, accept Allow USB debugging.
 -->
+
+
+### Touch Events _(ekki nota)_
+1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) 
+1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
+1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
+1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
+
+> [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_
+
