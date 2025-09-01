@@ -58,6 +58,7 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 1. Turn on USB debugging, accept Allow USB debugging.
 -->
 
+---
 
 ### Touch Events _(ekki nota)_
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) 
