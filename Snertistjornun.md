@@ -14,6 +14,7 @@
 ---
 
 ### UI & UX
+- [Swipe gestures með kóðasýnidæmi (touch events)](https://www.codeguage.com/v1/courses/js/touch-events-basics#Swipe_gestures)
 - [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) 
 - [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
 
