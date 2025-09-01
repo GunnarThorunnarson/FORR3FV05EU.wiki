@@ -6,7 +6,8 @@
 ---
 
 ### Pointer Events
-1. [Pointer events](https://javascript.info/pointer-events) 
+1. [Pointer events:MDN](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events)
+1. [Pointer events:Javascript.info](https://javascript.info/pointer-events) 
 1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
 
 ---
