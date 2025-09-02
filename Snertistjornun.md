@@ -10,7 +10,7 @@
 1. [Pointer events Javascript.info](https://javascript.info/pointer-events) 
 1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/pointer/index.html)
-
+1. [Map & Set í JS](https://javascript.info/map-set) 
 ---
 
 ### UI & UX
