@@ -15,7 +15,6 @@
 ---
 
 ### UI & UX
-- [Swipe gestures með kóðasýnidæmi (touch events)](https://www.codeguage.com/v1/courses/js/touch-events-basics#Swipe_gestures)
 - [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) 
 - [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
 
@@ -67,6 +66,7 @@ https://stackoverflow.com/questions/32574241/unable-to-inspect-android-device-vi
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) 
 1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
+1. [Swipe gestures með kóðasýnidæmi (touch events)](https://www.codeguage.com/v1/courses/js/touch-events-basics#Swipe_gestures)
 1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
 
 > Safari vafrinn styður ekki touch events.
