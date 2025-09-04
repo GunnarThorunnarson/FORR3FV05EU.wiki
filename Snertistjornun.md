@@ -8,9 +8,10 @@
 ### Pointer Events
 1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
 1. [Pointer events MDN](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Using_Pointer_Events)
-1. [Pointer events Javascript.info](https://javascript.info/pointer-events) 
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/pointer/index.html)
-1. [Map & Set í JS](https://javascript.info/map-set) 
+1. [Map í JavaScript](https://javascript.info/map-set) 
+
+> [Pointer events Javascript.info](https://javascript.info/pointer-events) 
 
 ---
 
