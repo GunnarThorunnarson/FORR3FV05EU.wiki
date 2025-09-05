@@ -5,8 +5,8 @@
 | 18.08-24.08 | SVG | SVG | CSS kvikun | Anime.js  |  
 | 25.08-31.08 | Verkefni 1 | Verkefni 1  | Verkefni 1 | Verkefni 1 |  
 | 01.09-07.09 | Single-touch | Multi-touch | Verkefni 2 | Verkefni 2  |  
-| 08.09-14.09 | Three.js | 3D skönnun  |  Verkefni 3 |  Verkefni 3 |  
-| 15.09-21.09 | AR | Verkefni 4 | Verkefni 4 | _Námsmat_ |  
+| 08.09-14.09 | Three.js | Three.js  |  Verkefni 3 |  Verkefni 3 |  
+| 15.09-21.09 | 3D skönnun | AR | Verkefni 4 | _Námsmat_ |  
 | 22.09-28.09 | Handapat | Handapat | _Tækniskóladagur_ | Verkefni 5 |  
 | 29.09-05.10 | Verkefni 6 | Verkefni 6 | Verkefni 6 | Verkefni 6 |  
 | 06.10-12.10 | Verkefni 6 | Verkefni 6 | Verkefni 6 |  Verkefni 6 |  
