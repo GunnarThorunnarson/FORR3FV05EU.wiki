@@ -46,7 +46,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 ### Að vinna með WebAR 
 1. Við þurfum síma/spjaldtölvu með ARCore stuðning, sjá [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices).
 1. Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni (ath. vera loggaður á símanum líka á GitHub).
-1. WebXT virkar ekki í Firefox eða Safari
+1. WebXR virkar ekki í Firefox eða Safari
 
 > WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
 
