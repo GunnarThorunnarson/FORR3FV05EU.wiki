@@ -10,7 +10,6 @@ When we turn to 3D graphics, we find that the most common approaches have more i
    - [Teningur: ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(youtube)_
 1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  _(grunnatriðin)_
-   - [3D Models & 3D Scan](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/3DModels)
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
    - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) _(greinar)_
    - [Three.js Journey](https://threejs-journey.com/#) _(myndbönd, sumt frítt sjá t.d. kafi 2: haunted house)_ 
