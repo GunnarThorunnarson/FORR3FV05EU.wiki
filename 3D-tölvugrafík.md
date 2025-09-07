@@ -2,7 +2,7 @@
 When we turn to 3D graphics, we find that the most common approaches have more in common with vector graphics than with raster graphics.
 -->
 
-### Threejs
+### Three.js
 
 1. Uppsetning:  
    - [Teningur: Installation & Creating a scene](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóðaskrá (CDN)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) _(tutorial af three.js)_
