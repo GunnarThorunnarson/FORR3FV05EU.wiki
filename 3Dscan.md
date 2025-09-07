@@ -1,14 +1,4 @@
-### GLB vs GLTF
-
-The GLB locates all of the elements part of a 3D scene, including materials, node hierarchy and cameras, in one single compressed file. In comparison, the GLTF file requires external processing file formats, such other formats such as textures, shaders and animation data. GLB format is a binary format of glTF. 
-
-- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js
-- [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_
-- [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (youtube)_
- 
----
-
-### 3D scan forrit
+## 3D scan forrit
 
 - [Reality caputure](https://www.capturingreality.com/)
 - [Kiri engine](https://www.kiriengine.app/)
