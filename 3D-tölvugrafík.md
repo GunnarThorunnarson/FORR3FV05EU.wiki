@@ -11,7 +11,6 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  _(grunnatriðin)_
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
-   - [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) _(greinar)_
    - [Three.js Journey](https://threejs-journey.com/#) _(myndbönd, sumt frítt sjá t.d. kafi 2: haunted house)_ 
    - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _margt gagnlegt_
 
@@ -19,6 +18,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 
 <!--
+- [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) _(greinar)_
 - [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
 - [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
 - [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
