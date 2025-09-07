@@ -56,8 +56,6 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 
 ---
 
----
-
 ### Ítarefni 
 
 <details>
