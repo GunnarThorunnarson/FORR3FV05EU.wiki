@@ -45,6 +45,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models)
 - [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_
+- [Sketchfab: Download Free 3D Models](https://sketchfab.com/features/free-3d-models)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (youtube tutorial)_
 - [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
  
