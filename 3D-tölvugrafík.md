@@ -9,7 +9,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
    - [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_
    - [Teningur: ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(youtube)_
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  _(grunnatriðin)_
-1. Ýmsor tutorials:
+1. Tutorials:
    - [Create 3D Web Experiences with JavaScript and Three.js](https://www.freecodecamp.org/news/create-3d-web-experiences-with-javascript-and-threejs/) _(5 projects)_
    - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
