@@ -4,15 +4,16 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 ### Three.js
 
-1. Uppsetning:  
+1. Uppsetning og grunnatriðin:  
    - [Teningur: Installation & Creating a scene](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóðaskrá (CDN)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) _(tutorial af three.js)_
    - [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_
    - [Teningur: ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(youtube)_
-1. Tutorials:
    - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  _(grunnatriðin)_
+1. Tutorials:
+   - [Create 3D Web Experiences with JavaScript and Three.js](https://www.freecodecamp.org/news/create-3d-web-experiences-with-javascript-and-threejs/)
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
    - [Three.js Journey](https://threejs-journey.com/#) _(myndbönd, sumt frítt sjá t.d. kafi 2: haunted house)_ 
-   - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _margt gagnlegt_
+   - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt)_
 
 > Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models og [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
