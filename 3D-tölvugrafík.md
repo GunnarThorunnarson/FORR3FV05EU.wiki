@@ -2,19 +2,25 @@
 When we turn to 3D graphics, we find that the most common approaches have more in common with vector graphics than with raster graphics.
 -->
 
-### Three.js
+### Grunnatriðin í Three.js
 
-1. Grunnatriðin:  
-   - [Teningur: Installation & Creating a scene](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóðaskrá (CDN)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) _(tutorial af three.js)_
-   - [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_
-   - [Teningur: ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(youtube)_
-   - [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  _(grunnatriðin)_
-1. Tutorials:
-   - [Create 3D Web Experiences with JavaScript and Three.js](https://www.freecodecamp.org/news/create-3d-web-experiences-with-javascript-and-threejs/) _(5 projects)_
-   - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
-   - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
-   - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt)_
-   - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd kostar en sumt er frítt)_ 
+1. [Teningur: Installation & Creating a scene](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóðaskrá (CDN)](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) _(tutorial af three.js)_
+1. [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_
+1. [Teningur: ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(youtube)_
+1. [ThreeJS fundamentals](https://threejs.org/manual/#en/fundamentals)  _(grunnatriðin)_
+
+<details>
+<summary>Tutorials:</summary>
+
+<br>
+
+- [Create 3D Web Experiences with JavaScript and Three.js](https://www.freecodecamp.org/news/create-3d-web-experiences-with-javascript-and-threejs/) _(5 projects)_
+- [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
+- [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
+- [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt)_
+- [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd kostar en sumt er frítt)_ 
+
+</details>
 
 > Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models og [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
