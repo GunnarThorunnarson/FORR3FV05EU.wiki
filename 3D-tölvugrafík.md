@@ -43,12 +43,15 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 The GLB locates all of the elements part of a 3D scene, including materials, node hierarchy and cameras, in one single compressed file. In comparison, the GLTF file requires external processing file formats, such other formats such as textures, shaders and animation data. GLB format is a binary format of glTF. 
 
-- [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models)
 - [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_
 - [Sketchfab: Download Free 3D Models](https://sketchfab.com/features/free-3d-models)
+- [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models)
+   - [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj)
+   - [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (youtube tutorial)_
-- [Animation System (glTF)](https://threejs.org/manual/#en/animation-system)
-- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
+- [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
+
+> [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
  
 ---
 
