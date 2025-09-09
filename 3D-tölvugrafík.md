@@ -26,7 +26,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 <br>
 
-> Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models. [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
+> Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models. <br> [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
 
 <!--
