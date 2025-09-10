@@ -57,8 +57,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 
 - [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
 - [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) _notar Blender_
-- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _vinnur með animation__
-
+- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _bætir animation_
 </details>
 
 ---
