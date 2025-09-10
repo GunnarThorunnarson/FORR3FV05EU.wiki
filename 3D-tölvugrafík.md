@@ -50,7 +50,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
    - [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (youtube tutorial)_
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
-   - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) 
+<!--   - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) -->
 
 > [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
  
