@@ -45,8 +45,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_
 - [Sketchfab: Download Free 3D Models](https://sketchfab.com/features/free-3d-models)
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models)
-   - [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj)
-   - [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf)
+   - _ítarefni: [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) og [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf)_
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
    - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
