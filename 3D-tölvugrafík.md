@@ -59,6 +59,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf)
 
 </details>
+
 ---
 
 ### 3D Scan forrit
