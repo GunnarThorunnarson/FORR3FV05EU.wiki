@@ -42,7 +42,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 ---
 
-### Að vinna með WebAR 
+#### Að vinna með WebAR 
 1. Við þurfum síma/spjaldtölvu með ARCore stuðning, sjá [ARCore supported devices](https://developers.google.com/ar/devices#google_play_devices).
 1. Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni (ath. vera loggaður á símanum líka á GitHub).
 1. WebXR virkar ekki í Firefox eða Safari
@@ -59,7 +59,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 ---
 
 
-### AR Nemendaverkefni (dæmi)
+#### AR Nemendaverkefni (dæmi)
 
 - [Epli (AR)](https://kristjanomar.github.io/docs/)
 - [Körfubolti (AR)](https://hroihrolfs.github.io/vidmotsforr_2024/)
