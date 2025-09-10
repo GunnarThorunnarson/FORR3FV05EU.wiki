@@ -16,11 +16,10 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 <br>
 
-- [Create 3D Web Experiences with JavaScript and Three.js](https://www.freecodecamp.org/news/create-3d-web-experiences-with-javascript-and-threejs/) _(5 projects)_
 - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
 - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
-- [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt)_
-- [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd kostar en sumt er frítt)_ 
+- [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
+- [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt að lesa til um)_
 
 </details>
 
