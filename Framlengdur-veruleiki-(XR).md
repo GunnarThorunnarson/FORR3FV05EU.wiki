@@ -58,12 +58,12 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 
 ---
 
-
+<!--
 #### AR Nemendaverkefni (dæmi)
 
 - [Epli (AR)](https://kristjanomar.github.io/docs/)
 - [Körfubolti (AR)](https://hroihrolfs.github.io/vidmotsforr_2024/)
 - [Emil bodyscan](https://github.com/GilliGalli/FORR3FV05EU-lokaverkefni?tab=readme-ov-file) 
+- [Andlit með gleraugu (app)](https://github.com/ThorgeirKa/vidmotsforritun_lokaverk)  -->
 
-<!-- - [Andlit með gleraugu (app)](https://github.com/ThorgeirKa/vidmotsforritun_lokaverk)  -->
-
+-->
