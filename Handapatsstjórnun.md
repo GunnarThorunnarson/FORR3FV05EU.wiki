@@ -17,7 +17,7 @@
 - Computer Vision with JavaScript [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). _(youtube og kóði)_ 
 
 
-#### Æfingaverkefni (Tilbúið handapat) 
+#### Æfingaverkefni (gesture recognition) 
 Notaðu eitthvað af [gesture recognition](https://developers.google.com/mediapipe/solutions/vision/gesture_recognizer) modelum; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_Down", "Thumb_Up", "Victory", "ILoveYou"_: 
 
    1. [ ] Til að snúa (e.rotate) 3D hlut sem þú scannaðir í síðasta verkefni (x, z, y ás) á skjá.
