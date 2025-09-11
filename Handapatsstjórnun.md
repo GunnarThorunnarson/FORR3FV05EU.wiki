@@ -23,8 +23,6 @@ Notaðu eitthvað af [gesture recognition](https://developers.google.com/mediapi
    1. [ ] Til að snúa (e.rotate) 3D hlut sem þú scannaðir í síðasta verkefni (x, z, y ás) á skjá.
    1. [ ] Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að sjá gestur detection á hönd (frjáls útfærsla).
    
-Sjá nánar [kóðadæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html).
-
 
 ---
 
