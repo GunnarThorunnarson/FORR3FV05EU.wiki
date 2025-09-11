@@ -16,6 +16,16 @@
 - [Tutorial: Creating a 3D Hand Controller Using a Webcam with MediaPipe and Three.js](https://tympanus.net/codrops/2024/10/24/creating-a-3d-hand-controller-using-a-webcam-with-mediapipe-and-three-js/)
 - Computer Vision with JavaScript [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). _(youtube og kóði)_ 
 
+
+#### Æfingaverkefni (Tilbúið handapat) 
+Notaðu eitthvað af [gesture recognition](https://developers.google.com/mediapipe/solutions/vision/gesture_recognizer) modelum; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_Down", "Thumb_Up", "Victory", "ILoveYou"_: 
+
+   1. [ ] Til að snúa* (e.rotate) 3D hlut sem þú scannaðir í síðasta verkefni (x, z, y ás) á skjá.
+   1. [ ] Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að sjá gestur detection á hönd (frjáls útfærsla).
+   
+Sjá nánar [myndband](https://www.youtube.com/watch?v=cJgDuywJv8Y) og [kóðadæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html).
+
+
 ---
 
 #### Að vinna með Mediapipe
