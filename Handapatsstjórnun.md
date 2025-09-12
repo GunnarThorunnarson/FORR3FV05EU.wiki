@@ -1,6 +1,5 @@
 Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum notast við [MediaPipe](https://developers.google.com/mediapipe) frá Google. MediaPipe leyfir þér að bæta við vélanámi (e. Machine Learning), sjá nánar t.d. [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/).
 
->  [Nemalausnir](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/nemalausnir.md) 
 
 #### Gesture Recognition:
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
@@ -14,8 +13,9 @@
 - [kóðadæmi (rotate)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) og annað á [codepen](https://codepen.io/mediapipe-preview/pen/gOKBGPN) 
 
 #### Tutorials
-- Computer Vision [part 1 _canvas_](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2 _three.js_](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). 
+- Computer Vision [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). 
 - [Creating a 3D Hand Controller Using a Webcam with MediaPipe and Three.js](https://tympanus.net/codrops/2024/10/24/creating-a-3d-hand-controller-using-a-webcam-with-mediapipe-and-three-js/)
+- [Nemalausnir](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/nemalausnir.md) 
 
 
 #### Æfingaverkefni (gesture recognition) 
