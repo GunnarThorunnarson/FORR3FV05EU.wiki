@@ -48,8 +48,7 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 1. Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni (ath. vera loggaður á símanum líka á GitHub).
 1. WebXR virkar ekki í Firefox eða Safari
 1. [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
-
-> WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
+1. WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
 
 <!--  
 - Hætt: [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/). 
