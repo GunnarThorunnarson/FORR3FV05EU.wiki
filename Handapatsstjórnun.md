@@ -28,7 +28,7 @@ Notaðu eitthvað af [gesture recognition](https://developers.google.com/mediapi
 ---
 
 #### Að vinna með Mediapipe
-- Notaðu [Local port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding).
+- Nota þarf liveserver og [Local port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding) ef þú notar símann.
 - Að kanna vinnsluhraða (GPU/CPU): Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](https://help.glorify.com/en/articles/3730301-turn-hardware-acceleration-on-in-google-chrome). Þú getur prófað síðu sem keyrir á GPU t.d. youtube eða webgl, enable þá. Notaðu `delegate GPU` í kóðanum (`delegate CPU` til vara ekki eins hraðvirkt, fer eftir tölvum hvort hentar betur).
 
 <!-- Það er líka hægt að [Enabling HTTPS for Live Server (VS Code extension)](https://graceydev.hashnode.dev/enabling-https-for-live-server-visual-studio-code-extension) (meira vesen) -->
