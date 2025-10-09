@@ -7,6 +7,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 1. [Installation & Creating a scene](https://threejs.org/docs/index.html#manual/en/introduction/Installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) 
 1. [Project Setup; ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(**youtube**)_
 1. [Fundamentals](https://threejs.org/manual/#en/fundamentals) 
+1. [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
 
 <!--  - [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_  -->
 
