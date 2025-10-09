@@ -65,9 +65,10 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 
 ### 3D Scan forrit
 
-- [Reality caputure](https://www.capturingreality.com/)
 - [Kiri engine](https://www.kiriengine.app/)
+- [Reality caputure](https://www.capturingreality.com/)
 
+<!--
 <details>
 <summary>Önnur 3D scan forrit</summary>
 
@@ -79,6 +80,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [MetaHuman Creator](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-creator-overview) _MetaHuman assets must be rendered with Unreal Engine._
 
 </details>
+-->
 
 ---
 
@@ -90,6 +92,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
 - [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (áfangi, myndbönd)
 - [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgreinar)
+
 <!--
 - [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
 -->
@@ -112,9 +115,3 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 
 </details>
-
-<!--
-### 3D Models (ítarefni)
-- [Blender](https://www.blender.org/)
-- [Meshroom](https://alicevision.org/#meshroom)
--->
