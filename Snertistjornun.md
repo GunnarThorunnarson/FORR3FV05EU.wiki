@@ -2,17 +2,17 @@
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). 
 - Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni til að prófa multi-touch virkni í síma (ath. vera loggaður á símanum líka á GitHub, notaðu live server og port 5500).
 
-
 ---
 
 ### Pointer Events
 1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
 1. [Pointer events MDN](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Using_Pointer_Events)
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/pointer/index.html)
-1. [Map í JavaScript](https://javascript.info/map-set) 
+1. [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/pointer)
 
 > [Pointer events Javascript.info](https://javascript.info/pointer-events) 
 
+<!-- 1. [Map í JavaScript](https://javascript.info/map-set) -->
 ---
 
 ### UI & UX
