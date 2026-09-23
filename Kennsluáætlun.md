@@ -10,4 +10,4 @@
 | 23.09-29.11 | Handapat | Handapat |  Verkefni 4 | Verkefni 4 |  
 | 30.11-06.12 | Verkefni 5 | Verkefni 5 | Verkefni 5 | Verkefni 5 |  
 | 07.12-13.12 | Verkefni 5 | Verkefni 5 | Verkefni 5 | Verkefni 5 |  
-| 14.12-19.10 | _Upptöku- / sjúkrapróf_ |  |  |  |  
+| 14.12-19.10 | _Upptökupróf <br> sjúkrapróf_ |  |  |  |  
