@@ -3,11 +3,11 @@
 | Vika ............. | Mánudagur| Miðvikudagur | Fimmtudagur | Föstudagur |
 | --- | --- | --- | --- | --- |
 | 19.10-25.10 | SVG | SVG | SVG | SVG |  
-| 26.10-01.11 | CSS kvikun | Anime.js  | Verkefni 1 | Verkefni 1 |  
-| 02.11-08.11 | Single-touch | Multi-touch | Verkefni 2 | Verkefni 2  |  
+| 26.10-01.11 | CSS kvikun | Anime.js | Single-touch | Multi-touch |  
+| 02.11-08.11 | Vinnutími | Vinnutími | Vinnutími | Vinnutími   |  
 | 09.11-15.11 | Three.js | Three.js |  3D skönnun |  AR |  
-| 16.11-22.11 | Verkefni 3 | Verkefni 3 | Verkefni 3  | Verkefni 3 |  
-| 23.09-29.11 | Handapat | Handapat |  Verkefni 4 | Verkefni 4 |  
-| 30.11-06.12 | Verkefni 5 | Verkefni 5 | Verkefni 5 | Verkefni 5 |  
-| 07.12-13.12 | Verkefni 5 | Verkefni 5 | Verkefni 5 | Verkefni 5 |  
+| 16.11-22.11 | Handapat | Handapat | Vinnutími   | Vinnutími  |  
+| 23.09-29.11 | Vinnutími  | Vinnutími  |  Vinnutími  | Vinnutími  |  
+| 30.11-06.12 | Lokaverkefni | Lokaverkefni | Lokaverkefni | Lokaverkefni |  
+| 07.12-13.12 | Lokaverkefni | Lokaverkefni | Lokaverkefni | Lokaverkefni |  
 | 14.12-19.10 | _Upptökupróf <br> sjúkrapróf_ |  |  |  |  
