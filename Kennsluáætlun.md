@@ -10,4 +10,4 @@
 | 23.09-29.11 | Vinnutími | Vinnutími | Lokaverkefni | Lokaverkefni | V3 | 
 | 30.11-06.12 | Lokaverkefni | Lokaverkefni | Lokaverkefni | Lokaverkefni | V4 | 
 | 07.12-13.12 | Lokaverkefni | Lokaverkefni | Lokaverkefni | Kynnning (V5) | V4 | 
-| 14.12-19.10 | _Upptökupróf <br> sjúkrapróf_ |  |  |  |  | 
+| 14.12-19.10 | _Upptökupróf <br> sjúkrapróf_ |  |  |  | x | 
