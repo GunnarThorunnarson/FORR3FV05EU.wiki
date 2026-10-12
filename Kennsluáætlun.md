@@ -10,5 +10,5 @@
 | 23.09-29.11 | AR | Handapat | Vinnutími | Vinnutími | V4 | 
 | 30.11-06.12 | Lokaverkefni | Lokaverkefni | Lokaverkefni | Lokaverkefni |  | 
 | 07.12-13.12 | Lokaverkefni | Lokaverkefni | Lokaverkefni | Kynnning  | V5 | 
-| 14.12-19.10 | _Upptökupróf <br> sjúkrapróf_ |  |  |  |  | 
+| 14.12-19.10 | _Upptökupróf <br> sjúkrapróf_ |  | Birting <br> lokaeinkunna |  |  | 
 
