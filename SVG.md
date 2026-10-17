@@ -23,7 +23,7 @@ Dæmi um SVG:
  ```
 
 
-### SVG Tutorials
+### Tutorials
 
 - [Pocket Guide to Writing SVG](https://svgpocketguide.com/)
 - [MDN: SVG Tutorial: Introducing SVG from Scratch](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)
