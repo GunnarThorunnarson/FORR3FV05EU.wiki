@@ -31,6 +31,7 @@ Dæmi um SVG:
 - Path
    - [Bezier curve](https://javascript.info/bezier-curve)  
    - [SVG Path Visualizer](https://svg-path-visualizer.netlify.app/) 
+   - [Path commands (d)](https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/d#path_commands)
    - [Inkscape](https://github.com/GunnarThorunnarson/FORR3FV05EU/wiki/Inkscape#paths) _teikna paths_
 - [svgomg](https://jakearchibald.github.io/svgomg/) 
    - Tól til að hreinsa SVG teikningu (fækka path punktum og óþarfa kóða) úr Inkscape. 
