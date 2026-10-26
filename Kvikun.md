@@ -41,9 +41,11 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ### Anime.js 
 - [anime.js](https://animejs.com/)
-- [Kóðasýnidæmi á codepen](https://codepen.io/search/pens?q=anime.js++v4)
-- [Fleiri sýnidæmi](https://freefrontend.com/anime-js-examples/)
 - [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/kvikun/readme.md)
+
+<!-- 
+- [Sýnidæmi](https://freefrontend.com/anime-js-examples/)
+ -->
 
 <!--
 <details>
