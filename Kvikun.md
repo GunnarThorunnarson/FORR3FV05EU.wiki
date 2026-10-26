@@ -2,7 +2,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 - [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er **ekki notað** í dag. 
 - [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er **frekar takmarkað** og býður ekki uppá mikla gagnvirkni eða tímastjórnun. 
-- [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) (WAAPI) notar CSS og JavaScript og er innbyggt í vafra. Það býður uppá meiri stjórn og flóknari effecta.   
+- [Web Animations API](https://drafts.csswg.org/web-animations-1/) (WAAPI) notar CSS og JavaScript og er innbyggt í vafra. Það býður uppá meiri stjórn og flóknari effecta.   
 - [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88) bjóða upp á **mestu möguleikana** í kvikun í dag. 
 
 ---
