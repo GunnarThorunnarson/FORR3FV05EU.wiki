@@ -2,8 +2,8 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 - [SVG Animation (SMIL)](https://medium.com/prod-io/an-intro-to-svg-animations-smil-6476c03a397c) var vinsælt áður fyrr og er innbyggt en er **ekki notað** í dag. 
 - [CSS animation](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations) er sniðugt í litlum UI tengdum hreyfimyndum og táknum en er **frekar takmarkað** og býður ekki uppá mikla gagnvirkni eða tímastjórnun. 
-- [Web Animations API](https://drafts.csswg.org/web-animations-1/) (WAAPI) notar CSS og JavaScript og er innbyggt í vafra. Það býður uppá meiri stjórn.   
-- [JavaScript söfn](https://medium.com/@ghostsmaw/10-best-javascript-animation-libraries-to-use-in-2023-c1adec47da88) bjóða upp á **mestu möguleikana** í kvikun í dag. 
+- Web Animations API (WAAPI) notar CSS og JavaScript og er innbyggt í vafra. Það býður uppá meiri stjórn.   
+- JavaScript söfn bjóða upp á **mestu möguleikana** í kvikun í dag. 
 
 ---
 
@@ -33,7 +33,9 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 ### Web Animations API (WAAPI)
 - [An intro to animating with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
 - [Using the WAAPI (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API)
+- [WAAPI tutorial (Dan Wilson)](https://danielcwilson.com/blog/2015/07/animations-intro/)
 - [20+ Web Animations API Snippets](https://freefrontend.com/web-animations-api/)
+- [Web Animations Module Level 1 (W3C)](https://drafts.csswg.org/web-animations-1/)
 
 ---
 
