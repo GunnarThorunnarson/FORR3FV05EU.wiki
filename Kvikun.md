@@ -30,6 +30,13 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ---
 
+### Web Animations API (WAAPI)
+- [An intro to animating with the Web Animations API](https://mainmatter.com/blog/2021/01/29/web-animations-intro/)
+- [Using the WAAPI (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API)
+- [20+ Web Animations API Snippets](https://freefrontend.com/web-animations-api/)
+
+---
+
 ### Anime.js (v4.5.0)
 - [anime.js](https://animejs.com/)
 - [Kóðasýnidæmi á codepen](https://codepen.io/search/pens?q=anime.js++v4)
