@@ -39,32 +39,21 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ---
 
-### Anime.js 
+### Anime.js v4.5
 - [anime.js](https://animejs.com/)
 - [Anime.js v4 AI Guidelines](https://github.com/Makio64/animejs-v4-ai-guidelines)
 - [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/kvikun/readme.md)
-- Anime.js (v3) [Part 1: Basics, Keyframes, Staggering, Timeline](https://www.youtube.com/watch?v=uRDLFXxihgc&t=0s) _youtube_
-- Anime.js (v3) [Part 2: SVG Path, Morphing, Line Drawing](https://www.youtube.com/watch?v=mAKYW_1f-dw) _youtube_
+- Anime.js (v3) _eldra_
+   - [Part 1: Basics, Keyframes, Staggering, Timeline](https://www.youtube.com/watch?v=uRDLFXxihgc&t=0s) _youtube_
+   - [Part 2: SVG Path, Morphing, Line Drawing](https://www.youtube.com/watch?v=mAKYW_1f-dw) _youtube_
+   - [Part 1: Basic Animations](https://dev.to/mohsenkamrani/become-an-animation-master-with-animejs-part-1-setting-up-the-environment-and-basic-animations-1pad) _vefgrein_
+   - [Part 2: Timing, Easing, and Keyframes](https://dev.to/mohsenkamrani/animation-techniques-with-animejs-timing-easing-and-keyframes-4986) _vefgrein_
+   - [SVG (morphing, line Drawing)](https://www.educative.io/answers/how-to-animate-svg-using-animejs) _vefgrein_
 
 <!-- 
 - [Sýnidæmi](https://freefrontend.com/anime-js-examples/)
  -->
 
-<!--
-<details>
-<summary>AnimeJS (JavaScript)</summary>
-
-<br>
-
-
-- [Part 1: Basic Animations](https://dev.to/mohsenkamrani/become-an-animation-master-with-animejs-part-1-setting-up-the-environment-and-basic-animations-1pad) _vefgrein_
-- [Part 2: Timing, Easing, and Keyframes](https://dev.to/mohsenkamrani/animation-techniques-with-animejs-timing-easing-and-keyframes-4986) _vefgrein_
-- [SVG (morphing, line Drawing)](https://www.educative.io/answers/how-to-animate-svg-using-animejs) _vefgrein_
-- [How to Use Anime.js for Complex Web Animations](https://blog.pixelfreestudio.com/how-to-use-anime-js-for-complex-web-animations/)
-
-</details>
-
--->
 
 <!--
 <details>
