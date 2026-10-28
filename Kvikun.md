@@ -39,7 +39,7 @@ Kvikun (e. animation) er þegar við látum eitthvað hreyfast eftir ákveðnum 
 
 ---
 
-### Anime.js v4.5
+### Anime.js 
 - [anime.js](https://animejs.com/)
 - [Anime.js v4 AI Guidelines](https://github.com/Makio64/animejs-v4-ai-guidelines)
 - [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/kvikun/readme.md)
