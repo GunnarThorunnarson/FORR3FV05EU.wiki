@@ -35,14 +35,17 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
 
 ### Touch Events _(ekki nota)_
 1. [Touch Events API](https://developer.mozilla.org/en-US/docs/Web/API/Touch_events) 
-1. [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/touch/index.html)
-1. [Swipe gestures með kóðasýnidæmi (touch events)](https://www.codeguage.com/v1/courses/js/touch-events-basics#Swipe_gestures)
 1. [Touch events and mobile-specific considerations](https://borstch.com/blog/javascript-touch-events-and-mobile-specific-considerations) _Time-Based Touch Interactions_
 
 > Safari vafrinn styður ekki touch events.
 
-<!-- > [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_ -->
+<!-- 
+- [Touch Events Tutorial & kóðasýnidæmi](https://www.codeguage.com/courses/js/touch-events-introduction)
+- [Swipe gestures með kóðasýnidæmi (touch events)](https://www.codeguage.com/v1/courses/js/touch-events-basics#Swipe_gestures)
+- [Tutorial: Build a Touch Slider](https://www.youtube.com/watch?v=5bxFSOA5JYo) _(youtube)_ 
+
+-->
 
 
 <!-- 
