@@ -4,15 +4,18 @@
 
 ---
 
-### Pointer Events
-1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac)
-1. [Pointer events MDN](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Using_Pointer_Events)
+### Pointer Events (mús, touch og stylus á skjá)
+
+Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni til að prófa touch virkni í síma (ath. vera loggaður á símanum líka á GitHub, notaðu live server og port 5500).
+ 
+1. [Why you should be using Pointer events](https://medium.com/@_ric/why-you-should-be-using-pointer-events-5b1e68171bac) 
+1. [Pointer events: MDN](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events/Using_Pointer_Events)
+1. [Pointer events: Javascript.info](https://javascript.info/pointer-events) 
 1. [Kóðasýnidæmi](https://gunnarthorunnarson.github.io/FORR3FV05EU/pointer/index.html)
 1. [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/pointer/readme.md)
 
-> [Pointer events Javascript.info](https://javascript.info/pointer-events) 
+> [Map í JavaScript](https://javascript.info/map-set) 
 
-<!-- 1. [Map í JavaScript](https://javascript.info/map-set) -->
 ---
 
 ### UI & UX
@@ -24,10 +27,18 @@
 ![Gestures](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/touch-chart-large-opt.jpg)
 
 
-<!--
-#### Aðrir UI events
-- [Drag and drop](https://www.codeguage.com/courses/js/drag-and-drop-basics)
--->
+### Hnitin (x og y)
+[clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
+
+![Mynd](https://github.com/GunnarThorunnarson/FORR3JS05DU/blob/master/Myndir/pageY_clientY_screenY.png)
+- The screenY Property	The Screen area
+- The clientY Property	The Window area
+- The pageY Property	The Page (Document)
+- The offsetY Property	The target Element (parent element), pointer’s position relative to the element that triggered the event.
+
+---
+
+
 
 <!-- 
 Útbúa leiðbeiningar:
