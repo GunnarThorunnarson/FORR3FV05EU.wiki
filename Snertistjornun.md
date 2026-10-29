@@ -2,8 +2,6 @@
 - Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). 
 - Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni til að prófa multi-touch virkni í síma (ath. vera loggaður á símanum líka á GitHub, notaðu live server og port 5500).
 
----
-
 ### Pointer Events (mús, touch og stylus á skjá)
 
 Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/device-mode/#type) í vafra til að prófa touch virkni með einum fingri t.d. swipe (multitouch virkar ekki). Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni til að prófa touch virkni í síma (ath. vera loggaður á símanum líka á GitHub, notaðu live server og port 5500).
