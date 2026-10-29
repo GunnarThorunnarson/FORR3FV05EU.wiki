@@ -16,7 +16,7 @@
 ---
 
 ### UI & UX
-- [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) _Material Design_
+- [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) _(Material Design)_
 - [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
 
 <br>
