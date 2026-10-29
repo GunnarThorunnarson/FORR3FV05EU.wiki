@@ -12,15 +12,6 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
 
 ---
 
-### UI & UX
-- [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) _(Material Design)_
-- [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
-
-<br>
-
-![Gestures](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/touch-chart-large-opt.jpg)
-
-
 ### Hnitin (x og y)
 [clientX vs pageX vs offsetX](https://medium.com/@greenduckstudiogames/the-javascript-mouse-event-mystery-clientx-pagex-offsetx-explained-eccd8231fc81)
 
@@ -31,6 +22,16 @@ Hægt er að nota [Developer tól](https://developer.chrome.com/docs/devtools/de
 - The offsetY Property	The target Element (parent element), pointer’s position relative to the element that triggered the event.
 
 ---
+
+---
+
+### UI & UX
+- [UI: Gestures](https://m2.material.io/design/interaction/gestures.html#principles) _(Material Design)_
+- [UX: Fitts's Law](https://lawsofux.com/fittss-law/)
+
+<br>
+
+![Gestures](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/Myndir/touch-chart-large-opt.jpg)
 
 
 <!-- 
