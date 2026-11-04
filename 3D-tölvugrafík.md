@@ -22,7 +22,8 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
 - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
 - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
-- [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt að lesa um)_
+
+<!-- - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt að lesa um)_ -->
 
 </details>
 
@@ -49,9 +50,12 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/3d/3dmodel)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
 - Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models) og [Mixamo](https://www.mixamo.com/#/).
+
+<!--
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
    - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
-<!--  - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) _(vefgrein)_ -->
+  - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) _(vefgrein)_ 
+-->
 
 <details>
 <summary>Ítarefni:</summary>
