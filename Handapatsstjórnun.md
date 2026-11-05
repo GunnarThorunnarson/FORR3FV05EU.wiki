@@ -1,5 +1,4 @@
-Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum notast við [MediaPipe](https://developers.google.com/mediapipe) frá Google. MediaPipe leyfir þér að bæta við vélanámi (e. Machine Learning), sjá nánar t.d. [MediaPipe for Dummies](https://www.assemblyai.com/blog/mediapipe-for-dummies/).
-
+Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum notast við [MediaPipe](https://developers.google.com/mediapipe) frá Google. MediaPipe leyfir þér að bæta við vélanámi (e. Machine Learning).
 
 #### Gesture Recognition:
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
