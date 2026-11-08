@@ -22,6 +22,7 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
 - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
 - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
+- [Codeur de Nuit](https://www.youtube.com/watch?v=vhK6o26OV4Q) 
 
 <!-- - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt að lesa um)_ -->
 
