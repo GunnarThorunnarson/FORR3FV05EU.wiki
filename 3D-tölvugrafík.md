@@ -47,7 +47,6 @@ When we turn to 3D graphics, we find that the most common approaches have more i
 
 The GLB locates all of the elements part of a 3D scene, including materials, node hierarchy and cameras, in one single compressed file. In comparison, the GLTF file requires external processing file formats, such other formats such as textures, shaders and animation data. GLB format is a binary format of glTF. 
 
-- [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_ 
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/3d/3dmodel)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
 - Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models) og [Mixamo](https://www.mixamo.com/#/).
@@ -55,7 +54,9 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 <!--
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
    - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
-  - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) _(vefgrein)_ 
+   - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) _(vefgrein)_ 
+- [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_ 
+
 -->
 
 <details>
