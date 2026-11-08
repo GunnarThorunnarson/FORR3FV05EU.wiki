@@ -50,7 +50,12 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/3d/3dmodel)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
 - Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models) og [Mixamo](https://www.mixamo.com/#/).
+- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
+- [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) _notar Blender_
+- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _bætir animation_
 - 3D Scan forrit td. [Kiri engine](https://www.kiriengine.app/)
+
+
 <!--
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
    - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
@@ -59,15 +64,7 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 
 -->
 
-<details>
-<summary>Ítarefni:</summary>
 
-<br>
-
-- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
-- [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) _notar Blender_
-- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _bætir animation_
-</details>
 
 <!--
 
