@@ -1,7 +1,7 @@
 ### 3D tölvugrafík
 
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
-- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgrein)
+- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (ítarefni)
 - [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (ítarefni)
 
 <!--
