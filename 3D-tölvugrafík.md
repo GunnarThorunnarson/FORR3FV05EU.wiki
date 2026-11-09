@@ -34,24 +34,9 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 - Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models), [Mixamo](https://www.mixamo.com/#/).
 - 3D scan forrit td. [Kiri engine](https://www.kiriengine.app/), [Meshy](https://www.meshy.ai/).
 
+<br>
+
 > [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
-
-<!--
-- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
-- [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) _notar Blender_
-- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _bætir animation_
-- [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
-   - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
--->
-
-
-<!--
-3D scan forrit
-- [Polycam](https://poly.cam/)  _kostar_
-- [metashape](https://www.agisoft.com/) _depth map, kostar_
-- [meshroom](https://alicevision.org/)  _ekki gott fyrir andlit, erfitt að vinna með_
-- [MetaHuman Creator](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-creator-overview) _MetaHuman assets must be rendered with Unreal Engine._
--->
 
 ---
 
@@ -63,7 +48,6 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 - [WebGL vs WebGPU](https://www.cadpeople.com/cases/the-future-of-web-graphics/) og [myndband](https://www.youtube.com/watch?v=K2JzIUIHIhc)
 - [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
 - [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
-<!-- - [WebGL Experiments](https://experiments.withgoogle.com/search?q=WebGL) -->
 </details>
 
 <details>
