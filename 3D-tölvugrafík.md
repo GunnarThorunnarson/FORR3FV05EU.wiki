@@ -11,27 +11,18 @@
 
 ### Three.js
 
-1. [Installation & Creating a scene (ferningur)](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) 
+1. [Installation & Creating a scene (ferningur)](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html)
 1. [Fundamentals](https://threejs.org/manual/#en/fundamentals) 
-
-<!-- [Ferningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_  -->
-
-
-<details>
-<summary>Tutorials:</summary>
-
-<br>
-
-- [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
-- [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
-- [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
-- [Codeur de Nuit](https://www.youtube.com/watch?v=vhK6o26OV4Q) 
-
-</details>
+1. Tutorials
+   - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
+   - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
+   - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
 
 <br>
 
 > Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models. <br> [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
+
+<!-- [ferningur: youtube](https://www.youtube.com/watch?v=RM76Oe36T9g) -->
 
 ---
 
