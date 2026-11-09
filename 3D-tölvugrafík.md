@@ -1,6 +1,11 @@
-<!-- intro 3D computer graphics
-When we turn to 3D graphics, we find that the most common approaches have more in common with vector graphics than with raster graphics.
--->
+### 3D tölvugrafík
+
+1. [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (stutt samantekt, vefgrein)
+1. [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgreinar)
+1. [Interactive 3D Graphics (ítarefni)](https://www.udacity.com/course/interactive-3d-graphics--cs291) (frítt námskeið, myndbönd)
+
+
+> [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
 
 ### Three.js
 
@@ -90,19 +95,6 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 ---
 
 ### Ítarefni 
-
-<details>
-<summary>3D tölvugrafík</summary>
-
-- [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
-- [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgreinar)
-- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (frítt námskeið, myndbönd)
-
-<!--
-- [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
--->
-
-</details>
 
 <details>
 <summary>WebGL & WebGPU</summary>
