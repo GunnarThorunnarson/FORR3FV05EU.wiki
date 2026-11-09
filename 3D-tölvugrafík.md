@@ -5,10 +5,6 @@
 
 > [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (ítarefni)
 
-<!--
-> [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
--->
-
 ---
 
 ### Three.js
@@ -29,66 +25,39 @@
 - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
 - [Codeur de Nuit](https://www.youtube.com/watch?v=vhK6o26OV4Q) 
 
-<!-- - [Three.js (and TypeScript) Tutorials](https://sbcode.net/threejs/) _(margt gagnlegt að lesa um)_ -->
-
 </details>
 
 <br>
 
 > Notaðu Live Server, þurfum það til að sækja (load) textures eða tilbúin 3D models. <br> [3D Viewer](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer&ssr=false#overview) extension til að sjá 3D grafík í VSCode editor.
 
-
-<!--
-- [SHABB ThreeJS Blog](https://medium.com/@ashabb/list/ashabb-threejs-blog-b7724051a744) _(greinar)_
-- [Discover ThreeJS](https://discoverthreejs.com/book/) (ítarlegur tutorial)
-- [8 Best Three.js Courses to Take in 2023](https://www.classcentral.com/report/best-three-js-courses/#:~:text=For%20creating%20simple%20animations%2C%20CSS,js.)
-- [NodeJS - Setup a Simple HTTP Server / Local Web Server](https://jasonwatmore.com/post/2016/06/22/nodejs-setup-simple-http-server-local-web-server)
-- [React Three Fiber](https://threejs-journey.com/lessons/what-are-react-and-react-three-fiber) intro
--->
-
 ---
 
 ### 3D Models 
-
-The GLB locates all of the elements part of a 3D scene, including materials, node hierarchy and cameras, in one single compressed file. In comparison, the GLTF file requires external processing file formats, such other formats such as textures, shaders and animation data. GLB format is a binary format of glTF. 
+glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðskildar skrár (.gltf, .bin og myndir) og hentar vel við forritun. GLB-sniðið er tvíundarsnið (binary) af glTF.
 
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/3d/3dmodel)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
-- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
-- [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) _notar Blender_
-- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _bætir animation_
-- Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models) og [Mixamo](https://www.mixamo.com/#/).
-- 3D Scan forrit td. [Kiri engine](https://www.kiriengine.app/)
+- Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models), [Mixamo](https://www.mixamo.com/#/).
+- 3D scan forrit td. [Kiri engine](https://www.kiriengine.app/), [Meshy](https://www.meshy.ai/).
 
 > [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
 
 <!--
+- [GLTFExporter](https://threejs.org/docs/#examples/en/exporters/GLTFExporter) addon í Three.js to export your 3D scene, meshes, or objects into the glTF format.
+- [Solutions: Loading a .OBJ file](https://threejs.org/manual/#en/load-obj) _notar Blender_
+- [Solutions: Loading a .glTF file](https://threejs.org/manual/#en/load-gltf) _bætir animation_
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
    - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
-   - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) _(vefgrein)_ 
 -->
 
 
-
 <!--
-
-### 3D Scan forrit
-
-- [Kiri engine](https://www.kiriengine.app/)
-- [Reality caputure](https://www.capturingreality.com/)
-
-
-<details>
-<summary>Önnur 3D scan forrit</summary>
-
-<br>
-
+3D scan forrit
 - [Polycam](https://poly.cam/)  _kostar_
 - [metashape](https://www.agisoft.com/) _depth map, kostar_
 - [meshroom](https://alicevision.org/)  _ekki gott fyrir andlit, erfitt að vinna með_
 - [MetaHuman Creator](https://dev.epicgames.com/documentation/en-us/metahuman/metahuman-creator-overview) _MetaHuman assets must be rendered with Unreal Engine._
-
-</details>
 -->
 
 ---
