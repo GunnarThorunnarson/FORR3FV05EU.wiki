@@ -13,13 +13,10 @@
 
 ### Three.js
 
-1. [Installation & Creating a scene](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) 
+1. [Installation & Creating a scene (ferningur)](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) 
 1. [Fundamentals](https://threejs.org/manual/#en/fundamentals) 
 
-<!--  
-- [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_  
-1. [Project Setup; ljós, orbit camera control, resize, stats.js, lil-gui](https://www.youtube.com/watch?v=DIdHr_ZPeT8) _(**youtube**)_
--->
+<!-- [Ferningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_  -->
 
 
 <details>
