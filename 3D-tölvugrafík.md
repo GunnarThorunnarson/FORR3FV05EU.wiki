@@ -17,17 +17,17 @@
 <!-- [Ferningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_  -->
 
 
-    <details>
-    <summary>Tutorials:</summary>
+<details>
+<summary>Tutorials:</summary>
 
-    <br>
+<br>
 
-    - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
-    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
-    - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
-    - [Codeur de Nuit](https://www.youtube.com/watch?v=vhK6o26OV4Q) 
+- [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
+- [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
+- [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
+- [Codeur de Nuit](https://www.youtube.com/watch?v=vhK6o26OV4Q) 
 
-    </details>
+</details>
 
 <br>
 
