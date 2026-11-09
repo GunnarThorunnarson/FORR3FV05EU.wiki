@@ -7,6 +7,8 @@
 
 > [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
 
+---
+
 ### Three.js
 
 1. [Installation & Creating a scene](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) 
