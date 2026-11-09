@@ -4,8 +4,9 @@
 1. [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgrein)
 1. [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (ítarefni)
 
-
+<!--
 > [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
+-->
 
 ---
 
