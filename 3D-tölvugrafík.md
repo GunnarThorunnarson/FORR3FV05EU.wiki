@@ -95,8 +95,8 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 <summary>3D tölvugrafík</summary>
 
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
-- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (áfangi, myndbönd)
 - [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgreinar)
+- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (frítt námskeið, myndbönd)
 
 <!--
 - [Ray Tracing vs Rasterization](https://www.youtube.com/watch?v=ynCxnR1i0QY&t=310s) (youtube)
