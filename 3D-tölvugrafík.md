@@ -15,7 +15,6 @@
 
 1. [Installation & Creating a scene](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html) 
 1. [Fundamentals](https://threejs.org/manual/#en/fundamentals) 
-1. [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
 
 <!--  
 - [Teningur: ljós og animation](https://www.youtube.com/watch?v=RM76Oe36T9g) _(youtube)_  
@@ -64,13 +63,12 @@ The GLB locates all of the elements part of a 3D scene, including materials, nod
 - Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models) og [Mixamo](https://www.mixamo.com/#/).
 - 3D Scan forrit td. [Kiri engine](https://www.kiriengine.app/)
 
+> [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
 
 <!--
 - [Animation System (glTF)](https://threejs.org/manual/#en/animation-system) 
    - [Animation System & Fireflies Effect](https://www.youtube.com/watch?v=1sXqcs7F7g0) _(**youtube**)_
    - [GLTF Animations](https://sbcode.net/threejs/gltf-animations/) _(vefgrein)_ 
-- [3D tilbúin models: glTF og GLB](https://www.youtube.com/watch?v=WBe3xrV4CPM) _(youtube)_ 
-
 -->
 
 
