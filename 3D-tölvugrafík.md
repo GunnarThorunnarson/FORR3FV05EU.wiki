@@ -43,8 +43,7 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 <summary>Tölvugrafík</summary>
 
 - [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291)
-- [WebGL vs WebGPU](https://www.cadpeople.com/cases/the-future-of-web-graphics/) og [myndband](https://www.youtube.com/watch?v=K2JzIUIHIhc)
-- [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+- [WebGL vs WebGPU](https://www.cadpeople.com/cases/the-future-of-web-graphics/) 
 - [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
 </details>
 
@@ -56,4 +55,5 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 - [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 </details>
 
-
+<!-- - [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+-->
