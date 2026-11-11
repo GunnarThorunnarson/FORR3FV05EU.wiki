@@ -2,10 +2,25 @@
 
 - [Basic 3D Theory](https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Basic_theory) (vefgrein)
 - [3D Game Rendering 101](https://www.techspot.com/article/1851-3d-game-rendering-explained/) (vefgrein)
+- [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291)
+- Ítarefni 
 
-<br>
+<details>
+<summary>WebGL & WebGPU</summary>
 
-> [Interactive 3D Graphics](https://www.udacity.com/course/interactive-3d-graphics--cs291) (ítarefni)
+- [WebGL vs WebGPU](https://www.cadpeople.com/cases/the-future-of-web-graphics/) og [myndband](https://www.youtube.com/watch?v=K2JzIUIHIhc)
+- [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+- [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
+</details>
+
+<details>
+<summary>Stærðfræði: Línuleg algebra</summary>
+
+- [Matrix math for the web](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web)
+- [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+
+</details>
+
 
 ---
 
@@ -40,20 +55,3 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 
 ---
 
-### Ítarefni 
-
-<details>
-<summary>WebGL & WebGPU</summary>
-
-- [WebGL vs WebGPU](https://www.cadpeople.com/cases/the-future-of-web-graphics/) og [myndband](https://www.youtube.com/watch?v=K2JzIUIHIhc)
-- [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
-- [WebGPU ](https://webgpufundamentals.org/webgpu/lessons/webgpu-from-webgl.html) _(successor of WebGL)_
-</details>
-
-<details>
-<summary>Stærðfræði: Línuleg algebra</summary>
-
-- [Matrix math for the web](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Matrix_math_for_the_web)
-- [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
-
-</details>
