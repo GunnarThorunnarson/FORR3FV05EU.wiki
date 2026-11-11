@@ -10,7 +10,7 @@
 1. [Installation & Creating a scene (ferningur)](https://threejs.org/manual/#installation) og [kóðaskrá](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/teningur.html)
 1. [Fundamentals](https://threejs.org/manual/#en/fundamentals) 
 1. Tutorials
-   - [Discover Three.js](https://discoverthreejs.com/) _online bók frá 2021_
+   - [Discover Three.js](https://discoverthreejs.com/) _tutorial series, góðar útskýringar (ath version r132)_
    - [Learning Three.js](https://medium.com/@chiomsyndev/day-1-of-learning-three-js-understanding-the-scene-graph-before-writing-3d-code-351c7820d82c)
    - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, kostar)_ 
    - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
