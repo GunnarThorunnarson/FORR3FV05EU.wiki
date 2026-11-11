@@ -12,7 +12,7 @@
 1. Tutorials
    - [Robot Bobby](https://www.youtube.com/@robotbobby9) _(youtube rás)_
    - [Dan Greenheck](https://www.youtube.com/@dangreenheck/featured) _(youtube rás)_
-   - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, sumt er frítt)_ 
+   - [Three.js Journey](https://threejs-journey.com/#) _(tutorial myndbönd, kostar)_ 
    - [Learning Three.js](https://medium.com/@chiomsyndev/day-1-of-learning-three-js-understanding-the-scene-graph-before-writing-3d-code-351c7820d82c)
    - [Discovery Three.js](https://discoverthreejs.com/) _lesa, gamall kóði_
 <br>
