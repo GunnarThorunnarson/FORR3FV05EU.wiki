@@ -29,7 +29,7 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 
 - [Loading 3D Models](https://threejs.org/manual/#en/loading-3d-models) og [kóðadæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/3d/3dmodel)
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
-- Download Free 3D Models: [Sketchfab](https://sketchfab.com/features/free-3d-models), [Mixamo](https://www.mixamo.com/#/).
+- Download Free 3D Models: [Sketchfab (.glTF)](https://sketchfab.com/features/free-3d-models), [Mixamo (.fbx)](https://www.mixamo.com/#/).
 - 3D scan forrit td. [Kiri engine](https://www.kiriengine.app/), [Meshy](https://www.meshy.ai/).
 
 <br>
