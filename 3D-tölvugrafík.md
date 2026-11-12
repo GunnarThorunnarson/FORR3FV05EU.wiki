@@ -36,10 +36,6 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
     - AI video trackers: [DeepMotion](https://deepmotion.com/) og [Plask](https://plask.ai/) 
     - 3D auto-riggers: [Meshy](https://www.meshy.ai/), [Tripo AI](https://www.tripo3d.ai/)
 
-<br>
-
-> [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
-
 ---
 
 ### Kvikun
@@ -68,5 +64,6 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 - [Essence of linear algebra](https://www.youtube.com/watch?v=kjBOesZCoqc&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 </details>
 
-<!-- - [WebGL2 Fundamentals](https://webgl2fundamentals.org/) og [WebGL Cube tutorial](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial)
+<!--
+> [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/3d/readme.md)
 -->
