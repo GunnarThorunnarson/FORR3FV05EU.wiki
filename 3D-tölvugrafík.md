@@ -42,6 +42,13 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 
 ---
 
+### Kvikun
+
+- [Animation System](https://threejs.org/manual/#animation-system) og [kóðasýnidæmi](https://github.com/GunnarThorunnarson/FORR3FV05EU/tree/master/docs/3d/3dmodelanimation)
+- [anime.js: Three.js adapter](https://animejs.com/documentation/adapters/threejs-adapter)
+
+---
+
 ### Ítarefni 
 
 <details>
