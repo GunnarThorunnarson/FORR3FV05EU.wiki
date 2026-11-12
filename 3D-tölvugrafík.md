@@ -31,6 +31,7 @@ glTF er textabyggt JSON-snið sem dreifir þrívíddarmódelinu yfir margar aðs
 - [Add a 3D Model (gLTF): Millennium falcon](https://www.youtube.com/watch?v=aOQuuotM-Ww&list=PLtzt35QOXmkK-INqqs1XqzkNLE7UIGxQC) _orbit control og skuggar (**youtube**)_
 - Free 3D Models (.glTF): [Three.js](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf), [Sketchfab](https://sketchfab.com/features/free-3d-models).
 - Ýmis tól:
+    - Að skoða 3D model: [ltf-viewer](https://gltf-viewer.donmccurdy.com/), [Needle Inspector](https://needle.tools/needle-inspector-devtools-for-threejs)
     - 3D scanning: [Kiri engine](https://www.kiriengine.app/) 
     - AI video trackers: [DeepMotion](https://deepmotion.com/) og [Plask](https://plask.ai/) 
     - 3D auto-riggers: [Meshy](https://www.meshy.ai/), [Tripo AI](https://www.tripo3d.ai/)
