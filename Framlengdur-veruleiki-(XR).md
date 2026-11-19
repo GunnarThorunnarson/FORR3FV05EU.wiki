@@ -35,7 +35,11 @@ Extended reality (XR) is a term referring to all real-and-virtual combined envir
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
 - Til að prófa jaðarlausnir skoðaðu [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
 - [Grae n](https://www.youtube.com/channel/UC_EkMqKOm7Ej_g03Ryv0UZw/videos) _(youtube myndbönd)_
-- Að sjá 3D hlut með [Image Tracking with Webxr](https://www.youtube.com/watch?v=9LwTDKWC9G0&t=77s), sjá einnig [Creating good markers](https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers). 
+- WebXR Image Tracking: 
+   - [WebAR with Image Marker Detection](https://www.queppelin.com/webar-with-image-marker-detection/)
+   - [What is WebXR Image Tracking](https://engine.needle.tools/docs/how-to-guides/xr/image-tracking.html#what-is-webxr-image-tracking) 
+   - [Image Tracking with Webxr (tutorial)](https://www.youtube.com/watch?v=9LwTDKWC9G0&t=77s) 
+   - [Creating good markers](https://github.com/Carnaux/NFT-Marker-Creator/wiki/Creating-good-markers). 
 - [AR on the Web Masterclass: from Zero to Expert](https://www.webxracademy.com/masterclass) _(kostar)_
 
 
