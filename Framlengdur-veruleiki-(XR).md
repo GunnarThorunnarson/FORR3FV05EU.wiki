@@ -1,6 +1,4 @@
-Útvíkkaður veruleiki (XR) er hugtak sem vísar til alls konar blandaðs umhverfis raunveruleika og sýndarveruleika, sem og samskipta manna og véla sem verða til með tölvutækni og klæðanlegum búnaði. Bókstafurinn „X“ stendur fyrir breytilega stærð sem getur táknað hvers kyns núverandi eða framtíðar tækni á sviði rýmislegrar tölvuvinnslu (spatial computing).
-
-XR nær meðal annars yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og sýndarveruleika (VR), auk þess rýmis og millistiga sem liggja þar á milli.
+XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og sýndarveruleika (VR), auk þess rýmis og millistiga sem liggja þar á milli.
 
 [OpenXR](https://www.khronos.org/openxr/) er nýr opinn staðall sem er ætlaður til notkunar á mörgum mismunandi kerfum (cross-platform standard).
 
