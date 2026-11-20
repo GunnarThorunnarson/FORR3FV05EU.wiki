@@ -4,7 +4,7 @@ XR nær meðal annars yfir helstu birtingarmyndir á borð við viðbættan veru
 
 [OpenXR](https://www.khronos.org/openxr/) er nýr opinn staðall sem er ætlaður til notkunar á mörgum mismunandi kerfum (cross-platform standard).
 
-#### ARCore & ARKit
+#### AR þróunarumhverfi
 
 - [Google ARCore](https://developers.google.com/ar) 
    - [Documentation](https://developers.google.com/ar/develop)
