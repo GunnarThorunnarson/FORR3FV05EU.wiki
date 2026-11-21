@@ -2,9 +2,10 @@
 
 XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og sýndarveruleika (VR), auk þess rýmis og millistiga sem liggja þar á milli. [OpenXR](https://www.khronos.org/openxr/) er nýr opinn staðall sem er ætlaður til notkunar á mörgum mismunandi kerfum (cross-platform standard).
 
-#### AR þróunarumhverfi
+#### XR þróunarumhverfi
 
 - [Google ARCore](https://developers.google.com/ar), [Documentation](https://developers.google.com/ar/develop), [XR Glasses](https://www.android.com/xr/)
+- [Meta](https://developers.meta.com/vr/develop/iwsdk/), [Meta glasses](https://www.meta.com/en-gb/emerging-tech/)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/), [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) 
 
 ---
