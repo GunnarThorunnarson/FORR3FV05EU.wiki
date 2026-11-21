@@ -26,7 +26,7 @@ XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og 
 <br>
 
 - [NikLever: Learn to Create WebXR, VR and AR, Experiences with Three.JS](https://www.youtube.com/playlist?list=PLFky-gauhF45UADAbdYMla_Gl4uz9O-Lh) og [kóðaskrár](https://github.com/NikLever/Learn-WebXR) 
-- Til að prófa jaðarlausnir skoðaðu [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
+- [WebAR experiments](https://shirinstar.github.io/webAR_experiments_page/#webxr).
 - [Grae n](https://www.youtube.com/channel/UC_EkMqKOm7Ej_g03Ryv0UZw/videos) _(youtube myndbönd)_
 - WebXR Image Tracking: 
    - [WebAR with Image Marker Detection](https://www.queppelin.com/webar-with-image-marker-detection/)
