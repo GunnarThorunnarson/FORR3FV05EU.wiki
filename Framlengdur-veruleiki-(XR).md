@@ -21,7 +21,7 @@ XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og 
 
 <details>
 
-<summary>Aðrir tutorials</summary>
+<summary>Tutorials</summary>
 
 <br>
 
