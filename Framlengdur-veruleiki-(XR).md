@@ -11,7 +11,7 @@ XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og 
 
 ### WebXR
 
-[WebXR](https://immersiveweb.dev/) is a group of open standards that allows AR and VR in browsers, <br>
+[WebXR](https://immersiveweb.dev/) er safn opinna staðla sem gerir AR og VR kleift í vöfrum. <br>
 
 1. Kynning og samantekt um WebAR, [vefgrein](https://medium.com/life-at-apollo-division/web-augmented-reality-in-2022-db695edf3288).
 1. Prófaðu með símanum þínum WebAR með Three.js [kóðasýnidæmi](https://threejs.org/examples/?q=webxr).
@@ -45,23 +45,5 @@ XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og 
 1. Notaðu `Live Server` og [Local Port Forwarding í VS Code](https://code.visualstudio.com/docs/editor/port-forwarding) í tölvunni (ath. vera loggaður á símanum líka á GitHub).
 1. WebXR virkar ekki í Firefox eða Safari
 1. [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
-1. WebXR only works over secure **HTTPS** connections, with the exception that non-SSL HTTP servers running on localhost are allowed (td. Live Server). 
+1. WebXR virkar aðeins yfir öruggar **HTTPS**-tengingar, localhost virkar þó án https (td. Live Server).
 
-<!--  
-- Hætt: [Hololens](https://www.microsoft.com/en-us/hololens), [Lightform](https://lightform.com/). 
-- Ef Chrome vafri virkar ekki, prófa þá Chrome Dev vafra. 
-- [WebXR Viewer fyrir Iphone](https://apps.apple.com/us/app/webxr-viewer/id1295998056)
--->
-
-
----
-
-<!--
-
-#### AR Nemendaverkefni (dæmi)
-
-- [Epli (AR)](https://kristjanomar.github.io/docs/)
-- [Körfubolti (AR)](https://hroihrolfs.github.io/vidmotsforr_2024/)
-- [Emil bodyscan](https://github.com/GilliGalli/FORR3FV05EU-lokaverkefni?tab=readme-ov-file) 
-- [Andlit með gleraugu (app)](https://github.com/ThorgeirKa/vidmotsforritun_lokaverk)  
--->
