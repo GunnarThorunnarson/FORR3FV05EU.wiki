@@ -4,7 +4,7 @@ XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og 
 
 #### AR þróunarumhverfi
 
-- [Google ARCore](https://developers.google.com/ar), [Documentation](https://developers.google.com/ar/develop) og [XR Glasses](https://www.android.com/xr/))
+- [Google ARCore](https://developers.google.com/ar), [Documentation](https://developers.google.com/ar/develop), [XR Glasses](https://www.android.com/xr/)
 - [Apple ARKit](https://developer.apple.com/augmented-reality/), [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) 
 
 ---
