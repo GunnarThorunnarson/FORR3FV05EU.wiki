@@ -1,3 +1,5 @@
+### XR
+
 XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og sýndarveruleika (VR), auk þess rýmis og millistiga sem liggja þar á milli.
 
 [OpenXR](https://www.khronos.org/openxr/) er nýr opinn staðall sem er ætlaður til notkunar á mörgum mismunandi kerfum (cross-platform standard).
