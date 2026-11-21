@@ -14,7 +14,6 @@ XR nær yfir helstu birtingarmyndir á borð við viðbættan veruleika (AR) og 
 
 [WebXR](https://immersiveweb.dev/) er safn opinna staðla sem gerir AR og VR kleift í vöfrum. <br>
 
-1. [Three.js Augmented Reality](https://threejsresources.com/ar)
 1. WebXR með Three.JS [kóðasýnidæmi](https://threejs.org/examples/?q=webxr).
 1. Tutorial: Hello WebXR (sólblóm, v0.126.0); [vefgrein](https://developers.google.com/ar/develop/webxr/hello-webxr) og [myndband](https://www.youtube.com/watch?v=gAzIkjkJSzM)
 1. [WebAR nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/AR/readme.md)
