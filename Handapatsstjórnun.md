@@ -14,13 +14,6 @@
 
 ---
 
-#### Æfingaverkefni 
-Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_Down", "Thumb_Up", "Victory", "ILoveYou"_: 
-1. Til að snúa (e.rotate) 3D hlut í Three.js á skjá.
-1. Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að teikna hönd (frjáls útfærsla).
-
----
-
 #### Ýmislegt
 - [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/readme.md) 
 - Computer Vision [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). 
@@ -32,6 +25,13 @@ Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_
 - Nota þarf LiveServer í VSCode. Ef þú villt nota símann þá [Local port forwarding](https://code.visualstudio.com/docs/editor/port-forwarding).
 - Að kanna vinnsluhraða (GPU/CPU): Pófaðu GPU í task manager. Skoðaðu `hardware acceleration` í [chrome](https://help.glorify.com/en/articles/3730301-turn-hardware-acceleration-on-in-google-chrome). Þú getur prófað síðu sem keyrir á GPU t.d. youtube eða webgl, enable þá. Notaðu `delegate GPU` í kóðanum (`delegate CPU` til vara ekki eins hraðvirkt, fer eftir tölvum hvort hentar betur).
 
+
+---
+
+#### Æfingaverkefni 
+Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_Down", "Thumb_Up", "Victory", "ILoveYou"_: 
+1. Til að snúa (e.rotate) 3D hlut í Three.js á skjá.
+1. Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að teikna hönd (frjáls útfærsla).
 
 
 
