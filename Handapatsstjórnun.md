@@ -3,7 +3,6 @@
 #### Gesture Recognizer:
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
 - [Gesture Recognizer](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) 
-- [Setup guide for web](https://developers.google.com/edge/mediapipe/solutions/setup_web)
 - [Kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html)
 
 #### Hand Landmarker:
