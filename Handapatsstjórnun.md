@@ -9,7 +9,7 @@
 
 #### Hand Landmarker
 - [Kynning](https://www.youtube.com/watch?v=hV5S4iQhNkI) _(myndband)_
-- [Hand landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  
+- [Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  
 - [Kóðadæmi rotate (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) 
 
 ---
