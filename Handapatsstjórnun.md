@@ -19,6 +19,8 @@ Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_
 1. Til að snúa (e.rotate) 3D hlut (x, z, y ás) á skjá.
 1. Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að sjá gestur á hönd (frjáls útfærsla).
 
+---
+
 ### Ýmislegt
 - [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/readme.md) 
 - Computer Vision [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). 
