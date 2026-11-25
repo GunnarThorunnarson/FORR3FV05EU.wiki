@@ -3,12 +3,13 @@
 #### Gesture Recognizer:
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
 - [Gesture Recognizer](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) 
-- [kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html)
+- [Setup guide for web](https://developers.google.com/edge/mediapipe/solutions/setup_web)
+- [Kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html)
 
 #### Hand Landmarker:
 - [Kynning](https://www.youtube.com/watch?v=hV5S4iQhNkI) _(myndband)_
 - [Hand landmarks detection guide](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  
-- [kóðadæmi rotate (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) 
+- [Kóðadæmi rotate (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) 
 
 #### Tutorials (v0.10.3)
 - Computer Vision [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). 
