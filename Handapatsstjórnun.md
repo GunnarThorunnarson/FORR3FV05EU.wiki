@@ -16,7 +16,7 @@
 
 #### Æfingaverkefni 
 Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_Down", "Thumb_Up", "Victory", "ILoveYou"_: 
-1. Til að snúa (e.rotate) 3D hlut (x, z, y ás) á skjá.
+1. Til að snúa (e.rotate) 3D hlut í Three.js á skjá.
 1. Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að sjá gestur á hönd (frjáls útfærsla).
 
 ---
