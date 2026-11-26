@@ -22,7 +22,7 @@ Notaðu Hand Landmarker til gera yaw (rotate) á 3D hlut í Three.js á skjá.
 - [Rotate útskýringar](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/hand_yaw_math_mediapipe_to_three_js.html)
 - [Rotate kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) 
 
-> prófaðu líka yaw, pich og roll á 3D hlut td. flugvél.
+> prófaðu líka yaw, pich og roll á 3D hlut td. flugvél eða haus.
 
 ---
 
