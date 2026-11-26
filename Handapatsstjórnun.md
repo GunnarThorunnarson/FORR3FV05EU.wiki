@@ -20,7 +20,7 @@ Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_
 #### Æfingaverkefni:
 Notaðu Hand Landmarker til gera rotate (yaw) á 3D hlut í Three.js á skjá.
 - [Rotate útskýringar](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/hand_yaw_math_mediapipe_to_three_js.html)
-- [Rotate kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) og [
+- [Rotate kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/handlandmark_rotate.html) 
 
 
 ---
