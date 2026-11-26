@@ -25,7 +25,7 @@ Notaðu Hand Landmarker til gera rotate (yaw) á 3D hlut í Three.js á skjá.
 
 ---
 
-### Ýmislegt
+### Tutorials 
 - [Nemaverkefni](https://github.com/GunnarThorunnarson/FORR3FV05EU/blob/master/docs/handapat/readme.md) 
 - [Creating a 3D Hand Controller](https://tympanus.net/codrops/2024/10/24/creating-a-3d-hand-controller-using-a-webcam-with-mediapipe-and-three-js/)
 - Computer Vision [part 1](https://www.yout-ube.com/watch?v=WkHqgt2dPlg) og [part 2](https://www.yout-ube.com/watch?v=YmwjIHGnGNM). 
