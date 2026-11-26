@@ -6,7 +6,7 @@
 - [Kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html)
 
 #### Æfingaverkefni 
-Notaðu valið hand gesture; _"Closed_Fist" / "Open_Palm" eða "Thumb_Down" / "Thumb_Up": 
+Notaðu valið hand gesture; _"Closed_Fist" / "Open_Palm" eða "Thumb_Down" / "Thumb_Up"
 
 1. Til að snúa (e.rotate) 3D hlut í Three.js á skjá.
 1. Notaðu `drawingUtils.drawConnectos` og `drawingUtils.drawLandmarks` til að teikna hönd (frjáls útfærsla).
