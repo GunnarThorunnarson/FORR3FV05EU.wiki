@@ -1,6 +1,6 @@
 Í þessu hluta ætlum við að vinna með stjórnun með handapati (e. hand gestures). Við munum notast við [MediaPipe](https://developers.google.com/mediapipe) frá Google sem leyfir þér að bæta við vélanámi (e. Machine Learning).
 
-## Gesture Recognizer
+### Gesture Recognizer
 - [Kynning](https://www.youtube.com/watch?v=cJgDuywJv8Y) _(myndband)_
 - [Gesture Recognizer](https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer) 
 - [Kóðadæmi (v0.10.3)](https://gunnarthorunnarson.github.io/FORR3FV05EU/handapat/gesture_recognition.html)
@@ -13,7 +13,7 @@ Notaðu valið hand gesture; _"Closed_Fist", "Open_Palm", "Pointing_Up", "Thumb_
 
 ---
 
-## Hand Landmarker
+### Hand Landmarker
 - [Kynning](https://www.youtube.com/watch?v=hV5S4iQhNkI) _(myndband)_
 - [Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)  
 
